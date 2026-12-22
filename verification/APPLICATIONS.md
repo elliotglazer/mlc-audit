@@ -6,10 +6,10 @@ Use the ID link for the precise consumer, source edition and earlier available�
 
 | Now | Uses | Meaning |
 | --- | ---: | --- |
-| P | 62 | published input with the application checked |
-| D | 153 | direct derivation or replacement at the indicated scope |
+| P | 60 | published input with the application checked |
+| D | 154 | direct derivation or replacement at the indicated scope |
 | I | 42 | internal statement with its consuming arguments checked |
-| C | 66 | context or historical comparison only |
+| C | 67 | context or historical comparison only |
 | Q | 0 | qualification still needed |
 
 ## The 28 source qualifications at intake
@@ -53,7 +53,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Only finitely many levels.** Hubbard’s parameter theorem applies by the contrapositive in R6. The case of a nonrepelling cycle must also be included. A dynamical local connectivity theorem alone would not give this parameter statement.
 
-[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md)
+[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Global straightening of the closed-strip locus](b/boundary.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **A lift of the parent multiplier.** The marked parent and the chosen branch in turns give the disk on which N uses the limb estimate. Separate the root and continue the specified cycle.
 
-[Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [G3. What the chart and multiplier estimates imply](g/G3.md)
+[Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [G3. What the chart and multiplier estimates imply](g/G3.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Eventually satellite with bounded relative periods.** Apply the printed Dudko–Lyubich theorems at the original polynomial, including the finite prefix in the bound. See D1–D4 for the depth issue and B1–B3 for where repulsion and all-level control enter.
 
-[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [The depth index in the published beau bound](e/dl.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Bounded type and the parameter disks in F §5](d/cross.md)
+[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [The depth index in the published beau bound](e/dl.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Bounded type and the parameter disks in F §5](d/cross.md) · [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **A return at the specified period.** C1–C5 supply the direction from the central return to a marked classical copy. For the certificates one needs only the simpler open-and-closed argument on the punctured copy.
 
-[Detecting the period of a copy from a return](e/copies.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Checking the passage from a return to a specified copy](c/cross.md) · [From the finite certificates to two whole primitive copies](i/certificates.md)
+[Detecting the period of a copy from a return](e/copies.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Checking the passage from a return to a specified copy](c/cross.md) · [From the finite certificates to two whole primitive copies](i/certificates.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Composition, marked returns and prefix order](h/words.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **What is actually lifted.** Use the published quasi-additivity paper for the specified marked surface and the regularizing cover. Restrict to the component traversed by the paths before estimating its sheet number.
 
-[Source edition check for the satellite review and related applications](h/h-sources.md) · [Primitive amplification without an unpublished width theorem](f/width.md)
+[Source edition check for the satellite review and related applications](h/h-sources.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [Independent check of the primitive width and parameter constants](d/primitive.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Area at a fixed lifted terminal.** The transverse density is counted on the partially filled surface, including the effect of the regularizing degree. Counting on the total iterate would destroy the bound.
 
-[Source edition check for the satellite review and related applications](h/h-sources.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [Independent arithmetic and adversarial check of P and S](f/constants.md)
+[Source edition check for the satellite review and related applications](h/h-sources.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [Independent arithmetic and adversarial check of P and S](f/constants.md) · [Independent check of the primitive width and parameter constants](d/primitive.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Portrait, period and access data.** Use the Astérisque text with the specific orbit and wake chosen in each application. Preserve the difference between orbit period and ray period and between an open wake and its root.
 
-[Verification record for classical tuning, portraits and landing](c/applications.md) · [Editions used for the tuning and landing checks](c/editions.md) · [G2. Critical values at one and the satellite exception](g/G2.md)
+[Verification record for classical tuning, portraits and landing](c/applications.md) · [Editions used for the tuning and landing checks](c/editions.md) · [G2. Critical values at one and the satellite exception](g/G2.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -172,9 +172,9 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 ### R11
 
-**Marked strip and composition.** The homeomorphic tuning has the value-phase return off its root. Move the closed strip there and distinguish the degree-two pullback to the point phase. Use the marked straightening to identify the angle and period of a child.
+**Marked strip and composition.** Construct value-phase disks in the open wake before identifying survivors. B proves the individual homeomorphism. C then proves composition and order by finite tests. The phase conversion over the critical point has degree two.
 
-[The closed strip, its return and finite parameter tests](c/strip.md) · [Moving return domains and the two cycle tests](c/moving.md) · [Verification record for classical tuning, portraits and landing](c/applications.md) · [Detecting the period of a copy from a return](e/copies.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md)
+[The closed strip, its return and finite parameter tests](c/strip.md) · [Moving return domains and the two cycle tests](c/moving.md) · [Verification record for classical tuning, portraits and landing](c/applications.md) · [Detecting the period of a copy from a return](e/copies.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md) · [Composition, marked returns and prefix order](h/words.md) · [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -239,7 +239,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Quadratic-like restrictions and their exteriors.** Check connectedness and degree before invoking uniqueness. For a change of phase the point and value roles must be transferred along the branched map. The parameter inverse for a disconnected family is not assumed.
 
-[Source edition check for the satellite review and related applications](h/h-sources.md) · [Detecting the period of a copy from a return](e/copies.md) · [Compactness, the hybrid equation and its multiplicity](e/charts.md) · [From the finite certificates to two whole primitive copies](i/certificates.md)
+[Source edition check for the satellite review and related applications](h/h-sources.md) · [Detecting the period of a copy from a return](e/copies.md) · [Compactness, the hybrid equation and its multiplicity](e/charts.md) · [From the finite certificates to two whole primitive copies](i/certificates.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -268,14 +268,13 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
 | <a name="ors-conn"></a>[ORS-CONN](../register/topics/07.md#ors-conn) | V | P | Exterior coordinate of the parameter plane |
-| <a name="ors-text"></a>[ORS-TEXT](../register/topics/07.md#ors-text) | V | P | The original two conjectures |
 | <a name="ors-hg"></a>[ORS-HG](../register/topics/07.md#ors-hg) | V | P | From local connectivity to hyperbolicity |
 
 ### R19
 
 **Quadratic fibers without a missing book chapter.** Use the direct periodic-side argument P1–P2, P4a and P5 with the closed-side and open-cap proofs. The exceptional parameters are treated before the repelling set. The global converse is used only afterwards. Neither Sch04 nor its later summary is imported for these steps.
 
-[Topic 07 source and application record](a/FIB-SOURCES.md) · [Quadratic fibers and the copy criterion](a/FIBERS.md) · [Periodic separations without the 2017 class equivalence](a/PERIODIC.md) · [KW-CLOSED · Closing the rational ray relation by finite cuts](b/KW-CLOSED.md) · [Cross-check of the quadratic fiber argument](b/cross.md) · [Endpoint and direction checks for periodic separation](b/periodic.md)
+[Topic 07 source and application record](a/FIB-SOURCES.md) · [Quadratic fibers and the copy criterion](a/FIBERS.md) · [Periodic separations without the 2017 class equivalence](a/PERIODIC.md) · [KW-CLOSED · Closing the rational ray relation by finite cuts](b/KW-CLOSED.md) · [Cross-check of the quadratic fiber argument](b/cross.md) · [Endpoint and direction checks for periodic separation](b/periodic.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md) · [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -293,9 +292,9 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 ### R20
 
-**The full fiber equality.** Use the all-repelling and exceptional cases separately. The stronger identity for any simple tuning requires the marked argument in B. A classical-copy inclusion alone would be insufficient.
+**The full fiber equality.** Use preservation in the all-repelling and exceptional cases separately. A saturated image and the homeomorphism of the repelling sets identify entire components. This proves the full identity, beyond the inclusion consumed in shrinking arguments.
 
-[Quadratic fibers and the copy criterion](a/FIBERS.md) · [The full tuning criterion before local connectivity](b/Membership.md) · [Independent checks of the arbitrary simple tuning argument](a/cross.md) · [Global straightening of the closed-strip locus](b/boundary.md)
+[Quadratic fibers and the copy criterion](a/FIBERS.md) · [The full tuning criterion before local connectivity](b/Membership.md) · [Independent checks of the arbitrary simple tuning argument](a/cross.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -305,7 +304,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Contact at the beta point.** The satellite intersection is preserved by a homeomorphism at the actual common point. It cannot occur for a disjoint cycle of phases.
 
-[Topic 07 source and application record](a/FIB-SOURCES.md) · [Detecting the period of a copy from a return](e/copies.md)
+[Topic 07 source and application record](a/FIB-SOURCES.md) · [Detecting the period of a copy from a return](e/copies.md) · [The closed strip, its return and finite parameter tests](c/strip.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -315,7 +314,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Recognition and descent.** Use R1–R6 and C1–C5 at the marked return. This gives the ordering and the two uses of period recognition without equating two author files of McMullen or assuming that every possible return is simple.
 
-[Returns at arbitrary periods and classical copy levels](e/returns.md) · [Detecting the period of a copy from a return](e/copies.md) · [Checking the passage from a return to a specified copy](c/cross.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md)
+[Returns at arbitrary periods and classical copy levels](e/returns.md) · [Detecting the period of a copy from a return](e/copies.md) · [Checking the passage from a return to a specified copy](c/cross.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Composition, marked returns and prefix order](h/words.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [What is imported from the comparison literature](i/comparisons.md) · [Primitive amplification without an unpublished width theorem](f/width.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -336,7 +335,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Limits of return maps.** Use pointed kernel convergence with a nondegenerate normalization and retain proper degree two by the Blaschke description. Connectedness applies at the limit specified in P.
 
-[Compactness, the hybrid equation and its multiplicity](e/charts.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [From primitive amplification to the parameter estimate](f/recovery.md)
+[Compactness, the hybrid equation and its multiplicity](e/charts.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [Detecting the period of a copy from a return](e/copies.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -348,7 +347,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Separated returns and postcritical points.** J1 obtains a uniform collar for each phase, proves shrinkage, identifies the inverse limit and rules out periodic contacts before comparing first landings.
 
-[Uniform return collars give the postcritical conclusion directly](i/phase-collars.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Connected neighborhoods at a primitive tower](f/finite-boundary.md)
+[Uniform return collars give the postcritical conclusion directly](i/phase-collars.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Connected neighborhoods at a primitive tower](f/finite-boundary.md) · [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -370,7 +369,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Expansion, normality and the marked width.** J2 gives the local dynamical arguments. Only the normality assertion about wandering components invokes Sullivan. The invariant-field conclusion is downstream of parameter hyperbolicity.
 
-[Local dynamical facts needed by the audit](i/dynamics.md) · [Shared analytic and topological inputs](i/background.md) · [What is imported from the comparison literature](i/comparisons.md)
+[Local dynamical facts needed by the audit](i/dynamics.md) · [Shared analytic and topological inputs](i/background.md) · [What is imported from the comparison literature](i/comparisons.md) · [Consequences after local connectivity and area zero](d/d-consequences.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -397,7 +396,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **The four tuning applications.** Use the published orbit-portrait statements at their specified scope together with the strip, parameter tests and continuous-domain construction. No unretrieved chapter is needed for these applications.
 
-[Verification record for classical tuning, portraits and landing](c/applications.md) · [Editions used for the tuning and landing checks](c/editions.md) · [The closed strip, its return and finite parameter tests](c/strip.md) · [Moving return domains and the two cycle tests](c/moving.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md)
+[Verification record for classical tuning, portraits and landing](c/applications.md) · [Editions used for the tuning and landing checks](c/editions.md) · [The closed strip, its return and finite parameter tests](c/strip.md) · [Moving return domains and the two cycle tests](c/moving.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md) · [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -434,7 +433,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Rational closure.** Finite cuts give the assertion at rational endpoints, without requiring a theorem about every real impression. Use this also in the periodic-side argument.
 
-[KW-CLOSED · Closing the rational ray relation by finite cuts](b/KW-CLOSED.md) · [Rational laminations and tuning at all-repelling parameters](b/Applications.md) · [Independent checks of the arbitrary simple tuning argument](a/cross.md)
+[KW-CLOSED · Closing the rational ray relation by finite cuts](b/KW-CLOSED.md) · [Rational laminations and tuning at all-repelling parameters](b/Applications.md) · [Independent checks of the arbitrary simple tuning argument](a/cross.md) · [Endpoint and direction checks for periodic separation](b/periodic.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -478,7 +477,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **The actual return, its marking and uniqueness.** The comparison of closed sectors and critical-value itineraries is made at the all-repelling parameters in P. Track the beta access and the distinguished univalent steps. No claim of global injectivity in other families is needed.
 
-[Rational laminations and tuning at all-repelling parameters](b/Applications.md) · [The full tuning criterion before local connectivity](b/Membership.md) · [Independent checks of the arbitrary simple tuning argument](a/cross.md) · [Global straightening of the closed-strip locus](b/boundary.md)
+[Rational laminations and tuning at all-repelling parameters](b/Applications.md) · [The full tuning criterion before local connectivity](b/Membership.md) · [Independent checks of the arbitrary simple tuning argument](a/cross.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -492,7 +491,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Composing, uncomposing and recognizing copies.** Use C1–C5 with the fixed-period return and its conjugate restriction. A last satellite letter retains its type after the prefix. Separate the root before any restriction that excludes it.
 
-[Detecting the period of a copy from a return](e/copies.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Verification record for classical tuning, portraits and landing](c/applications.md) · [Composition and uniqueness from finite tests](c/composition.md)
+[Detecting the period of a copy from a return](e/copies.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Verification record for classical tuning, portraits and landing](c/applications.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Checking the passage from a return to a specified copy](c/cross.md) · [Composition, marked returns and prefix order](h/words.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -501,7 +500,6 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 | <a name="ly-return"></a>[LY-RETURN](../register/topics/12.md#ly-return) | V | D | Domain of the canonical return |
 | <a name="ly-prefix"></a>[LY-PREFIX](../register/topics/12.md#ly-prefix) | V | D | Composition order and infinite words |
 | <a name="ly-prim"></a>[LY-PRIM](../register/topics/12.md#ly-prim) | V | D | Primitive root and chart recovery |
-| <a name="ly-germ"></a>[LY-GERM](../register/topics/12.md#ly-germ) | V | D | Which topology on quadratic-like germs |
 
 ### R37
 
@@ -517,7 +515,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **The local extension near connected input.** Use the extension on disks within the indicated domain, away from the missing root in the satellite case. A fixed-prefix distortion constant may depend on that prefix.
 
-[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [The boundary measure calculation and the finite-level exception](d/d-area.md) · [Satellite proof, local charts through the first record alternative](h/h-first.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md)
+[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [The boundary measure calculation and the finite-level exception](d/d-area.md) · [Satellite proof, local charts through the first record alternative](h/h-first.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Independent check of the finite-level area exception](f/finite-area.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -536,8 +534,6 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 | <a name="ly-open"></a>[LY-OPEN](../register/topics/12.md#ly-open) | V | P | Pulling back attraction |
 | <a name="ly-analytic"></a>[LY-ANALYTIC](../register/topics/12.md#ly-analytic) | V | P | Analytic continuation and coefficient normalization |
 | <a name="ly-leaf"></a>[LY-LEAF](../register/topics/12.md#ly-leaf) | V | P | The differential transverse to a hybrid class |
-| <a name="ly-graph"></a>[LY-GRAPH](../register/topics/12.md#ly-graph) | V | P | One equation near a boundary germ |
-| <a name="ly-trans"></a>[LY-TRANS](../register/topics/12.md#ly-trans) | V | P | Simplicity on the parameter curve |
 
 ### R40
 
@@ -565,7 +561,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Inverse holonomy on connected germs.** Verify that the selected attracting targets have connected preimages on the unstable disk. One route uses plaques and the common scalar return in X2–X4. Only after this step can one transfer the holes.
 
-[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Bounded type and the parameter disks in F §5](d/cross.md) · [Compactness, the hybrid equation and its multiplicity](e/charts.md)
+[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Bounded type and the parameter disks in F §5](d/cross.md) · [Compactness, the hybrid equation and its multiplicity](e/charts.md) · [The depth index in the published beau bound](e/dl.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -577,7 +573,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Uniform bounded combinatorics.** Use the Lyubich dynamics for the specified compact family of words after obtaining the requisite bounds on all deep levels. The finite alphabet alone does not give the analytic estimate.
 
-[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Bounded type and the parameter disks in F §5](d/cross.md)
+[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Bounded type and the parameter disks in F §5](d/cross.md) · [The depth index in the published beau bound](e/dl.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -602,7 +598,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Canonical arcs and surfaces.** Use the direct constructions on the marked surfaces and their covers. In particular the local width and the total output width have separate meanings.
 
-[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [H3 • Which parts of the primitive argument need Kahn I?](../notes/H3.md)
+[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [H3 • Which parts of the primitive argument need Kahn I?](../notes/H3.md) · [Independent check of the primitive width and parameter constants](d/primitive.md) · [Local dynamical facts needed by the audit](i/dynamics.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -622,7 +618,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Tree, flags and alignment.** Transport the endpoint flags, bound the valence of the lifted walk on the indicated component, and apply the local degree estimate before accumulating the losses.
 
-[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [Independent arithmetic and adversarial check of P and S](f/constants.md) · [Source edition check for the satellite review and related applications](h/h-sources.md)
+[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [Independent arithmetic and adversarial check of P and S](f/constants.md) · [Source edition check for the satellite review and related applications](h/h-sources.md) · [Independent check of the primitive width and parameter constants](d/primitive.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -645,7 +641,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Ancestry.** Separate primitivity of the last letter from maximality of a copy. No bound restricted to maximal copies is used to obtain the arbitrary-ancestry estimate.
 
-[Application review of the primitive estimates](f/dispositions.md) · [Detecting the period of a copy from a return](e/copies.md)
+[Application review of the primitive estimates](f/dispositions.md) · [Detecting the period of a copy from a return](e/copies.md) · [Composition and uniqueness from finite tests](c/composition.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -707,21 +703,15 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 ### R51
 
-**The actual Julia argument.** The finite-boundary construction and phase control are given for P’s cofinal primitive levels. They avoid a stronger theorem about real maps or a draft theorem with different quantifiers. The finite landing partition uses connectedness of the classical copy.
+**The actual Julia argument.** The finite-boundary construction and phase control apply to a cofinal sequence of primitive levels in P. They avoid invoking the Julia criterion at a different scope or using a draft theorem.
 
-[Application review of the primitive estimates](f/dispositions.md) · [Connected neighborhoods at a primitive tower](f/finite-boundary.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [Uniform return collars give the postcritical conclusion directly](i/phase-collars.md) · [H5 • A route from P’s first-landing estimate to Julia local connectivity](../notes/H5.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md)
+[Application review of the primitive estimates](f/dispositions.md) · [Connected neighborhoods at a primitive tower](f/finite-boundary.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [Uniform return collars give the postcritical conclusion directly](i/phase-collars.md) · [H5 • A route from P’s first-landing estimate to Julia local connectivity](../notes/H5.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md) · [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
-| <a name="lb-shrink"></a>[LB-SHRINK](../register/topics/18.md#lb-shrink) | D | D | Which equivalence is used |
-| <a name="lb-quot"></a>[LB-QUOT](../register/topics/18.md#lb-quot) | D | D | The boundary quotient |
-| <a name="lb-null"></a>[LB-NULL](../register/topics/18.md#lb-null) | D | D | Why replacing infinitely many subarcs is continuous |
-| <a name="lb-per"></a>[LB-PER](../register/topics/18.md#lb-per) | D | D | Which periods and which contacts |
-| <a name="lb-example"></a>[LB-EXAMPLE](../register/topics/18.md#lb-example) | D | D | Existence before uniqueness |
 | <a name="lb-realm"></a>[LB-REALM](../register/topics/18.md#lb-realm) | D | D | The postcritical impression and its realm |
 | <a name="lb-julia"></a>[LB-JULIA](../register/topics/18.md#lb-julia) | D | D | Shrinking at every first landing |
 | <a name="jj-bounds"></a>[JJ-BOUNDS](../register/topics/18.md#jj-bounds) | D | D | Published unbranched bounds criterion |
-| <a name="ly97-copy"></a>[LY97-COPY](../register/topics/18.md#ly97-copy) | V | D | Transporting a finite landing partition |
 
 ### R52
 
@@ -757,7 +747,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Nullity of the finite-level exception.** Apply the published Avila–Lyubich–Shen theorem at degree two and the specified Lyubich bridge, then transfer off one possible missing point by countably many local charts. This route avoids using the in-preparation proof or the uncollated AM05 text.
 
-[The boundary measure calculation and the finite-level exception](d/d-area.md) · [Edition record for topics 19 and 20](d/d-sources.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Detecting the period of a copy from a return](e/copies.md) · [Independent check of the finite-level area exception](f/finite-area.md)
+[The boundary measure calculation and the finite-level exception](d/d-area.md) · [Edition record for topics 19 and 20](d/d-sources.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md) · [Detecting the period of a copy from a return](e/copies.md) · [Independent check of the finite-level area exception](f/finite-area.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Checking the passage from a return to a specified copy](c/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -769,7 +759,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Tuning angles and decorations.** Track the side of the access and distinguish a forward exception from an inverse assertion. The argument for every copy is given separately.
 
-[Which disk, which angle and which inverse branch](d/d-model.md) · [Consequences after local connectivity and area zero](d/d-consequences.md) · [H6 • The forward exception and the quantifier over all copies](../notes/H6.md)
+[Which disk, which angle and which inverse branch](d/d-model.md) · [Consequences after local connectivity and area zero](d/d-consequences.md) · [H6 • The forward exception and the quantifier over all copies](../notes/H6.md) · [Second record case, access labels and the error in a passage](h/h-passage.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -827,7 +817,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Multiplier degree, transversality and mass.** Use the one-free-critical-point argument in G1 and the finite-orbit and quotient checks in G2. A preliminary rank assertion is not used as a theorem.
 
-[G1. Uniform multiplier charts away from one](g/G1.md) · [G2. Critical values at one and the satellite exception](g/G2.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [H8 • The degree of the unicritical multiplier and the target curve](../notes/H8.md)
+[G1. Uniform multiplier charts away from one](g/G1.md) · [G2. Critical values at one and the satellite exception](g/G2.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [H8 • The degree of the unicritical multiplier and the target curve](../notes/H8.md) · [Independent check of the multiplier-chart argument](h/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -842,7 +832,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Which limb and derivative.** Use the exact parent period, the stated branch and the corrected quantifier. The algebraic and continuation checks in G replace assertions beyond the printed scope.
 
-[G3. What the chart and multiplier estimates imply](g/G3.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [G1. Uniform multiplier charts away from one](g/G1.md)
+[G3. What the chart and multiplier estimates imply](g/G3.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [G1. Uniform multiplier charts away from one](g/G1.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -872,7 +862,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Restricted local connectivity.** The direct shrinking and ambient argument suffices at the stated quadratic inputs.
 
-[G3. What the chart and multiplier estimates imply](g/G3.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [The closed strip, its return and finite parameter tests](c/strip.md)
+[G3. What the chart and multiplier estimates imply](g/G3.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [The closed strip, its return and finite parameter tests](c/strip.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md) · [The full tuning criterion before local connectivity](b/Membership.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -946,9 +936,9 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 ### R69
 
-**Passing from levels to the parameter plane.** Use the repulsion and deletion arguments before shrinking. The closed-strip test and open-cap argument are distinct routes to ambient local connectivity, with the latter proving the additional full fiber identity.
+**Passing from levels to the parameter plane.** Use the repulsion and deletion arguments before shrinking. On classical towers the finite strip tests with exceptional-point deletion give an open neighborhood proof. The general fiber criterion combines saturation in the all-repelling set, the exceptional points and the open-cap argument.
 
-[Returns at arbitrary periods and classical copy levels](e/returns.md) · [Detecting the period of a copy from a return](e/copies.md) · [Quadratic fibers and the copy criterion](a/FIBERS.md) · [The full tuning criterion before local connectivity](b/Membership.md) · [The closed strip, its return and finite parameter tests](c/strip.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md)
+[Returns at arbitrary periods and classical copy levels](e/returns.md) · [Detecting the period of a copy from a return](e/copies.md) · [Quadratic fibers and the copy criterion](a/FIBERS.md) · [The full tuning criterion before local connectivity](b/Membership.md) · [The closed strip, its return and finite parameter tests](c/strip.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Composition, marked returns and prefix order](h/words.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -962,7 +952,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Primitive outputs.** The local sheet bound gives amplification. The normalized return argument gives size at every primitive level. The parameter and dynamical local connectivity proofs use different inputs.
 
-[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [Connected neighborhoods at a primitive tower](f/finite-boundary.md) · [Independent arithmetic and adversarial check of P and S](f/constants.md)
+[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [From primitive amplification to the parameter estimate](f/recovery.md) · [Connected neighborhoods at a primitive tower](f/finite-boundary.md) · [Independent arithmetic and adversarial check of P and S](f/constants.md) · [Independent check of the primitive width and parameter constants](d/primitive.md) · [Uniform return collars give the postcritical conclusion directly](i/phase-collars.md) · [Compactness, the hybrid equation and its multiplicity](e/charts.md) · [When the connected neighborhoods can be chosen open](a/neighborhoods.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -975,7 +965,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Record outputs.** The near-chart argument is promoted to the entire copy before taking the strict-record subsequence. A continuous prefix suffices for shrinking. Disk transfer uses the extra distortion bound.
 
-[Satellite proof, local charts through the first record alternative](h/h-first.md) · [Second record case, access labels and the error in a passage](h/h-passage.md) · [Entry, root coordinates and inverse images](h/h-root.md) · [The sibling path, long chains and the final consumers](h/h-chain.md) · [Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Independent stress checks of the satellite argument](g/cross.md)
+[Satellite proof, local charts through the first record alternative](h/h-first.md) · [Second record case, access labels and the error in a passage](h/h-passage.md) · [Entry, root coordinates and inverse images](h/h-root.md) · [The sibling path, long chains and the final consumers](h/h-chain.md) · [Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Independent stress checks of the satellite argument](g/cross.md) · [Composition, marked returns and prefix order](h/words.md) · [Which disk, which angle and which inverse branch](d/d-model.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -990,7 +980,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Closing the chart at one.** Use the radial separation for a punctured exclusion and the satellite sheet argument at the marked value. Do not assert inversion across the main cusp.
 
-[G2. Critical values at one and the satellite exception](g/G2.md) · [Satellite proof, local charts through the first record alternative](h/h-first.md) · [Independent check of the multiplier-chart argument](h/cross.md) · [Independent stress checks of the satellite argument](g/cross.md)
+[G2. Critical values at one and the satellite exception](g/G2.md) · [Satellite proof, local charts through the first record alternative](h/h-first.md) · [Independent check of the multiplier-chart argument](h/cross.md) · [Independent stress checks of the satellite argument](g/cross.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -1001,7 +991,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Order of implication and parameter normalization.** The derivative scale comes from the component chart. Assemble geometry first and area afterwards. N away from one precedes T Appendix A. Directed references reporting later results supply no premise.
 
-[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [The boundary measure calculation and the finite-level exception](d/d-area.md) · [From the finite certificates to two whole primitive copies](i/certificates.md) · [G1. Uniform multiplier charts away from one](g/G1.md) · [G2. Critical values at one and the satellite exception](g/G2.md)
+[Finite levels, bounded type and disks at all small radii](e/bounded.md) · [The boundary measure calculation and the finite-level exception](d/d-area.md) · [From the finite certificates to two whole primitive copies](i/certificates.md) · [G1. Uniform multiplier charts away from one](g/G1.md) · [G2. Critical values at one and the satellite exception](g/G2.md) · [Independent check of the finite-level area exception](f/finite-area.md) · [The depth index in the published beau bound](e/dl.md) · [Bounded type and the parameter disks in F §5](d/cross.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -1013,7 +1003,7 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 
 **Nearly neutral charts in T.** Use the common radius for fixed degree and separation, the normalized slit and transport arguments, and the pointwise properness statements on the exact-period curve. Higher-period comparisons are uniform only in the explicitly fixed parameters.
 
-[G1. Uniform multiplier charts away from one](g/G1.md) · [G2. Critical values at one and the satellite exception](g/G2.md) · [G3. What the chart and multiplier estimates imply](g/G3.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [Independent check of the multiplier-chart argument](h/cross.md) · [Independent stress checks of the satellite argument](g/cross.md)
+[G1. Uniform multiplier charts away from one](g/G1.md) · [G2. Critical values at one and the satellite exception](g/G2.md) · [G3. What the chart and multiplier estimates imply](g/G3.md) · [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md) · [Independent check of the multiplier-chart argument](h/cross.md) · [Independent stress checks of the satellite argument](g/cross.md) · [Independent test of the boundary projection and cusp limit](g/tuning.md)
 
 | ID and original application | Then | Now | Inference |
 | --- | --- | --- | --- |
@@ -1037,3 +1027,67 @@ The W column of the [intake list](../register/OPEN.md) is historical. A new argu
 | <a name="n-align"></a>[N-ALIGN](../register/topics/26.md#n-align) | I | I | Equality in the mass inequality |
 | <a name="n-mult-proper"></a>[N-MULT-PROPER](../register/topics/26.md#n-mult-proper) | I | I | Properness in the multiplier direction |
 | <a name="n-param-proper"></a>[N-PARAM-PROPER](../register/topics/26.md#n-param-proper) | I | I | Properness in the parameter direction |
+
+### R75
+
+**Original statement of the two conjectures.** The Orsay conjectures fix the wording. Neither conjecture is assumed as an input.
+
+[Topic 07 source and application record](a/FIB-SOURCES.md) · [Editions used for the tuning and landing checks](c/editions.md)
+
+| ID and original application | Then | Now | Inference |
+| --- | --- | --- | --- |
+| <a name="ors-text"></a>[ORS-TEXT](../register/topics/07.md#ors-text) | V | C | The original two conjectures |
+
+### R76
+
+**Topology of a germ.** Use the finite convergent Banach slices and compact restriction. A single fixed disk for all germs is unnecessary.
+
+[Compactness, the hybrid equation and its multiplicity](e/charts.md) · [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md) · [Finite levels, bounded type and disks at all small radii](e/bounded.md) · [Bounded type and the parameter disks in F §5](d/cross.md)
+
+| ID and original application | Then | Now | Inference |
+| --- | --- | --- | --- |
+| <a name="ly-germ"></a>[LY-GERM](../register/topics/12.md#ly-germ) | V | P | Which topology on quadratic-like germs |
+
+### R77
+
+**Equation and parameter multiplicity.** Use the local analytic class projection and a transverse direction. On the parameter curve, control relative variation of nearby disjoint plaques before counting zeros.
+
+[Compactness, the hybrid equation and its multiplicity](e/charts.md) · [Independent check of the finite-level area exception](f/finite-area.md) · [Independent check of the primitive width and parameter constants](d/primitive.md) · [Source edition check for the satellite review and related applications](h/h-sources.md)
+
+| ID and original application | Then | Now | Inference |
+| --- | --- | --- | --- |
+| <a name="ly-graph"></a>[LY-GRAPH](../register/topics/12.md#ly-graph) | V | D | One equation near a boundary germ |
+| <a name="ly-trans"></a>[LY-TRANS](../register/topics/12.md#ly-trans) | V | D | Simplicity on the parameter curve |
+
+### R78
+
+**Singleton intersection and continuous quotient.** Apply the periodic criterion only after the global parameter theorem, then identify the quotient by continuity and compactness. The particular disk model needs a further argument.
+
+[Application review of the primitive estimates](f/dispositions.md) · [Periodic separations without the 2017 class equivalence](a/PERIODIC.md) · [Quadratic fibers and the copy criterion](a/FIBERS.md) · [Which disk, which angle and which inverse branch](d/d-model.md)
+
+| ID and original application | Then | Now | Inference |
+| --- | --- | --- | --- |
+| <a name="lb-shrink"></a>[LB-SHRINK](../register/topics/18.md#lb-shrink) | D | D | Which equivalence is used |
+| <a name="lb-quot"></a>[LB-QUOT](../register/topics/18.md#lb-quot) | D | D | The boundary quotient |
+
+### R79
+
+**Simple levels and existence.** Use the individual copy, the phase statement and the order of words before taking a nested intersection. Existence does not require uniqueness of the limit point.
+
+[Application review of the primitive estimates](f/dispositions.md) · [Global straightening of the closed-strip locus](b/boundary.md) · [Composition and uniqueness from finite tests](c/composition.md) · [Detecting the period of a copy from a return](e/copies.md) · [Returns at arbitrary periods and classical copy levels](e/returns.md)
+
+| ID and original application | Then | Now | Inference |
+| --- | --- | --- | --- |
+| <a name="lb-per"></a>[LB-PER](../register/topics/18.md#lb-per) | D | D | Which periods and which contacts |
+| <a name="lb-example"></a>[LB-EXAMPLE](../register/topics/18.md#lb-example) | D | D | Existence before uniqueness |
+| <a name="ly97-copy"></a>[LY97-COPY](../register/topics/18.md#ly97-copy) | V | D | Transporting a finite landing partition |
+
+### R80
+
+**Boundary detours.** Use the shrinking assertion for distinct bounded components of the locally connected filled set at the reference center before replacing arcs.
+
+[Application review of the primitive estimates](f/dispositions.md) · [Primitive amplification without an unpublished width theorem](f/width.md) · [A direct generator argument at the quadratic center](b/Generator.md)
+
+| ID and original application | Then | Now | Inference |
+| --- | --- | --- | --- |
+| <a name="lb-null"></a>[LB-NULL](../register/topics/18.md#lb-null) | D | D | Why replacing infinitely many subarcs is continuous |

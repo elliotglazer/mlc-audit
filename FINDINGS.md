@@ -1,6 +1,6 @@
 # Findings on cited statements and their use
 
-[Audit](audit/jaswal-audit.md) · [Register](register/README.md) · [Conventions](CONVENTIONS.md) · [Edition checks](register/OPEN.md)
+[Subsequent review](#subsequent-review) · [Original audit](audit/jaswal-audit.md) · [Register](register/README.md) · [Conventions](CONVENTIONS.md) · [Edition checks](register/OPEN.md)
 
 The entries below record issues identified while checking sources against the 21 December manuscripts. A proposed reading or replacement argument is the auditor’s assessment. It does not imply that a source author has issued a correction or that an independent reader has accepted the argument. The original verdict and its qualifications remain in the audit. Its opening answers address the five cross-paper objections. Section 14 records the later objections and the evidence for their disposition.
 
@@ -57,3 +57,38 @@ For CS15 v1 pp. 55–56, put $u=-1/x_i$ and choose its nearest integer $m$ with 
 ## E13
 
 **Properness in two directions.** T p. 156 uses N 9.1 twice. Properness over multiplier space supports a covering of a punctured multiplier disk. To continue the other repelling cycles over a parameter component $H$, use the bounded roots of $f_c^p(z)-z$ over each compact subset of $H$. They are simple throughout $H$. Continuation for divisors preserves exact period. The covering splits over the simply connected component, and Harnack applies to the resulting positive harmonic functions. This supplies the parameter-space step separately. See [N-MULT-PROPER](register/topics/26.md#n-mult-proper), [N-PARAM-PROPER](register/topics/26.md#n-param-proper) and [H8](notes/H8.md).
+
+## Subsequent review
+
+**22 December 2026.** E01–E13 above are preserved from [the intake record](https://github.com/elliotglazer/mlc-audit/blob/d09a04a42482067bd596852522dd6057c765a248/FINDINGS.md). The following links give the current dispositions. Source access and the mathematical status of a particular use are separate questions. The [application register](verification/APPLICATIONS.md) gives the route used at each consumer.
+
+| Earlier issue | Action and downstream check |
+| --- | --- |
+| [E01](#e01) | Use the value-phase strip and pull back to zero. See [strip](verification/c/strip.md), [R4](verification/e/returns.md) and [the use in T](verification/h/h-first.md). |
+| [E02](#e02) | The [continuous disks](verification/c/moving.md) cover the child copy and the parent radius. The final chapter remains uncollated. |
+| [E03](#e03), [E04](#e04) | Use the [finite generator](verification/b/Generator.md), [rational closure](verification/b/KW-CLOSED.md) and [membership via closed sectors](verification/b/Membership.md). Apply the positive return at the unique critical vertex. The general mapping-schema statements are dispensable. |
+| [E05](#e05) | Apply the complex coefficient convention in [L8–L9](verification/e/charts.md), [J5e](verification/i/background.md) and [the recovery argument](verification/f/recovery.md). |
+| [E06](#e06)–[E08](#e08) | The [surface argument](verification/f/width.md) proves the incidence, end and single-period estimates. [A second calculation](verification/d/primitive.md) checks the factor from the regular cover through the final bound. |
+| [E09](#e09) | Replace the historical measure input by [the first-renormalization argument](verification/d/d-area.md), with [a check of the published proof and of null transfer](verification/f/finite-area.md). |
+| [E10](#e10) | The [limb and derivative proof](verification/g/G3.md) and [rotation calculation](verification/g/tuning.md) use the exact angle and period. [G4](verification/g/G4.md) keeps the bibliographic issue in view. |
+| [E11](#e11) | [R5–R6](verification/e/returns.md) handle unbounded unrestricted periods. Use [the copy test](verification/e/copies.md) after passing to simple returns. |
+| [E12](#e12) | These sign conventions concern comparisons only. [The actual record alternatives](verification/h/h-chain.md) use reduced angle denominators. See [G4](verification/g/G4.md). |
+| [E13](#e13) | Use [G1–G2](verification/g/G1.md) and [the T Appendix A cross-check](verification/h/cross.md) for the two projections, including the [exact-period exceptions](verification/g/G2.md). |
+
+## Objection records by topic
+
+The first eight collections contain 203 numbered mathematical or source-review entries and one further revision record, RB23. Several readers tested the same objection. The counts include questions that were resolved without changing the conclusion. They are not counts of distinct errors. The ninth collection records the coordinating review. Each index specifies its version and links to the evidence.
+
+| Record | Main subject |
+| --- | --- |
+| [RA01–RA23](verification/a/findings.md) | Fibers, rational lines and open neighborhoods |
+| [RB01–RB23](verification/b/findings.md) | Laminations, sectors, marked uniqueness and individual straightening |
+| [RC01–RC17](verification/c/findings.md) | Landing, strips, composition and motions |
+| [RD01–RD34](verification/d/findings.md) | Area, quotient, algorithms, bounded disks and the primitive estimates |
+| [RE01–RE18](verification/e/findings.md) | Finite levels, level order, bounded type and chart compactness |
+| [RF01–RF29](verification/f/findings.md) | Primitive amplification, quantitative recovery, Julia sets and the area transfer |
+| [RG01–RG15](verification/g/findings.md) | Uniform charts, exceptional periods and limbs |
+| [RH01–RH45](verification/h/findings.md) | Record estimates, sibling access, root coordinates and continuous chains |
+| [RI01–RI14](verification/i/findings.md) | Postcritical claims, finite certificates, scope, normalizations and assembly |
+
+The [submission inventory](verification/notes.json) keeps the submitted and retained digests distinct. A hash recorded by a reviewer refers to that stage only. The historical [source tables](register/OPEN.md) still mark every earlier open comparison. An alternate proof of an application does not certify the source edition or the unrestricted scope of the original attribution. The findings are author assessments using AI-assisted readings, without independent human adjudication.

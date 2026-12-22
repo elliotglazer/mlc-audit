@@ -46,3 +46,79 @@ $$
 \end{aligned}
 $$
 Thus $\Re P_c^4(0)\le .027^2-1.248^2-.666<-2$ and $|c|<2$. This excludes equality in $M$. The angles of the caption are consistent too. In cyclic order the numerators modulo $31$ are $5,9,10,18,20$, and doubling shifts by two places. The shortest gap is from $9$ to $10$. No plotted pixel is being used as evidence.
+
+## Application decisions at the fixed revision
+
+The second column lists the consuming site IDs and pages of the original register. Evidence references are [R1–R7](returns.md), [C1–C5](copies.md), [B1–B7](bounded.md), [D1–D4](dl.md), [L1–L9](charts.md), [X1–X5](../d/cross.md) and Y1 above. Each entry concerns only the indicated use. A proof of the portion consumed does not upgrade an unverified edition comparison.
+
+### 01 · Finite and bounded cases
+
+| ID | Consumers | Decision and evidence |
+| --- | --- | --- |
+| YC-FIN | F006 · F p. 2 · F023 · F p. 3 · F071 · F p. 9 · P006 · P p. 2 · T002 · T p. 2 · F133 · F p. 19 · F134 · F p. 19 | R6–R7, B1. The printed Theorem III and the implication from a Hubbard tower to unbounded restrictions cover finite classical depth, including neutral parameters. |
+| YC-LOG | N006 · N p. 2 · N066 · N p. 28 | Y1. The return polynomial has degree $2^p$. The logarithm disk has the required sign and the factor $p$ after conversion to turns. See also the strict caption check on N p. 27. |
+| YC-OLD | N013 · N p. 3 · N029 · N p. 4 · N030 · N p. 4 | Y1. Fixed-component shrinking survives the constant issue on p. 478. The old assertion has no uniformity over varying components. |
+| YC-COMP | F043a · F p. 5 · F043b · F p. 5 · F043c · F p. 5 · F043d · F p. 5 · T010a · T p. 2 · T010b · T p. 2 · T010c · T p. 2 · T010d · T p. 2 · N005a · N p. 2 · N005b · N p. 2 | Y1. Historical attribution only. The numerical source is I.B and the torus argument of topic 05 is independent of this attribution. |
+| DL-TYPE | F015 · F p. 2 · F077 · F p. 9 · F078 · F p. 9 · F079 · F p. 9 · F081 · F p. 10 · P024 · P p. 4 · P146 · P p. 28 | B2, C1–C3. Simple periods count absolute iterates. The one-sided comparison uses each level and does not need exclusivity. Mixed types are included. |
+| DL-BEAU | F052 · F p. 7 · F080 · F p. 10 · F101 · F p. 13 · P036 · P p. 4 | B2, B4, D1–D4. Theorem A supplies the uniform late bound. Halve it for genuine representatives. Direct widths address the final depth indexing. |
+| DL-MLC | F008 · F p. 2 · F025 · F p. 3 · F080 · F p. 10 · F164 · F p. 21 · P012 · P p. 2 · P025 · P p. 4 · N038c · N p. 4 · T004 · T p. 2 | B1–B2. Theorem B applies to the original bounded-type parameter after increasing the bound for its prefix, and gives the ambient pointwise conclusion. |
+| DL-COPY | F134 · F p. 19 · P146 · P p. 28 · P173 · P p. 44 · Audit §15 | C1–C4. Qualified replacement for the compressed §2.2.4 and its unpublished reference. Recover the actual period, then distinguish the center, and exclude the satellite root. Separate proof for §15. |
+| DL-NEST | F056 · F p. 7 · F086 · F p. 11 | B1–B2. The bounded case follows from the published bounds and the Rigidity Theorem. F 4.3 for arbitrary types uses periodic separations only after the ambient result. |
+| DL-HIST | F098 · F p. 13 · F112 · F p. 15 | B2. Context. Theorems C and D on p. 100 concern hyperbolicity and self-similarity. The disk conclusion needs additional work in B4–B7. |
+| DL-JUL | F175 · F p. 22 | B2. Context. Dynamical connectivity is reported in the abstract. No inference of it from parameter Theorem B alone enters F 1.1–1.2. |
+
+### 08 · Renormalization and limits
+
+| ID | Consumers | Decision and evidence |
+| --- | --- | --- |
+| MC-SIMPLE | F060 · F p. 7 · P138 · P p. 27 | R1–R4, C1–C3. The central phase is unique at fixed period. Contacts in the simple case are the non-cutting marked contacts, with repulsion at any actual contact. |
+| MC-TOWER | F133 · F p. 19 · P154 · P p. 29 · F 4.1 · P B.2 | R1–R7. Unbounded unrestricted periods give arbitrarily long strings of proper copies. The same arguments yield repulsion and exclusion of periodic postcritical points. The empty-interior step invokes the Fatou argument of topic 09. |
+| MC-ORDER | P155 · P p. 30 | R4, C1–C3. A prescribed simple period occurs in the prefix chain. Divisibility gives the central and translated inclusions and cofinality. |
+| MC-PRIME | N068 · N p. 29 | C3. A prime quotient excludes a hidden intermediate simple period. The chosen angle is reduced and compactness supplies a member of the infinite nest. |
+| MC-PARENT | P147 · P p. 28 | R4, C3. A shared point in two parents must be fixed by their return, forcing it into two disjoint siblings. |
+| MC-SAT | P148 · P p. 28 · P175 · P p. 44 | C2–C4. The inner satellite contact pulls back under the parent hybrid conjugacy and central uniqueness. This excludes a satellite last step at a disjoint return. |
+| MC-VALUE | T056 · T p. 15 | C5. Over the critical value both sheets occur in the final factor. Pulling back gives the central indexing, independence and the puncture exclusion. |
+| MC-OVER | P153 · P p. 29 | R2, L3. The common invariant set and critical degree put the whole degree on the intersection component. Each old filled set agrees with the restriction. |
+| MC-NEST | P170 · P p. 41 | R2, L5. All inverse sheets are already accounted for on the inner restriction. The analytic unit assertion further requires L6. |
+| MC-CLASS | P166 · P p. 40 · P167 · P p. 40 | R4, C1, L4. At a copy the connected return from P 6.1 has the same central filled set and class. The possible disconnected case of P 8.1(b) is separate. |
+| MC-GERM | P184 · P p. 50 · P185 · P p. 50 | R1, R4, L5. Identify the inverse charts locally after the common backward orbit argument, shrink along the whole itinerary and straighten. |
+| MC-B14 | P263 · P p. 65 · P264 · P p. 65 | R1, R4, L5. After discarding degree-one stages, fixed-period uniqueness followed by a common restriction identifies the normalized polynomials. |
+| MC-CONN | P168 · P p. 41 | L4. Compact retention of all critical coordinates passes to every fixed time, before taking the limiting straightening. |
+| MC-FULL | P246 · P p. 61 | R1, R4. Transfer each noncentral phase using the univalent complementary iterate. No general assertion of fullness under continuous images is necessary. |
+| MC-KERNEL | P178 · P p. 44 | L1, L4. The marked connected neighborhood lies in the kernel. The printed radius on P p. 44 is $b/2$ times the diameter. |
+
+### 12 · Lyubich’s return operator
+
+| ID | Consumers | Decision and evidence |
+| --- | --- | --- |
+| LY-WORD | F014 · F p. 2 · F059 · F p. 7 · F061 · F p. 7 · F062 · F p. 7 · P139 · P p. 27 · P141 · P p. 27 | C1, C3. Maximal proper copies give a finite factorization of each copy. Prefix cancellation gives uniqueness and multiplication at centers gives the absolute period. |
+| LY-LAST | F063 · F p. 7 · P145 · P p. 28 | C1, C3. A satellite suffix and the main-cardioid attachment give the two implications, with mixed parents allowed. |
+| LY-RETURN | F058 · F p. 7 · P136 · P p. 27 · P137 · P p. 27 · P222 · P p. 58 | C1–C3. Keep primitive roots and delete the satellite root in the return locus. The parameter label extends to all roots. |
+| LY-PREFIX | F070 · F p. 8 · F085 · F p. 10 · F109 · F p. 14 · F115 · F p. 15 | C1, R6, B1, B4. A proper suffix excludes the predecessor root. Straightening removes the outer letter and composition restores it in the correct order. |
+| LY-PRIM | P144 · P p. 28 · P174 · P p. 44 · P180 · P p. 47 | C2–C4, L7. The primitive root remains in the domain. Disjointness detects the last letter. The component condition then identifies the desired center. C1 also verifies the whole attracting component in P 10.2. |
+| LY-GERM | F102 · F p. 14 · F103 · F p. 14 · F104 · F p. 14 · P265 · P p. 65 · S002 · S p. 15 | L5. The analytic coordinate is the normalized connected germ on a common disk. Taylor functionals and tangent variations are interpreted in that slice. |
+| LY-PROD | F106 · F p. 14 · F107 · F p. 14 · P169 · P p. 41 · P266 · P p. 65 | L4–L5, B4. Product continuity applies to connected limits and uniqueness on the common germ determines the polynomial parameter. |
+| LY-OPEN | F111 · F p. 14 · F 5.5 | B5, L5. Attracting cycles persist with their finite orbit in the restriction. The immediate basin retains the critical point. Period shortening preserves attraction. |
+| LY-ANALYTIC | F110 · F p. 14 · F129 · F p. 18 · P177 · P p. 44 | L5, B6. Compact finite itineraries give local normalized analytic iteration, sufficient on the chosen slices. No extension through a deleted root is used. |
+| LY-LEAF | F108 · F p. 14 · F122 · F p. 16 · P073 · P p. 7 | L6, L8, B5. The hybrid leaf has codimension one and a polynomial transversal. A hybrid conjugacy path connects the designated germs. |
+| LY-GRAPH | P171 · P p. 42 · S004 · S p. 17 | L6, L9. Bounded graph slopes and vertical isolation exclude other nearby plaques of the same class. Density after coefficient correction preserves a nonzero differential. |
+| LY-TRANS | P176 · P p. 44 · S005 · S p. 19 | L6–L7. Injectivity on all nearby connected outputs and a two-coefficient immersion check give a simple zero, including at a primitive root. S uses the same kernel. |
+| LY-EXT | F095 · F p. 13 · P022 · P p. 3 | B3. Local inverse charts and compactness suffice for a fixed primitive prefix. The distortion factor need not be uniform over unrelated copies. |
+| LY-CUSP | F096 · F p. 13 | B3. Context. Local quasisymmetry and the regular satellite arc exclude extension to the model cusp. |
+| LY-HAIR | F097 · F p. 13 | B2. Context. The relative exterior gaps of §9.2 are different quantities from the interior disks in B7. |
+
+### 13 · Bounded combinatorics and analytic dependence
+
+| ID | Consumers | Decision and evidence |
+| --- | --- | --- |
+| LY-REALIZE | F053 · F p. 7 · F099 · F p. 13 · F100 · F p. 13 · F113 · F p. 15 · F114 · F p. 15 · P035 · P p. 4 | B2, B4. Prepend the uniform cutoff and shift back. This supplies simultaneous bounds at every time including time zero for each infinite future. |
+| LY-SHIFT | F116 · F p. 15 · F117 · F p. 15 | B4. Retain the past on the natural extension. Only continuous projection and the shift identity are needed on the germs. |
+| LY-SPLIT | F118 · F p. 15 | B4. The contracting subspace is horizontal and the unstable line varies continuously on the two-sided extension. |
+| LY-DISK | F119 · F p. 15 · F120 · F p. 15 · F121 · F p. 15 | B4, X2 and X4. Use the graphs for a fixed block before taking forward images. The scalar construction also gives inverse branches on whole round disks. |
+| LY-HOL | F123 · F p. 16 · F124 · F p. 16 | B5, X3. Two-sided local connected correspondence produces nearby attracting germs. The independent local argument uses persistence of intersections with nearby plaques. |
+| LY-K | F055 · F p. 7 · F125 · F p. 16 · F126 · F p. 16 | B5, X5. Increase the common bound to allow an unattained infimum. Only one initial quasiconformal chart is needed for the final transfer. |
+| LY-SEQ | F127 · F p. 17 · F128 · F p. 17 · F130 · F p. 18 | B6, L5. The graph tangent is nonzero. Coefficient tests and convergence in slices control one scalar derivative uniformly over the shift. |
+| LY-RADII | F 5.4 pp. 16–19 | B7. The first crossing argument requires only an adjacent-scale estimate. The relative disk factor survives the terminal transfer at every sufficiently small radius. |
+| LY-NORMAL | P164 · P p. 32 | L4. Reflected plane extensions fix $0,1,\infty$, giving convergence to the identity on bounded height ranges. |
+| LY-BEL | S001 · S p. 14 · F p. 16 | L8. Replace the printed absolute-value equation by the complex equation and apply DH85 I §3(b) or AB60. The moving contours avoid a holomorphic-inverse assumption. |
+| LY-GLUE | S003 · S p. 15 | L9. The corrected outputs, both connected, are compared after extending over a common annulus. Degree two removes the boundary obstruction even for disconnected initial data. |

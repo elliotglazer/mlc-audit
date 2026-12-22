@@ -9,7 +9,9 @@
     "evidence": [
       "e/bounded.md",
       "e/returns.md",
-      "e/sources.md"
+      "e/sources.md",
+      "c/composition.md",
+      "b/boundary.md"
     ]
   },
   "R02": {
@@ -21,7 +23,8 @@
     "text": "The marked parent and the chosen branch in turns give the disk on which N uses the limb estimate. Separate the root and continue the specified cycle.",
     "evidence": [
       "e/sources.md",
-      "g/G3.md"
+      "g/G3.md",
+      "g/tuning.md"
     ]
   },
   "R03": {
@@ -53,7 +56,8 @@
       "e/bounded.md",
       "e/dl.md",
       "e/sources.md",
-      "d/cross.md"
+      "d/cross.md",
+      "e/cross.md"
     ]
   },
   "R05": {
@@ -67,7 +71,10 @@
       "e/copies.md",
       "e/returns.md",
       "c/cross.md",
-      "i/certificates.md"
+      "i/certificates.md",
+      "b/boundary.md",
+      "c/composition.md",
+      "h/words.md"
     ]
   },
   "R06": {
@@ -83,7 +90,8 @@
     "text": "Use the published quasi-additivity paper for the specified marked surface and the regularizing cover. Restrict to the component traversed by the paths before estimating its sheet number.",
     "evidence": [
       "h/h-sources.md",
-      "f/width.md"
+      "f/width.md",
+      "d/primitive.md"
     ]
   },
   "R07": {
@@ -97,7 +105,8 @@
     "evidence": [
       "h/h-sources.md",
       "f/width.md",
-      "f/constants.md"
+      "f/constants.md",
+      "d/primitive.md"
     ]
   },
   "R08": {
@@ -132,7 +141,8 @@
     "evidence": [
       "c/applications.md",
       "c/editions.md",
-      "g/G2.md"
+      "g/G2.md",
+      "g/tuning.md"
     ]
   },
   "R10": {
@@ -155,14 +165,17 @@
       "MIL-STRIP"
     ],
     "title": "Marked strip and composition",
-    "text": "The homeomorphic tuning has the value-phase return off its root. Move the closed strip there and distinguish the degree-two pullback to the point phase. Use the marked straightening to identify the angle and period of a child.",
+    "text": "Construct value-phase disks in the open wake before identifying survivors. B proves the individual homeomorphism. C then proves composition and order by finite tests. The phase conversion over the critical point has degree two.",
     "evidence": [
       "c/strip.md",
       "c/moving.md",
       "c/applications.md",
       "e/copies.md",
       "b/boundary.md",
-      "c/composition.md"
+      "c/composition.md",
+      "g/tuning.md",
+      "h/words.md",
+      "e/cross.md"
     ]
   },
   "R12": {
@@ -243,7 +256,9 @@
       "h/h-sources.md",
       "e/copies.md",
       "e/charts.md",
-      "i/certificates.md"
+      "i/certificates.md",
+      "b/boundary.md",
+      "g/tuning.md"
     ]
   },
   "R17": {
@@ -263,7 +278,6 @@
     "code": "P",
     "ids": [
       "ORS-CONN",
-      "ORS-TEXT",
       "ORS-HG"
     ],
     "title": "The connectedness locus and hyperbolic components",
@@ -297,7 +311,9 @@
       "a/PERIODIC.md",
       "b/KW-CLOSED.md",
       "b/cross.md",
-      "b/periodic.md"
+      "b/periodic.md",
+      "a/neighborhoods.md",
+      "e/cross.md"
     ]
   },
   "R20": {
@@ -306,12 +322,13 @@
       "FIB-TUNE"
     ],
     "title": "The full fiber equality",
-    "text": "Use the all-repelling and exceptional cases separately. The stronger identity for any simple tuning requires the marked argument in B. A classical-copy inclusion alone would be insufficient.",
+    "text": "Use preservation in the all-repelling and exceptional cases separately. A saturated image and the homeomorphism of the repelling sets identify entire components. This proves the full identity, beyond the inclusion consumed in shrinking arguments.",
     "evidence": [
       "a/FIBERS.md",
       "b/Membership.md",
       "a/cross.md",
-      "b/boundary.md"
+      "b/boundary.md",
+      "c/composition.md"
     ]
   },
   "R21": {
@@ -323,7 +340,9 @@
     "text": "The satellite intersection is preserved by a homeomorphism at the actual common point. It cannot occur for a disjoint cycle of phases.",
     "evidence": [
       "a/FIB-SOURCES.md",
-      "e/copies.md"
+      "e/copies.md",
+      "c/strip.md",
+      "e/returns.md"
     ]
   },
   "R22": {
@@ -348,7 +367,12 @@
       "e/returns.md",
       "e/copies.md",
       "c/cross.md",
-      "e/sources.md"
+      "e/sources.md",
+      "c/composition.md",
+      "h/words.md",
+      "b/boundary.md",
+      "i/comparisons.md",
+      "f/width.md"
     ]
   },
   "R23": {
@@ -363,7 +387,8 @@
     "evidence": [
       "e/charts.md",
       "e/returns.md",
-      "f/recovery.md"
+      "f/recovery.md",
+      "e/copies.md"
     ]
   },
   "R24": {
@@ -378,7 +403,9 @@
     "evidence": [
       "i/phase-collars.md",
       "e/returns.md",
-      "f/finite-boundary.md"
+      "f/finite-boundary.md",
+      "e/cross.md",
+      "a/neighborhoods.md"
     ]
   },
   "R25": {
@@ -410,7 +437,8 @@
     "evidence": [
       "i/dynamics.md",
       "i/background.md",
-      "i/comparisons.md"
+      "i/comparisons.md",
+      "d/d-consequences.md"
     ]
   },
   "R27": {
@@ -442,7 +470,9 @@
       "c/moving.md",
       "b/boundary.md",
       "c/composition.md",
-      "a/neighborhoods.md"
+      "a/neighborhoods.md",
+      "g/tuning.md",
+      "e/cross.md"
     ]
   },
   "R29": {
@@ -484,7 +514,8 @@
     "evidence": [
       "b/KW-CLOSED.md",
       "b/Applications.md",
-      "a/cross.md"
+      "a/cross.md",
+      "b/periodic.md"
     ]
   },
   "R32": {
@@ -543,7 +574,9 @@
       "b/Applications.md",
       "b/Membership.md",
       "a/cross.md",
-      "b/boundary.md"
+      "b/boundary.md",
+      "c/composition.md",
+      "e/returns.md"
     ]
   },
   "R36": {
@@ -553,8 +586,7 @@
       "LY-LAST",
       "LY-RETURN",
       "LY-PREFIX",
-      "LY-PRIM",
-      "LY-GERM"
+      "LY-PRIM"
     ],
     "title": "Composing, uncomposing and recognizing copies",
     "text": "Use C1–C5 with the fixed-period return and its conjugate restriction. A last satellite letter retains its type after the prefix. Separate the root before any restriction that excludes it.",
@@ -562,7 +594,10 @@
       "e/copies.md",
       "e/returns.md",
       "c/applications.md",
-      "c/composition.md"
+      "c/composition.md",
+      "b/boundary.md",
+      "c/cross.md",
+      "h/words.md"
     ]
   },
   "R37": {
@@ -589,7 +624,8 @@
       "e/bounded.md",
       "d/d-area.md",
       "h/h-first.md",
-      "e/sources.md"
+      "e/sources.md",
+      "f/finite-area.md"
     ]
   },
   "R39": {
@@ -598,9 +634,7 @@
       "LY-PROD",
       "LY-OPEN",
       "LY-ANALYTIC",
-      "LY-LEAF",
-      "LY-GRAPH",
-      "LY-TRANS"
+      "LY-LEAF"
     ],
     "title": "Analytic product and tangent directions",
     "text": "Use the published Lyubich charts on a common representative when comparing maps. Check transversality in the one-dimensional vertical direction and keep the inverse-holonomy problem separate.",
@@ -651,7 +685,8 @@
     "evidence": [
       "e/bounded.md",
       "d/cross.md",
-      "e/charts.md"
+      "e/charts.md",
+      "e/dl.md"
     ]
   },
   "R43": {
@@ -667,7 +702,8 @@
     "evidence": [
       "e/bounded.md",
       "e/sources.md",
-      "d/cross.md"
+      "d/cross.md",
+      "e/dl.md"
     ]
   },
   "R44": {
@@ -705,7 +741,9 @@
       "f/dispositions.md",
       "f/width.md",
       "f/recovery.md",
-      "../notes/H3.md"
+      "../notes/H3.md",
+      "d/primitive.md",
+      "i/dynamics.md"
     ]
   },
   "R46": {
@@ -732,7 +770,8 @@
       "f/dispositions.md",
       "f/width.md",
       "f/constants.md",
-      "h/h-sources.md"
+      "h/h-sources.md",
+      "d/primitive.md"
     ]
   },
   "R47": {
@@ -744,7 +783,8 @@
     "text": "Separate primitivity of the last letter from maximality of a copy. No bound restricted to maximal copies is used to obtain the arbitrary-ancestry estimate.",
     "evidence": [
       "f/dispositions.md",
-      "e/copies.md"
+      "e/copies.md",
+      "c/composition.md"
     ]
   },
   "R48": {
@@ -812,25 +852,20 @@
   "R51": {
     "code": "D",
     "ids": [
-      "LB-SHRINK",
-      "LB-QUOT",
-      "LB-NULL",
-      "LB-PER",
-      "LB-EXAMPLE",
       "LB-REALM",
       "LB-JULIA",
-      "JJ-BOUNDS",
-      "LY97-COPY"
+      "JJ-BOUNDS"
     ],
     "title": "The actual Julia argument",
-    "text": "The finite-boundary construction and phase control are given for P’s cofinal primitive levels. They avoid a stronger theorem about real maps or a draft theorem with different quantifiers. The finite landing partition uses connectedness of the classical copy.",
+    "text": "The finite-boundary construction and phase control apply to a cofinal sequence of primitive levels in P. They avoid invoking the Julia criterion at a different scope or using a draft theorem.",
     "evidence": [
       "f/dispositions.md",
       "f/finite-boundary.md",
       "f/recovery.md",
       "i/phase-collars.md",
       "../notes/H5.md",
-      "a/neighborhoods.md"
+      "a/neighborhoods.md",
+      "e/cross.md"
     ]
   },
   "R52": {
@@ -883,7 +918,9 @@
       "d/d-sources.md",
       "e/returns.md",
       "e/copies.md",
-      "f/finite-area.md"
+      "f/finite-area.md",
+      "c/composition.md",
+      "c/cross.md"
     ]
   },
   "R56": {
@@ -899,7 +936,8 @@
     "evidence": [
       "d/d-model.md",
       "d/d-consequences.md",
-      "../notes/H6.md"
+      "../notes/H6.md",
+      "h/h-passage.md"
     ]
   },
   "R57": {
@@ -971,7 +1009,8 @@
       "g/G1.md",
       "g/G2.md",
       "g/G4.md",
-      "../notes/H8.md"
+      "../notes/H8.md",
+      "h/cross.md"
     ]
   },
   "R62": {
@@ -986,7 +1025,8 @@
     "evidence": [
       "g/G3.md",
       "g/G4.md",
-      "g/G1.md"
+      "g/G1.md",
+      "g/tuning.md"
     ]
   },
   "R63": {
@@ -1019,7 +1059,9 @@
     "evidence": [
       "g/G3.md",
       "g/G4.md",
-      "c/strip.md"
+      "c/strip.md",
+      "a/neighborhoods.md",
+      "b/Membership.md"
     ]
   },
   "R65": {
@@ -1105,14 +1147,17 @@
       "P-LC"
     ],
     "title": "Passing from levels to the parameter plane",
-    "text": "Use the repulsion and deletion arguments before shrinking. The closed-strip test and open-cap argument are distinct routes to ambient local connectivity, with the latter proving the additional full fiber identity.",
+    "text": "Use the repulsion and deletion arguments before shrinking. On classical towers the finite strip tests with exceptional-point deletion give an open neighborhood proof. The general fiber criterion combines saturation in the all-repelling set, the exceptional points and the open-cap argument.",
     "evidence": [
       "e/returns.md",
       "e/copies.md",
       "a/FIBERS.md",
       "b/Membership.md",
       "c/strip.md",
-      "a/neighborhoods.md"
+      "a/neighborhoods.md",
+      "b/boundary.md",
+      "c/composition.md",
+      "h/words.md"
     ]
   },
   "R70": {
@@ -1130,7 +1175,11 @@
       "f/width.md",
       "f/recovery.md",
       "f/finite-boundary.md",
-      "f/constants.md"
+      "f/constants.md",
+      "d/primitive.md",
+      "i/phase-collars.md",
+      "e/charts.md",
+      "a/neighborhoods.md"
     ]
   },
   "R71": {
@@ -1151,7 +1200,9 @@
       "h/h-root.md",
       "h/h-chain.md",
       "e/bounded.md",
-      "g/cross.md"
+      "g/cross.md",
+      "h/words.md",
+      "d/d-model.md"
     ]
   },
   "R72": {
@@ -1166,7 +1217,8 @@
       "g/G2.md",
       "h/h-first.md",
       "h/cross.md",
-      "g/cross.md"
+      "g/cross.md",
+      "g/tuning.md"
     ]
   },
   "R73": {
@@ -1183,7 +1235,10 @@
       "d/d-area.md",
       "i/certificates.md",
       "g/G1.md",
-      "g/G2.md"
+      "g/G2.md",
+      "f/finite-area.md",
+      "e/dl.md",
+      "d/cross.md"
     ]
   },
   "R74": {
@@ -1218,7 +1273,94 @@
       "g/G3.md",
       "g/G4.md",
       "h/cross.md",
-      "g/cross.md"
+      "g/cross.md",
+      "g/tuning.md"
+    ]
+  },
+  "R75": {
+    "code": "C",
+    "ids": [
+      "ORS-TEXT"
+    ],
+    "title": "Original statement of the two conjectures",
+    "text": "The Orsay conjectures fix the wording. Neither conjecture is assumed as an input.",
+    "evidence": [
+      "a/FIB-SOURCES.md",
+      "c/editions.md"
+    ]
+  },
+  "R76": {
+    "code": "P",
+    "ids": [
+      "LY-GERM"
+    ],
+    "title": "Topology of a germ",
+    "text": "Use the finite convergent Banach slices and compact restriction. A single fixed disk for all germs is unnecessary.",
+    "evidence": [
+      "e/charts.md",
+      "e/sources.md",
+      "e/bounded.md",
+      "d/cross.md"
+    ]
+  },
+  "R77": {
+    "code": "D",
+    "ids": [
+      "LY-GRAPH",
+      "LY-TRANS"
+    ],
+    "title": "Equation and parameter multiplicity",
+    "text": "Use the local analytic class projection and a transverse direction. On the parameter curve, control relative variation of nearby disjoint plaques before counting zeros.",
+    "evidence": [
+      "e/charts.md",
+      "f/finite-area.md",
+      "d/primitive.md",
+      "h/h-sources.md"
+    ]
+  },
+  "R78": {
+    "code": "D",
+    "ids": [
+      "LB-SHRINK",
+      "LB-QUOT"
+    ],
+    "title": "Singleton intersection and continuous quotient",
+    "text": "Apply the periodic criterion only after the global parameter theorem, then identify the quotient by continuity and compactness. The particular disk model needs a further argument.",
+    "evidence": [
+      "f/dispositions.md",
+      "a/PERIODIC.md",
+      "a/FIBERS.md",
+      "d/d-model.md"
+    ]
+  },
+  "R79": {
+    "code": "D",
+    "ids": [
+      "LB-PER",
+      "LB-EXAMPLE",
+      "LY97-COPY"
+    ],
+    "title": "Simple levels and existence",
+    "text": "Use the individual copy, the phase statement and the order of words before taking a nested intersection. Existence does not require uniqueness of the limit point.",
+    "evidence": [
+      "f/dispositions.md",
+      "b/boundary.md",
+      "c/composition.md",
+      "e/copies.md",
+      "e/returns.md"
+    ]
+  },
+  "R80": {
+    "code": "D",
+    "ids": [
+      "LB-NULL"
+    ],
+    "title": "Boundary detours",
+    "text": "Use the shrinking assertion for distinct bounded components of the locally connected filled set at the reference center before replacing arcs.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/width.md",
+      "b/Generator.md"
     ]
   }
 }

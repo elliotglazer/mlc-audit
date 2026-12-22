@@ -2,7 +2,7 @@
 
 [Current application register](APPLICATIONS.md) · [Scope](../PROJECT.md) · [Intake register](../register/README.md) · [Findings](../FINDINGS.md) · [Research guide](../RESEARCH.md) · [Computation replay](../COMPUTATIONS.md)
 
-**Working checkpoint, 22 December 2026.** All decisions here are provisional until the final read. In particular, the single-copy construction in B and the composition proof in C are additional arguments undergoing cross-checks. The report at [0ab63ff7](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) and the application register at [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248) are distinct baselines. This set of notes tests the proof beyond those assessments. Source-access warnings for older attributions remain historical facts even when a new argument supplies the needed inference. Use [the file inventory](../register/FILES.md) for the exact manuscript hashes. Page numbers in these notes refer to that set of five files.
+**Working checkpoint, 22 December 2026.** The eight parallel readings and their cross-checks are now recorded. The assembled assessment remains in preparation. The report at [0ab63ff7](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) and the application register at [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248) are distinct baselines. This set of notes tests the proof beyond those assessments. Source-access warnings for older attributions remain historical facts even when a new argument supplies the needed inference. Use [the file inventory](../register/FILES.md) for the exact manuscript hashes. Page numbers in these notes refer to that set of five files.
 
 ## Reading order
 
@@ -15,6 +15,7 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [When the connected neighborhoods can be chosen open](a/neighborhoods.md)
 - [Independent checks of the arbitrary simple tuning argument](a/cross.md)
 - [Topic 07 source and application record](a/FIB-SOURCES.md)
+- [Objections concerning fibers, tuning and neighborhoods](a/findings.md)
 
 ## B. Rational laminations and simple tunings
 
@@ -25,6 +26,7 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [Endpoint and direction checks for periodic separation](b/periodic.md)
 - [Cross-check of the quadratic fiber argument](b/cross.md)
 - [Rational laminations and tuning at all-repelling parameters](b/Applications.md)
+- [Objections and revision history for rational laminations and the copy criterion](b/findings.md)
 
 ## C. Classical strips, motions and landing
 
@@ -34,6 +36,7 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [Verification record for classical tuning, portraits and landing](c/applications.md)
 - [Checking the passage from a return to a specified copy](c/cross.md)
 - [Editions used for the tuning and landing checks](c/editions.md)
+- [Classical tuning, landing and return findings](c/findings.md)
 
 ## D. Area, bounded scales and consequences
 
@@ -43,6 +46,7 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [Consequences after local connectivity and area zero](d/d-consequences.md)
 - [Independent check of the primitive width and parameter constants](d/primitive.md)
 - [Edition record for topics 19 and 20](d/d-sources.md)
+- [Objections on area, the model, consequences and cross-checks](d/findings.md)
 
 ## E. Returns and the finite and bounded cases
 
@@ -51,7 +55,9 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [The depth index in the published beau bound](e/dl.md)
 - [Compactness, the hybrid equation and its multiplicity](e/charts.md)
 - [Finite levels, bounded type and disks at all small radii](e/bounded.md)
+- [Independent checks of the strip, moving disks, phase collars and tuning order](e/cross.md)
 - [Source and application record for finite levels, bounded type and quadratic-like germs](e/sources.md)
+- [Objection record for finite levels, bounded type, return geometry and analytic charts](e/findings.md)
 
 ## F. Primitive geometry, explicit constants and Julia sets
 
@@ -62,6 +68,7 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [Application review of the primitive estimates](f/dispositions.md)
 - [Independent check of the finite-level area exception](f/finite-area.md)
 - [Version evidence for the primitive estimates](f/sources.md)
+- [Primitive estimates and finite-level area findings](f/findings.md)
 
 ## G. Multiplier charts, period and continuation
 
@@ -69,7 +76,9 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [G2. Critical values at one and the satellite exception](g/G2.md)
 - [G3. What the chart and multiplier estimates imply](g/G3.md)
 - [G4. Source comparisons and dispositions for topics 05, 21, 22, 23, 25 and 26](g/G4.md)
+- [Independent test of the boundary projection and cusp limit](g/tuning.md)
 - [Independent stress checks of the satellite argument](g/cross.md)
+- [Objection index for multipliers, limbs and the tuning cross-check](g/findings.md)
 
 ## H. Satellite records and shrinking
 
@@ -78,7 +87,9 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [Entry, root coordinates and inverse images](h/h-root.md)
 - [The sibling path, long chains and the final consumers](h/h-chain.md)
 - [Source edition check for the satellite review and related applications](h/h-sources.md)
+- [Composition, marked returns and prefix order](h/words.md)
 - [Independent check of the multiplier-chart argument](h/cross.md)
+- [Objections on the satellite argument and related inputs](h/findings.md)
 
 ## I. Additional dynamical proofs, certificates and background
 
@@ -87,6 +98,7 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [From the finite certificates to two whole primitive copies](i/certificates.md)
 - [What is imported from the comparison literature](i/comparisons.md)
 - [Shared analytic and topological inputs](i/background.md)
+- [Additional objections at the assembled argument](i/findings.md)
 
 ## Provenance
 
