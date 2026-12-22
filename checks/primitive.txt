@@ -1,0 +1,16 @@
+Period 59 passed. 438 arcs. Last exit detected by step 747
+  Largest subdivision denominator 268435456
+  Reciprocal conformal radius in [545429.971187340, 545429.971187341]
+  Distance / conformal radius in [4.403735834469206248, 4.403735834469206249]
+  Whole normalized radius < 4.403736
+  Multiplier real part in [4.919040700, 4.919040701]
+  Multiplier imaginary part in [-0.162803568, -0.162803567]
+  Center of period 3009 exceeds tip ratio by [3.10000407, 3.10000408] times 10^(-36)
+Period 2003 passed. 400 arcs. Last exit detected by step 25934
+  Largest subdivision denominator 536870912
+  Reciprocal conformal radius in [22481666633.581605076, 22481666633.581605077]
+  Distance / conformal radius in [4.413616897579105862, 4.413616897579105863]
+  Whole normalized radius < 4.413617
+  Multiplier real part in [4.942915883, 4.942915884]
+  Multiplier imaginary part in [-0.176141259, -0.176141258]
+  Center of period 96144 exceeds tip ratio by [6.99071267, 6.99071268] times 10^(-34)

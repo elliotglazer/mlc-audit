@@ -1,0 +1,13 @@
+P mass margin 713/33600
+S mass margin 1049/33600
+S2 log2(100*Ctot) < 2^256043 < 2^262144
+S9 upper tower indices {'1/c0': 2, '1/nu': 3, 'Theta1': 5, '1/s': 6, 'Theta2': 8, '1/b': 8, 'D*': 8, '1/t*': 9, '1/m0': 9, '1/eps': 10, 'R*': 11, 'Lambda': 12, '1/t1': 14, 'Theta3': 16, '1/t2': 17, 'Theta4': 19, 'Q': 21, 'Z': 24, 'S': 26, 'Gamma*': 28, 'k': 30, 'Craw': 32}
+P p. 2: 105.06676094 < 1/r < 105.06676096
+P p. 2: 3.72459836 < (center-tip)/r < 3.72459838
+T 14: 4169 word tests and 67200 circular gaps checked
+T 14, q=2: 55564 parent candidates and 2096980 gaps checked
+P jaswal-mandelbrot-primitive-copies.pdf SHA-256 matches
+S jaswal-mandelbrot-primitive-copies-constants.pdf SHA-256 matches
+N jaswal-nearly-neutral-cycles.pdf SHA-256 matches
+T jaswal-unbounded-denominators.pdf SHA-256 matches
+F jaswal-mandelbrot-locally-connected.pdf SHA-256 matches

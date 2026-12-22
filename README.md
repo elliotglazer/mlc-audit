@@ -1,0 +1,32 @@
+# Audit of Jaswal’s Mandelbrot papers
+
+**Working record · 22 December 2026**  
+[Read the audit](audit/jaswal-audit.md) · [Download the PDF](audit/jaswal-audit.pdf) · [Source versions and hashes](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md)
+
+This repository records a mathematical audit of the four preprints by Manvir Jaswal dated 21 December 2026, including the constants supplement. The review covers the proposed proof of local connectivity of the Mandelbrot set, the boundary area claim, and the quantitative statements that feed them.
+
+The written audit found no unresolved error that breaks the main argument **assuming the external results it invokes**. Checking the exact statements and conventions of those inputs is a separate part of this project. This is an AI-assisted working audit. No formal verification, independent endorsement or [Protocol A](https://github.com/elliotglazer/protocols/blob/ed51f74964c5fcddeb6ce0c517c1c1c4937b332a/Protocol_A.md) completion is claimed.
+
+## Where to start
+
+| File | Version | Audit sections | Question |
+| --- | --- | --- | --- |
+| [F](https://doi.org/10.5281/zenodo.25506929) | v3 | 1–2 | How do the four cases fit together, and what is needed for the area argument? |
+| [P and S](https://doi.org/10.5281/zenodo.25506930) | v3 and supplement | 3–4, 12–13 | Which bounds survive arbitrary ancestry, and what is proved about fibers? |
+| [N](https://doi.org/10.5281/zenodo.25506946) | v2 | 5 | Why is the multiplier chart uniform in the period? |
+| [T](https://doi.org/10.5281/zenodo.25506943) | v2 | 6–11 | Which estimates force an unbounded satellite nest to shrink? |
+
+Section 14 reviews sources. Section 15 gives independent certificates for two primitive copies, implying that the constant in P Theorem 1.1 exceeds $4.41361689757910$. Links to earlier research notes require access to the private `personal-research` repository. The five original PDFs remain on Zenodo.
+
+## Reproduce the finite checks
+
+Use Python 3.8 or later, standard library only. Run from the repository root.
+
+```sh
+python audit/check_jaswal.py
+python audit/check_primitive.py
+```
+
+Pass the directory containing the five original PDFs as the sole argument to `check_jaswal.py` to check their hashes as well. [Arithmetic and file identity](checks/arithmetic.txt) and [primitive certificates](checks/primitive.txt) were reproduced with CPython 3.12.14. The proofs explaining the scope of each finite test are in the audit. A successful run does not prove the analytic estimates.
+
+[SHA-256 of the original audit files](checks/audit.sha256)

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+audit/* -text
+*.pdf binary
