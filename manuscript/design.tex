@@ -1,0 +1,143 @@
+% Shared design for the three printable volumes. Each generated source is self-contained.
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[a4paper,inner=25mm,outer=25mm,top=25mm,bottom=24mm,
+  headheight=16pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,graphicx,booktabs,longtable,array,calc}
+\usepackage{iftex,etoolbox,xcolor,fancyhdr,fontspec,unicode-math}
+\usepackage{titlesec,tocloft,enumitem,microtype,xurl}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,BoldItalicFont=texgyrepagella-bolditalic.otf]
+\setsansfont{texgyreheros-regular.otf}[Scale=MatchLowercase,
+  BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf,
+  BoldItalicFont=texgyreheros-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=0.88]
+\setmathfont{texgyrepagella-math.otf}
+\definecolor{ink}{HTML}{162D40}
+\definecolor{ocean}{HTML}{00665D}
+\definecolor{clay}{HTML}{A44527}
+\definecolor{slate}{HTML}{506476}
+\definecolor{pale}{HTML}{BACCC9}
+\hypersetup{colorlinks=true,urlcolor=ocean,linkcolor=ocean,citecolor=ocean,
+  pdfdisplaydoctitle=true,bookmarksopen=true,bookmarksopenlevel=0,bookmarksdepth=2,
+  pdftitle={Mandelbrot local connectivity / @@title@@},
+  pdfauthor={MLC audit project},pdfsubject={Mathematical audit of Jaswal's 21 December 2026 preprints}}
+\pdfstringdefDisableCommands{\def\texttt#1{#1}\def\({}\def\){}}
+\urlstyle{same}
+\setcounter{tocdepth}{0}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.9pt plus 0.9pt minus 0.4pt}
+\setlength{\emergencystretch}{3em}
+\tolerance=1900
+\clubpenalty=6500
+\widowpenalty=6500
+\displaywidowpenalty=5000
+\predisplaypenalty=4500
+\postdisplaypenalty=600
+\setlist{topsep=4pt,parsep=4pt,itemsep=2.8pt,leftmargin=1.8em}
+\setlist[itemize]{label=\textcolor{ocean}{\textbullet}}
+\setlist[enumerate]{label=\textcolor{ocean}{\sffamily\bfseries\arabic*.}}
+\providecommand{\tightlist}{\setlength{\itemsep}{4.5pt}\setlength{\parskip}{2pt}}
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{4pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.23}
+\renewcommand{\contentsname}{In this volume}
+\renewcommand{\cfttoctitlefont}{\sffamily\bfseries\fontsize{23}{26}\selectfont\color{ink}}
+\renewcommand{\cftchapfont}{\sffamily\fontsize{10.4}{12}\selectfont\color{ink}}
+\renewcommand{\cftchappagefont}{\sffamily\bfseries\color{ocean}}
+\renewcommand{\cftchapleader}{\hfill}
+\setlength{\cftbeforechapskip}{2.3pt}
+\setlength{\cftbeforetoctitleskip}{0pt}
+\setlength{\cftaftertoctitleskip}{13pt}
+\newcommand{\seriesname}{MLC AUDIT\enspace\textcolor{clay}{/}\enspace @@roman@@}
+\newcommand{\shortname}{@@short@@}
+\newcommand{\lettertype}{\sffamily\bfseries\fontsize{8.7}{10.4}\selectfont}
+\newcommand{\setpaperhead}{
+  \fancyhf{}
+  \fancyhead[L]{{\lettertype\textcolor{slate}{\seriesname}}}
+  \fancyhead[R]{\sffamily\fontsize{9.3}{11}\selectfont\textcolor{slate}{\nouppercase{\leftmark}}}
+  \fancyfoot[L]{\sffamily\fontsize{8.7}{10}\selectfont\textcolor{slate}{\shortname}}
+  \fancyfoot[R]{\sffamily\bfseries\textcolor{ink}{\thepage}}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\footrulewidth}{0pt}}
+\pagestyle{fancy}
+\setpaperhead
+\fancypagestyle{plain}{\setpaperhead}
+\titleformat{\section}{\sffamily\large\bfseries\color{ocean}\raggedright}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 1pt}{3pt}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\raggedright}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{2pt}
+\renewcommand{\sectionmark}[1]{}
+\renewcommand{\subsectionmark}[1]{}
+\newcommand{\fileheading}[4]{%
+  \clearpage\linespread{1}\selectfont
+  \setlength{\parskip}{4.9pt plus .9pt minus .4pt}\phantomsection
+  \addcontentsline{toc}{chapter}{#1\texorpdfstring{\enspace}{ }#2}
+  \markboth{#2}{#2}
+  {\lettertype\textcolor{clay}{#1}\quad\textcolor{pale}{/}\quad
+    \href{#4}{@@sectiontype@@}\par}
+  \vspace{3pt}
+  {\sffamily\bfseries\fontsize{21.5}{24.9}\selectfont\color{ink}\raggedright #3\par}
+  \vspace{3.4pt}{\color{pale}\hrule height 0.75pt}\vspace{8pt}}
+\newsavebox{\formulabox}
+\newcommand{\formula}[1]{%
+  \sbox{\formulabox}{\(\displaystyle #1\)}%
+  \ifdim\wd\formulabox>\linewidth
+    \typeout{Fitted display at \the\inputlineno: \the\wd\formulabox\space to \the\linewidth}%
+    \resizebox{\linewidth}{!}{\usebox{\formulabox}}%
+  \else\usebox{\formulabox}\fi}
+\newcommand{\repo}{https://github.com/elliotglazer/mlc-audit}
+\begin{document}
+\raggedbottom
+\renewcommand{\setminus}{\mathbin{\backslash}}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\setlength{\parskip}{0pt}
+{\lettertype\textcolor{ocean}{MANDELBROT LOCAL CONNECTIVITY}\hfill
+\textcolor{slate}{RESEARCH AUDIT\enspace / \enspace @@roman@@}}\par
+\vspace{10pt}{\color{ink}\hrule height 1.1pt}
+\vspace*{25mm}
+{\sffamily\bfseries\fontsize{12}{15}\selectfont\color{clay}VOLUME @@roman@@\par}
+\vspace{8pt}
+{\sffamily\bfseries\fontsize{35.5}{40.5}\selectfont\color{ink}@@cover@@\par}
+\vspace{16pt}
+{\fontsize{15.2}{20.8}\selectfont\raggedright\color{slate}@@blurb@@\par}
+\vfill
+{\color{pale}\hrule height 0.6pt}
+\vspace{10pt}
+{\lettertype\color{ocean}READING ORDER\par}
+\vspace{8pt}
+{\sffamily\fontsize{11.3}{16.5}\selectfont\color{ink}
+I\hspace{13pt}\href{\repo/blob/@@rev@@/manuscript/audit.pdf}{The audit and its conclusions}\par
+II\hspace{10pt}\href{\repo/blob/@@rev@@/manuscript/geometry.pdf}{Tuning, fibers and primitive geometry}\par
+III\hspace{7pt}\href{\repo/blob/@@rev@@/manuscript/parameters.pdf}{Satellite estimates and parameter space}\par}
+\vspace{17pt}
+{\color{pale}\hrule height 0.6pt}
+\vspace{9pt}
+{\small\raggedright Review of four preprints by Manvir Jaswal and a constants supplement,
+in the versions dated 21 December 2026. This is an AI-assisted mathematical audit.
+It carries no independent human or formal certification.\par}
+\vspace{18pt}
+{\lettertype\textcolor{slate}{@@edition@@}\hfill
+\href{\repo/tree/@@rev@@}{ELLIOTGLAZER / MLC-AUDIT}}
+\end{titlepage}
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\markboth{Contents}{Contents}
+\tableofcontents
+\par\vspace{11pt}{\color{pale}\hrule height 0.6pt}\vspace{6pt}
+{\small\raggedright @@guide@@\par}
+\vspace{6pt}
+{\small\sffamily\href{\repo/blob/@@rev@@/verification/APPLICATIONS.md}{Application register}
+\enspace\textcolor{clay}{/}\enspace
+\href{\repo/blob/@@rev@@/FINDINGS.md}{Findings}
+\enspace\textcolor{clay}{/}\enspace
+\href{\repo/blob/@@rev@@/RESEARCH.md}{Research notes}
+\enspace\textcolor{clay}{/}\enspace
+\href{\repo/blob/@@rev@@/COMPUTATIONS.md}{Reproduction guide}\par}
+\clearpage
+\pagenumbering{arabic}

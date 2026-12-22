@@ -1,0 +1,6 @@
+audit: 3058 inline, 75 display formulas. TeX matched.
+geometry: 7176 inline, 162 display formulas. TeX matched.
+parameters: 7148 inline, 204 display formulas. TeX matched.
+audit matched text, annotations and 800-pixel rendering f3d65922e194e3b7557331e32234f33cfbe18e5e8ba1826e5e8230e1a876eef6
+geometry matched text, annotations and 800-pixel rendering 9d1cc13d0b5778726c93a5688199be7ab3391abc404fb14305ca7511d547d75f
+parameters matched text, annotations and 800-pixel rendering 49a2cf3673670558642d63cb74cd8d6fc004b4d544a4c0d5d8fd454f1b0b8233

@@ -1,8 +1,8 @@
 # Reproducing the checks
 
-[Audit](audit/jaswal-audit.md) · [Outputs](checks/coverage.txt) · [File hashes](register/FILES.md)
+[Release checks](#whole-package-verification) · [Original report](audit/jaswal-audit.md) · [Outputs](checks/coverage.txt) · [File hashes](register/FILES.md)
 
-The snapshot was checked with CPython 3.12.14 and Poppler pdftotext 24.04.0. The Python programs use the standard library. No command here downloads data or requires a GitHub account. All commands start at the repository root. For checks against the original manuscripts, put the five PDFs in a separate directory called `papers` or supply a different path. Keep the original Zenodo filenames or use M.pdf for F, P.pdf, S.pdf, N.pdf and U.pdf for T.
+The original snapshot was checked with CPython 3.12.14 and Poppler pdftotext 24.04.0. The Python programs use the standard library. The verification commands operate locally without a GitHub account. Offline rebuilding requires a populated TeX cache. All commands start at the repository root. For checks against the original manuscripts, put the five PDFs in a separate directory called `papers` or supply a different path. Keep the original Zenodo filenames or use M.pdf for F, P.pdf, S.pdf, N.pdf and U.pdf for T.
 
 ## Arithmetic and analytic interpretation
 
@@ -51,7 +51,7 @@ The [driver](checks/replay.py) uses only the standard library, the two unchanged
 | Shrink the second parameter radius to $10^{-45}$ | The claimed parameter disk omits the tip |
 | Parse $10^{-81}$ | The input is off the $10^{-80}$ grid |
 
-These controls do not change any accepted input. The new [proof review of §15](verification/i/certificates.md) checks why the whole-circle cover, degree, markings and copy identification matter. Replaying the programs tests the finite assertions, including the coverage of the parameter circles. The passage from those assertions to statements about copies requires the analytic argument. The computations trust Python integer arithmetic, standard-library operations, process execution and the file system. Poppler is used only for the citation inventory.
+These controls do not change any accepted input. The new [proof review of §15](verification/i/certificates.md) checks why the whole-circle cover, degree, markings and copy identification matter. Replaying the programs tests the finite assertions, including the coverage of the parameter circles. The passage from those assertions to statements about copies requires the analytic argument. The computations trust Python integer arithmetic, standard-library operations, process execution and the file system. In this arithmetic replay Poppler is used only for the citation inventory.
 
 ## Tower comparison and sensitivity
 
@@ -72,4 +72,41 @@ python3 -B checks/current.py
 python3 -B checks/test_register.py
 ```
 
-The [current checker](checks/current.py) verifies the [submitted and retained digests](verification/notes.json) and ensures that every baseline ID has precisely one current review group. It rejects an empty group or duplicate assignment. The navigation test covers both multiword headings used by the proofs and explicit application anchors. These checks do not inspect mathematical meaning. The [current record](verification/APPLICATIONS.md) is derived from [groups.json](verification/groups.json) and the original catalog. To update it after a deliberate evidence change, run `python3 -B checks/current.py --build`. The original catalog and editions data remain the record at intake.
+The [current checker](checks/current.py) verifies the [submitted and retained digests](verification/notes.json) with the [later amendments](verification/corrections.json) and ensures that every baseline ID has precisely one current review group. It rejects an empty group or duplicate assignment. The navigation test covers both multiword headings used by the proofs and explicit application anchors. These checks do not inspect mathematical meaning. The [current record](verification/APPLICATIONS.md) is derived from [groups.json](verification/groups.json) and the original catalog. To update it after a deliberate evidence change, run `python3 -B checks/current.py --build`. The original catalog and editions data remain the record at intake.
+
+## Whole-package verification
+
+The recommended command verifies every tracked file in the tagged edition against [the manifest](checks/release.sha256), checks the registers, replays both sets of arithmetic tests, and compares the recorded outputs. Supply a directory with the [five input files](research/earlier/astra/investigations/M22/jaswal-sources.md). To include a complete typesetting check on a machine with the Tectonic packages cached, add the last flag shown below.
+
+~~~sh
+python3 -B checks/release.py --pdf-dir ../papers --rebuild
+~~~
+
+The audit used CPython 3.12.14, Git 2.39.5, Poppler 26.11.0, Pandoc 3.9 and Tectonic 0.17.0. There are no third-party Python module requirements. The PDF checks use the Poppler tools pdftotext and pdfinfo. The rebuild also uses pdftoppm. [The verifier](checks/release.py) compares the volume contents labels against each start page, checks the repository targets of links in the PDF annotations and looks for empty pages and replacement characters. It checks the shape of external URLs, not network availability. The [layout transcript](checks/print.txt) records formula counts and the stream digests from rendering all pages in order at 800 pixels on the long side.
+
+For just the file hashes use the first command below. This also works in an extracted release without Git. A Git checkout additionally checks coverage against the tracked paths. The second command does all checks against the supplied papers and the released PDFs without regenerating the manuscript. Omitting the input directory skips the full replay. The printed output says when this happens.
+
+~~~sh
+python3 -B checks/release.py --manifest-only
+python3 -B checks/release.py --pdf-dir ../papers
+~~~
+
+For a separate typesetting pass run the following from the root. The Python command checks that the standalone sources match the Markdown inputs and [design](manuscript/design.tex) with the specified Pandoc version. It leaves the sources alone. The next commands compile the released sources in a separate output directory. Tectonic needs its usual package cache, including TeX Gyre Pagella, Heros, Pagella Math and Latin Modern Mono. Remove the cache-only option on a first install if those packages must be fetched.
+
+~~~sh
+python3 -B checks/typeset.py
+mkdir -p build
+tectonic --untrusted -C --keep-logs --outdir build manuscript/audit.tex
+tectonic --untrusted -C --keep-logs --outdir build manuscript/geometry.tex
+tectonic --untrusted -C --keep-logs --outdir build manuscript/parameters.tex
+~~~
+
+Different PDF metadata can change a rebuilt byte digest. The stored PDF byte hashes identify the issued files. The rebuild test compares extracted page text, link annotations and all rendered page images in the recorded toolchain. It also rejects missing glyph reports, overfull boxes and unresolved references. A few underfull lines are typesetting diagnostics. Changes in fonts or Poppler may affect image or text comparisons and require a visual check. These comparisons and the formula counts check document production only.
+
+For a deliberate new edition, change the tag and date in the typesetting program and the version-specific checks, regenerate the TeX with the write option, rebuild and inspect the three PDFs, then copy them to the manuscript folder. Stage just the intended release files before running the following command. It rewrites the hash list for that checkout. Do not run it to check a received edition.
+
+~~~sh
+python3 -B checks/release.py --write-manifest
+~~~
+
+The SHA-256 list excludes itself. Its identity is fixed by the tagged commit. After staging the list, rerun the whole verification, then check a clean export. The [correction data](verification/corrections.json) let the current checker reverse the edits in RI29–31 before testing the earlier digests. A duplicate and malformed entry are also tried as negative controls for the manifest reader. The software checks do not establish the correctness of the analytic argument or the translation of the mathematics into tests.

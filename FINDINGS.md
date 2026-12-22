@@ -4,6 +4,28 @@
 
 The entries below record issues identified while checking sources against the 21 December manuscripts. A proposed reading or replacement argument is the auditor’s assessment. It does not imply that a source author has issued a correction or that an independent reader has accepted the argument. The original verdict and its qualifications remain in the audit. Its opening answers address the five cross-paper objections. Section 14 records the later objections and the evidence for their disposition.
 
+## Which errors were in the original papers?
+
+The clearest local omission I found in Jaswal’s five files is in the satellite argument on p. 156. It can be filled in a few lines. Other passages need care about the domain of an estimate or the meaning of a citation. I found no counterexample to a headline conclusion. The [assessment](manuscript/assessment.md) concerns the argument **with** the additions in this audit. The following examples distinguish their origins.
+
+### In the five manuscripts
+
+**A missing justification for continuation.** [T, p. 156](https://zenodo.org/api/records/25506943/files/jaswal-unbounded-denominators.pdf/content#page=156) invokes [N, Lemma 9.1](https://zenodo.org/api/records/25506946/files/jaswal-nearly-neutral-cycles.pdf/content#page=25) twice. The first use concerns the projection from pairs of parameters and cycles to their multipliers. Properness for this projection gives the finite covering used there. The second use needs holomorphic continuation of repelling cycles **over parameters** in the hyperbolic component $H$. A local coordinate and simple connectivity alone do not ensure that a lift can be continued to the end of a path.
+
+Here is the extra step. The polynomial $f_c^p(z)-z$ is monic of constant degree. Its roots stay bounded for $c$ in a compact subset of $H$. Every root is simple there, since the multiplier for the full iterate is a power of an attracting or repelling multiplier. Thus all roots form a finite covering over $H$. For every divisor of $p$, uniqueness of local continuation keeps its fixed points on the same sheets. Exact period is preserved. Since $H$ is simply connected the sheets split globally, and the logarithm of the modulus of a repelling multiplier is positive harmonic. This justifies the Harnack step in (A.30). The proof of N 9.1 already contains the relevant compactness and simple-root ideas. See [E13](#e13) and [the check of both projections](verification/h/cross.md).
+
+**Two domain checks.**
+
+* [T, Lemma 10.1, pp. 45–46](https://zenodo.org/api/records/25506943/files/jaswal-unbounded-denominators.pdf/content#page=45). The reduction sends $d\ge n$ to $d'=d-j$. For instance $d=n$ and $j=n-1$ give $d'=1$. The argument in phase zero works for every $d'\ge0$. [RH27](verification/h/findings.md#rh27) checks the available orbit length in that wider range.
+* [T, Lemma 16.8, pp. 85–86](https://zenodo.org/api/records/25506943/files/jaswal-unbounded-denominators.pdf/content#page=86). The stated conclusion uses the inner half disk. Cauchy estimates use a larger disk, where the output inverse at turn $j-1$ is not guaranteed by the stated radii alone. Define the outgoing error on the larger disk by $2-I(u_{j-1})-I(P)$, with $P$ given by the input inverse. The printed integral identity gives this formula. Evaluate the output inverse only on the smaller disk. This clarifies the argument without changing the estimate. See [RH33](verification/h/findings.md#rh33) and [the passage calculation](verification/h/h-passage.md).
+
+**A distinction in the final paper.** [F, §5, p. 16](https://zenodo.org/api/records/25506929/files/jaswal-mandelbrot-locally-connected.pdf/content#page=16) uses holonomy to find a connected germ above a nearby parameter in $M$. A quasiconformal extension with a uniform dilatation bound agrees there because the germ is connected. The maps need not agree elsewhere. [B5](verification/e/bounded.md#b5-holonomy-in-both-directions-and-the-attracting-disks) makes this reasoning explicit. I regard this as a clarification. See also [the other passages to read carefully](manuscript/reading.md#clarifications-to-the-manuscripts).
+
+### In cited works and in the audit
+
+* The critical-point label in [E01](#e01) is in Milnor. The path counterexample in [E06](#e06) concerns a literal reading of Kahn. Jaswal’s own Appendix A.5 supplies the block argument used for that count. The [28 source qualifications](register/OPEN.md) count applications that needed further checking. Some were questions of access to the precise edition.
+* [RI29](verification/ASSEMBLY.md#ri29) corrects **our** earlier claim $B+k\le 2k$. Fixing $k=2$ and increasing $p$ refutes it. [Jaswal’s p. 63](https://zenodo.org/api/records/25506943/files/jaswal-unbounded-denominators.pdf/content#page=63) uses the correct larger scale. [RI30](verification/ASSEMBLY.md#ri30) and [RI31](verification/ASSEMBLY.md#ri31) strengthen two arguments supplied by this audit. The [original report](audit/jaswal-audit.md) and intermediate versions remain available to compare.
+
 ## E01
 
 **Milnor’s critical mark.** In Mil00b §8, p. 319, the final sentence of the proof of Lemma 8.1 calls $c$ the critical point. For $c=-7/8$ the period-two multiplier is $1/2$ but $(f_c^2)'(c)=4c(c^2+c)=49/128$. The map at the critical-value phase has critical **value** $c$. A preimage of $c$ under $f_c^n$ passes through $0$ on the last step. Use the closed strip test on $f_c^{nj}(c)$, starting at $j=0$. For the central convention pull the restriction back by $f_c$. This corrects the label used for interpreting T 3.1 and the alternative test in audit §1. See [MIL-STRIP](register/topics/03.md#mil-strip), [MC-VALUE](register/topics/08.md#mc-value) and [H5](notes/H5.md).

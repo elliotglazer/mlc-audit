@@ -1,40 +1,48 @@
 # Audit of Jaswal’s Mandelbrot papers
 
-**Integrated review · 22 December 2026**
-[Assessment](manuscript/assessment.md) · [Revised reading](manuscript/reading.md) · [Proof notes](verification/README.md) · [Read the original audit](audit/jaswal-audit.md) · [Download the PDF](audit/jaswal-audit.pdf) · [Source versions and hashes](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md)
+**22 December 2026 · Private edition 1.0.0 · [Release record](RELEASE.md)**
 
-This repository records a mathematical audit of the four preprints by Manvir Jaswal dated 21 December 2026, including the constants supplement. The review covers the proposed proof of local connectivity of the Mandelbrot set, the boundary area claim, and the quantitative statements that feed them.
+[Read the assessment](manuscript/assessment.md) · [Find a claim](manuscript/assessment.md#reading-guide-by-claim) · [What needed correction](FINDINGS.md#which-errors-were-in-the-original-papers) · [Proof notes](verification/README.md) · [Findings](FINDINGS.md) · [Research handoff](RESEARCH.md)
 
-The [assembled assessment](manuscript/assessment.md) finds support for the conclusions with additional arguments and corrections. See [the integration checks](verification/ASSEMBLY.md) for the changes to the draft and to three proof notes. This is an AI-assisted working audit. No formal verification, independent endorsement or [Protocol A](https://github.com/elliotglazer/protocols/blob/ed51f74964c5fcddeb6ce0c517c1c1c4937b332a/Protocol_A.md) completion is claimed.
+**Finding.** With the corrections and additional arguments recorded here, the audit found no unresolved mathematical gap in the route to local connectivity of the Mandelbrot set, zero planar area of its boundary and the associated bounds in the [specified versions](PROJECT.md). In particular, the bounded-type estimate gives a disk in a hyperbolic component at every sufficiently small radius. Its radius fraction is uniform at a fixed combinatorial bound. The starting scale may depend on the parameter.
 
-## Theorem and convention register
+This finding concerns the five files below with the proof supplements in this repository. Some statements needed additional hypotheses or a replacement proof. The [assembly record](verification/ASSEMBLY.md) also identifies errors corrected in the audit itself. The status is **Protocol_A tracked author verification** of this mathematical audit. Eight parallel AI readers and a coordinating review supplied the checks. This work has no independent human endorsement or formal proof certificate. It makes no claim of acceptance by the mathematical community.
 
-[Browse by topic](register/README.md) · [Sources and editions](register/SOURCES.md) · [Citations in paper order](register/SITES.md) · [Conventions](CONVENTIONS.md) · [Findings](FINDINGS.md)
+## Manuscript
 
-The [current application record](verification/APPLICATIONS.md) links the proof notes for each ID. The second review supplies alternative arguments for all 28 uses that had an open source qualification. The additional checks are recorded in [the proof guide](verification/README.md). The [intake register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. The [earlier warnings](register/OPEN.md) remain available for comparison.
+| Volume | What to read | Files |
+| --- | --- | --- |
+| I | The audit and its conclusions, including the order of proof and the two finite examples | [PDF](manuscript/audit.pdf) · [TeX](manuscript/audit.tex) |
+| II | Tuning, fibers, primitive geometry, explicit bounds and Julia sets | [PDF](manuscript/geometry.pdf) · [TeX](manuscript/geometry.tex) |
+| III | Multiplier charts, satellite estimates, bounded type, boundary area and consequences | [PDF](manuscript/parameters.pdf) · [TeX](manuscript/parameters.tex) |
 
-Read [scope and dependencies](PROJECT.md) for the order of proof and [the research guide](RESEARCH.md) for the eight supplementary arguments, pinned earlier notes and remaining work. The [original audit snapshot](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) is unchanged.
+[Reading guide](manuscript/README.md) · [Detailed reading in Markdown](manuscript/reading.md) · [Proof order](PROJECT.md) · [Conventions](CONVENTIONS.md)
 
-## Where to start
+## Evidence
 
-| File | Version | Audit sections | Question |
-| --- | --- | --- | --- |
-| [F](https://doi.org/10.5281/zenodo.25506929) | v3 | 1–2 | How do the four cases fit together, and what is needed for the area argument? |
-| [P and S](https://doi.org/10.5281/zenodo.25506930) | v3 and supplement | 3–4, 12–13 | Which bounds survive arbitrary ancestry, and what is proved about fibers? |
-| [N](https://doi.org/10.5281/zenodo.25506946) | v2 | 5 | Why is the multiplier chart uniform in the period? |
-| [T](https://doi.org/10.5281/zenodo.25506943) | v2 | 6–11 | Which estimates force an unbounded satellite nest to shrink? |
+The [current register](verification/APPLICATIONS.md) records 323 applications in 80 groups. The [intake register](register/README.md) preserves the original 722 references in 699 brackets. Each of the [28 applications with a source qualification at intake](register/OPEN.md) has a direct justification for the required use. Several historical edition comparisons remain open. The added arguments avoid relying on agreement with those inaccessible editions. For the specific versions consulted see [sources](register/SOURCES.md), [fingerprints](register/FILES.md) and the edition notes in the [proof guide](verification/README.md).
 
-Section 14 reviews sources. Section 15 gives independent certificates for two primitive copies, implying that the constant in P Theorem 1.1 exceeds $4.41361689757910$. The [earlier research notes](research/earlier/README.md) can now be read here. The provenance links still point to the original private repository. The five original PDFs remain on Zenodo.
+The [original report](audit/jaswal-audit.md) and [original PDF](audit/jaswal-audit.pdf) preserve the earlier conditional assessment. Use the current volumes for the verdict. The [cumulative handoff](RESEARCH.md) links the intermediate revisions, [earlier mathematical notes](research/earlier/README.md), objections and repairs.
 
-## Reproduce the finite checks
+## Files examined
 
-Use Python 3.8 or later, standard library only. Run from the repository root.
+| Manuscript by Manvir Jaswal | Version | Sections of the detailed reading |
+| --- | --- | --- |
+| [F · The Mandelbrot set is locally connected](https://doi.org/10.5281/zenodo.25506929) | v3 | 1–2 |
+| [P · The size of primitive copies of the Mandelbrot set and local connectivity](https://doi.org/10.5281/zenodo.25506930) | v3 | 3, 12–13 |
+| [S · Explicit constants](https://zenodo.org/api/records/25506930/files/jaswal-mandelbrot-primitive-copies-constants.pdf/content) | Supplement to P v3 | 4 |
+| [N · Nearly neutral cycles of unicritical polynomials](https://doi.org/10.5281/zenodo.25506946) | v2 | 5 |
+| [T · Local connectivity of the Mandelbrot set at satellite parameters with unbounded denominators](https://doi.org/10.5281/zenodo.25506943) | v2 | 6–11 |
 
-```sh
-python audit/check_jaswal.py
-python audit/check_primitive.py
-```
+Section 14 checks additional sources and estimates. Section 15 establishes the separate strict lower bound $C>4.41361689757910$ for the universal radius constant of P 1.1. The [analytic identification](verification/i/certificates.md) is needed in addition to the integer calculations.
 
-Pass the directory containing the five original PDFs as the sole argument to `check_jaswal.py` to check their hashes as well. [Arithmetic and file identity](checks/arithmetic.txt) and [primitive certificates](checks/primitive.txt) were reproduced with CPython 3.12.14. The proofs explaining the scope of each finite test are in the audit. A successful run does not prove the analytic estimates.
+## Reproduce the audit checks
 
-[Reproduction and negative tests](COMPUTATIONS.md) · [SHA-256 of the original audit files](checks/audit.sha256) · [Citation comparison](checks/coverage.txt)
+From the repository root run the following commands. The second needs the five original PDFs in a separate directory, in this example a sibling directory named papers. See the [reproduction guide](COMPUTATIONS.md) for input names, tool versions, rebuilding the volumes and negative controls.
+
+~~~sh
+python3 -B checks/release.py --manifest-only
+python3 -B checks/release.py --pdf-dir ../papers
+~~~
+
+The finite tests check the certificates, arithmetic, file identities and coverage. The analytic proofs and source applications are reviewed in the manuscript and linked notes.
