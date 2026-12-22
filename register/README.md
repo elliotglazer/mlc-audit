@@ -1,7 +1,9 @@
 # Theorem and convention register
 
-**2026-12-22 · working snapshot**  
+**2026-12-22 · intake snapshot**
 [Audit](../audit/jaswal-audit.md) · [Conventions](../CONVENTIONS.md) · [Findings](../FINDINGS.md) · [Source checks](OPEN.md) · [Research notes](../RESEARCH.md)
+
+**[Current decisions and linked proofs](../verification/APPLICATIONS.md)** · The original statuses below belong to [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248). The updates are separate, so that an earlier source warning is never mistaken for a review of a later proof.
 
 Start with a [citation](SITES.md), a [work](SOURCES.md), or an [application ID](APPLICATIONS.md). The same shorthand can point to different papers. In particular, Jas26a in P means F, while Jas26a in F means P. Resolve it within its own paper before comparing claims.
 
@@ -19,7 +21,7 @@ Status describes the particular inference. It never certifies an entire paper. T
 
 ## Read by topic
 
-| Topic | Records | Open source checks marked W |
+| Topic | Records | W at intake |
 | --- | ---: | ---: |
 | [Finite and bounded cases](topics/01.md) | 11 | 0 |
 | [Surfaces, distortion and rays](topics/02.md) | 10 | 0 |

@@ -1,4 +1,6 @@
-# Applications by ID
+# Applications by ID at intake
+
+[Current decisions and proofs](../verification/APPLICATIONS.md)
 
 [Register](README.md) · [Source inventory](SOURCES.md) · [Citation order](SITES.md)
 

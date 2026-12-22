@@ -11,7 +11,7 @@ The written audit found no unresolved error that breaks the main argument **assu
 
 [Browse by topic](register/README.md) · [Sources and editions](register/SOURCES.md) · [Citations in paper order](register/SITES.md) · [Conventions](CONVENTIONS.md) · [Findings](FINDINGS.md)
 
-The [intake register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. [28 applications](register/OPEN.md) had an open source qualification at intake. Other entries use a narrower replacement argument or record historical comparisons.
+The [current application record](verification/APPLICATIONS.md) links the proof notes for each ID. The second review supplies alternative arguments for all 28 uses that had an open source qualification. These replacements remain under cross-check. The [intake register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. The [earlier warnings](register/OPEN.md) remain available for comparison.
 
 Read [scope and dependencies](PROJECT.md) for the order of proof and [the research guide](RESEARCH.md) for the eight supplementary arguments, pinned earlier notes and remaining work. The [original audit snapshot](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) is unchanged.
 

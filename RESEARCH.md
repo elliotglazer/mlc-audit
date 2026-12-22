@@ -33,6 +33,12 @@ These eight notes are original working arguments written for this audit. Their a
 | [H7](notes/H7.md) | The effective consequences in F §6 | [HER-SIGNED](register/topics/20.md#her-signed), [BRA-PIXEL](register/topics/20.md#bra-pixel) |
 | [H8](notes/H8.md) | The degree of the unicritical multiplier and the target curve | [MULT-D](register/topics/21.md#mult-d), [BG-GAP](register/topics/21.md#bg-gap) |
 
+## Parallel rechecks
+
+The [proof notes and cross-checks](verification/README.md) preserve new arguments in full. In the earlier review the difficult source attributions included the fiber theorem, rational laminations, the moving tuning family and the finite-level area exception. See the [periodic-side construction](verification/a/PERIODIC.md), [marked return argument](verification/b/Membership.md), [construction of continuous disks](verification/c/moving.md) and [finite-level reduction](verification/d/d-area.md). These are alternative justifications. The earlier references remain available for readers comparing the original routes.
+
+The [width calculation](verification/f/width.md) and [quantitative recovery](verification/f/recovery.md) should be read before the [sensitivity study](verification/f/constants.md). The old tower check accepted three artificial underestimates. The [new computation](COMPUTATIONS.md) tests the missing comparisons. For the two certified examples, the [new identification](verification/i/certificates.md) needs uniqueness at a fixed period on just the punctured copy. For the unbounded tail, [the long chain](verification/h/h-chain.md) should be read with the [near-one estimate](verification/g/G2.md). These checks use the final fixed prefix only after the record argument.
+
 ## Work identified at intake
 
 Start with the [open application list](register/OPEN.md). Compare the 2004 Schleicher volume, the 2000 Haïssinsky chapter, the 2012 Inou–Kiwi text, the modified Kiwi work and the 2005 Avila–Moreira printing. Read [the edition note for each work](register/SOURCES.md) before treating an accessible revision as interchangeable with the cited source. For Sch04 avoid substituting Sch00, which gives a different theorem. For IK12 the 2007 single-author draft is insufficient. The application record takes priority over coincidences of title or theorem number.

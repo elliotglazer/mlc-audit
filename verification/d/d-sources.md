@@ -1,0 +1,53 @@
+# Edition record for topics 19 and 20
+
+These file identities support [the area proof](d-area.md), [the model and tuning comparisons](d-model.md) and [the consequences](d-consequences.md). Review date 22 December 2026. The baseline is audit revision `d09a04a42482067bd596852522dd6057c765a248`. M and U as file IDs refer to F and T. The manuscript pages were read from extracts of these PDFs. The two local source notes H6 and H7 are the Markdown documents in `notes/` at that revision. Existing PDF aliases were checked against `register/FILES.md`. New file IDs here are ALS11, AM04 and the full-volume Shi95 scan. Source PDFs are not included.
+
+| Input | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [M](https://zenodo.org/api/records/25506929/files/jaswal-mandelbrot-locally-connected.pdf/content) | 2,333,010 | `96e28e9171933ce47965346e875ab0ab43d496b01b063132baa0a7338bdc078e` |
+| [P](https://zenodo.org/api/records/25506930/files/jaswal-mandelbrot-primitive-copies.pdf/content) | 889,020 | `bd0e4e19d6e090c20fd3b9c3c45fadbc60858caa55b6a278464444f721a61805` |
+| [U](https://zenodo.org/api/records/25506943/files/jaswal-unbounded-denominators.pdf/content) | 1,790,309 | `972244c47e4bc2a0ff60d0c53d8823016ce5ac875d9b1c671456da36c5ece6c5` |
+| [DL](https://pmihes.centre-mersenne.org/item/10.5802/pmihes.2.pdf) | 864,808 | `f0cc4e93bf0af094950fa4222e887797230848b74e04550c701b2a1186a2d2a8` |
+| [AM](https://arxiv.org/pdf/math/0306156) | 533,004 | `0177a449b6a9ec78717fc6591da22f764503acbbc49938bebb5c2907f3f1ba9f` |
+| [AMau](https://webusers.imj-prg.fr/~artur.avila/phpa.pdf) | 469,295 | `c1e66e66e8d44122fa59253974e85c93005d3ed843a2a3298a6d6cbb20919a38` |
+| [Dou86](https://websites.umich.edu/kochsc/douady.pdf) | 720,002 | `f7b25a62cfa32482dea20bc0a08c4481a117fdfb4f52096966c96b7c3e12dfc3` |
+| [Dou93](https://warwick.ac.uk/fac/sci/maths/people/staff/richards/descriptions_of_compact_sets_in_c_-_douady.pdf) | 1,224,524 | `e6439eda15bb5c3b700d4b95351957aa20ce72b4bc214bfed31f574e475979e4` |
+| [DS20](https://amj.math.stonybrook.edu/pdf-Springer-final/020-0134.pdf) | 938,453 | `ecef7d8511fd44800c55577c562a56d128ffd89283169a2a3705487a13f2d94d` |
+| [Sch](https://arxiv.org/pdf/math/9902155v1) | 316,881 | `2ad1d8850bbf6c4ed9ae6e7f292479de71e26a4eb77c3628fd36caf151f151ae` |
+| [Lbook](https://www.math.stonybrook.edu/~mlyubich/book.pdf) | 35,507,640 | `291912b9e5206cf293127de93ceab03b63546596801c6a7607e0ee1837c5790f` |
+| [ShiB](https://www.math.stonybrook.edu/~bishop/classes/math627.S22/papers/Shishikura2.pdf) | 1,307,491 | `b74bf367a58b5d15265018b4a741c0786ca84f31ddf8c36731fc7538a40813d1` |
+| [Dud](https://d-nb.info/1035220091/34) | 1,888,437 | `89beeabf4896a17051ed6b4b13824df57a1589bae90ffecd9e1fe4aaf1a2f972` |
+| [Dud26](https://arxiv.org/pdf/2512.24171v1) | 12,764,975 | `8ede4bf8ccfe25a4f325cad41cb729f08f8b1d0d7103ed6dbc89015b1ff8d904` |
+| [Her](https://d-nb.info/1128157837/34) | 226,250 | `2825a2b6586da217cc5fbe8263dd0bb05db6aa4fa8fad01cf542b83dee256513` |
+| [Br](https://www.cs.utoronto.ca/~mbraverm/Papers/CCA04.pdf) | 206,159 | `e5266ba9912975b9a4810241021a5a407c2e9bbce7ba79dc3c8767b2480588ec` |
+| [Bram](https://mbraverm.princeton.edu/files/MSC-thesis.pdf) | 716,426 | `0b7021defb1b37963ab2aaa7eb0c34336a1ddeed8c396f5b6b73bcddb4e35298` |
+| [DY18](https://arxiv.org/pdf/1702.05768v2) | 293,474 | `45f70bf2f19721a7085f598176102252febb303871f62ad080ae6974e44f3d0f` |
+| [Shi95](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1994.2/ICM1994.2.ocr.pdf#page=185) | 93,491,114 | `a399d08e69f0321f9609b40c778a22fa5aeb2789a08f52af4a73d6a5899bffd4` |
+| [ALS11](https://ems.press/content/serial-article-files/31753) | 313,925 | `125ca5309e17e0e014e107ab69c0c6311193064e85348790a03fed346a7e895e` |
+| [AM04](https://www.math.stonybrook.edu/~mlyubich/Archive/Real%20Dynamics/One%20Dimentional/AG-PhPa.pdf) | 437,356 | `912b685401b4d1aee077222b440305caca9d6a6e611ba4851189980d5110c534` |
+| [Lyu97](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6546-11511_2006_Article_BF02392694.pdf) | 6,177,728 | `a286b6d3c874c803c1d56a669b5850e79c903190534aeab4840664b8e631bf16` |
+| [Ly](https://ftp.gwdg.de/pub/EMIS/journals/Annals/149_2/lyubich.pdf) | 695,145 | `18640039175850092eca23188619b2118578add8d2f686d63fec4dc02ef29579` |
+| [Vai90](https://www.acadsci.fi/mathematica/Vol15/vol15pp355-379.pdf) | 2,452,396 | `3780167378844eb0b1f9ba5ddee118c771dff321230175a6d50267462ae562ea` |
+| [SchF](https://www.numdam.org/item/AST_2000__261__405_0.pdf) | 5,482,686 | `5a34d3610abccc6611367cb379c79ac7674542e59935bd2f5229950a5cdf4d80` |
+| [Milpub](https://smf.emath.fr/system/files/filepdf/AST_2000__261__277_0.pdf) | 6,449,276 | `d882484eb7cd3b66c59183d3d4085f2c5b410d4e1c4f2696bc2a1fb70b932093` |
+| H6.md | 6,645 | `cff40c2a19c22628d7e68b881b477b1f131f27e28e043f051efde90d313f8692` |
+| H7.md | 12,267 | `b8dba37a58c543a59412c223d433686ed6990fc89cfc318a0c0bd619d5a6afd0` |
+
+## Scope of the edition checks
+
+* **AM-NULL and AM-TRANSFER.** ALS11 is the journal PDF of A. Avila, M. Lyubich and W. Shen, *Parapuzzle of the Multibrot set and typical dynamics of unimodal maps*, JEMS 13 (2011), 27–56, [DOI 10.4171/JEMS/243](https://doi.org/10.4171/JEMS/243). Theorem 1.3 on p. 29 corroborates the target. Corollary 5.5 p. 48 and Theorem 6.3 pp. 51–53 with §§3.3–4, 3.7 and 4.2 give the actual replacement in [the area argument](d-area.md). Lyu97 is the Acta Mathematica 178 (1997) printing, §§2.5–6, 3.1, Theorem 2.6 pp. 197–201. Ly is the Annals 149 (1999) printing, §§5.1–2 and 5.4 pp. 362–366. Milpub is Astérisque 261 (2000), pp. 277–333, especially Theorem 8.2 p. 321. Vai90 §5.6 supplies arbitrary fixed smaller-radius quasisymmetry.
+* **SHI-QUESTION and SHI-BOUND.** Shi95 is the IMU scan of the published [Zürich ICM vol. II, Birkhäuser 1995, pp. 886–895](https://doi.org/10.1007/978-3-0348-9078-6_81), specifically printed pp. 889 and 895. DL is the 2026 Publications Mathématiques de l'IHÉS printing, §§1.2, 2.2.3–5 pp. 99–100 and 106–107. The independent first-step argument avoids relying on a proof of Theorem 4 in the ICM report.
+* **LB-MODEL and LB-MINOR.** For Thu09 the cited [published first edition](https://www.routledge.com/Complex-Dynamics/Schleicherah2/p/book/9780367384944) is A K Peters 2009, print ISBN 9781568814506, electronic ISBN 9781439865422, [DOI 10.1201/b10617-3 and Crossref record](https://api.crossref.org/works/10.1201/b10617-3). The book's indexed printed pages were consulted online with a twenty-page offset, especially 97, 103–109, 111, 114, 118–123 and 128–130. These are chapter 1 and the separately signed Dierk Schleicher appendix beginning at printed p. 111. The DOI metadata ends at 130, whereas F gives 137. All material used here precedes or includes p. 130. The version is bound here by edition, ISBN, DOI, page and theorem numbers. I did not acquire a byte-identical local publisher PDF for hashing this book. The [model note](d-model.md) specifies the precise clauses used and flags the closed H-gap and cusp qualifications. I did not rely on the proof of A.6. Dou93 is the printed 1993 chapter pp. 429–465, DS20 the Arnold Mathematical Journal printing §2 p. 338. Lbook is a working book and Sch a v1 preprint. They are comparison files only for these two applications. No edition claim about the AMS Sch04 follows.
+* **DOU-CODE, DOU-WORD and DOU-INTERNAL.** Dou86 is the scan of [Academic Press 1986, pp. 155–168](https://doi.org/10.1016/B978-0-12-079060-9.50014-X). Theorem 2 begins on p. 160, the output formula is on p. 162, and p. 161 is a figure. Proposition 1 and the sketch are on pp. 162–163. Dou93 p. 451 treats the needed rational rule. SchF is the published rational-ray article in Astérisque 261 (2000), Theorem 1.1 p. 407. The fresh branch proof in [the model note](d-model.md) avoids the dynamical typo in Dou86.
+* **DUD-GEOM and DUD-MOL.** I compared the cited v1, pp. 2 and 8, to the [official SIAM full chapter](https://epubs.siam.org/doi/full/10.1137/25M1807101), ICM 2026 vol. 5, pp. 116–135, published online 13 July 2026. Conjecture 1.2 in §1.2 and the sentence on the molecule in the introduction to §3 between Figs. 7 and 8 agree in substance in the two editions. The journal-hosted text was read in HTML and is identified by the DOI and publication date. The fingerprint Dud26 is for v1 only.
+* **DEC-STRONG and SHI-DIM.** Dud is the published repository copy of Dudko's thesis, printed pp. 49–50, and ShiB the [Annals 147 (1998) scan](https://doi.org/10.2307/121009), Theorem A p. 225. The former statement is also proved directly in H6. [The consequences note](d-consequences.md) checks the forward exception and gives the local porosity calculation.
+
+## Historical collation remaining
+
+The proceedings [AM05, Contemporary Mathematics 389 (2005), 1–42](https://doi.org/10.1090/conm/389/07270) did not yield the final pages. AM is v1, AMau is an author's working PDF and AM04 is a 41-page manuscript dated 19 December 2004. The incorrect conditional capacity factor in those working texts is documented and repaired in [the area argument](d-area.md). The final AMS comparison remains open. The area assertion has an independent published route.
+
+For [Her05, MLQ 51 (2005), 5–18](https://doi.org/10.1002/malq.200310124), the accessible full text is the March 2003 report, Theorem 13 printed p. 13 and §1 p. 2. For [Bra05, ENTCS 120 (2005), 17–30](https://doi.org/10.1016/j.entcs.2004.06.031), the CCA preliminary article pp. 3–4 and 12 and the 2004 thesis §4.6 p. 78 were available. For [DY18, Foundations of Computational Mathematics 18 (2018), 1233–1243](https://link.springer.com/article/10.1007/s10208-017-9367-7), the publisher abstract confirms the real theorem. The actual question and representation convention were checked in v2 pp. 2–4. The full published versions of these three works remain uncollated. HER-SIGNED, HER-BSS and BRA-PIXEL are proved directly at the stated scope. DY-QUESTION is context. These limits do not require an assumption that a theorem number or phrasing was unchanged at publication.
+
+## Correction check
+
+The publisher records, DOI metadata and targeted title searches consulted for AM05, ALS11, Shi95, Shi98, Dou86, Dou93, Thu09 and its appendix, DS20, Her05, Bra05, DY18 and Dud26 did not disclose a formal correction affecting these statements as of the review date. This is limited to the records accessible here. Absence of an indexed correction does not settle the content of an inaccessible printing. The objections in the notes are the reviewer's own. They are independent of publisher errata. This handoff contains no third-party PDF and makes no claim that an audit repair has been incorporated into the manuscripts.

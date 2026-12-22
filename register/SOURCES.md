@@ -1,6 +1,8 @@
-# Source inventory
+# Source inventory at intake
 
-[Register](README.md) · [File hashes](FILES.md) · [Citations](SITES.md) · [Open checks](OPEN.md)
+[Later application checks](../verification/APPLICATIONS.md) · [New sources and mathematical notes](../verification/README.md) · The text below preserves the earlier comparison, including access limitations.
+
+[Register](README.md) · [File hashes](FILES.md) · [Citations](SITES.md) · [Earlier qualifications](OPEN.md)
 
 A bibliography entry identifies the cited work. The next paragraph identifies the text consulted or the limit of the comparison. Proof locations, conventions and the exact scope of each inference appear under the linked applications. File codes link to hashes and retrieval URLs. A source with no manuscript label was added during this audit.
 

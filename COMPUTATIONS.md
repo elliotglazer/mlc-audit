@@ -52,3 +52,24 @@ The [driver](checks/replay.py) uses only the standard library, the two unchanged
 | Parse $10^{-81}$ | The input is off the $10^{-80}$ grid |
 
 These controls do not change any accepted input. The new [proof review of §15](verification/i/certificates.md) checks why the whole-circle cover, degree, markings and copy identification matter. Replaying the programs tests the finite assertions, including the coverage of the parameter circles. The passage from those assertions to statements about copies requires the analytic argument. The computations trust Python integer arithmetic, standard-library operations, process execution and the file system. Poppler is used only for the citation inventory.
+
+## Tower comparison and sensitivity
+
+```sh
+python3 -B checks/majorants.py
+```
+
+The [2026-12-22 sensitivity study](verification/f/constants.md) records an important limitation of the original tower routine. It propagates already assumed upper bounds and checks their size. Three synthetic underestimates still pass. They change $32/c_0$ to $1/c_0$, replace $Q^{100}$ by $Q$ in the comparison for $Z$, or drop the factor $1/s$ in the first comparison using it. These variants were never used in an accepted calculation.
+
+The [additional checker](checks/majorants.py) reads the original declarations as data and compares them with a separate list of rational bounds transcribed from S (S3.1), (S4.1), (S4.4), (S5.1), (S7.2), (S8.1) and p. 24. It checks the numbers of binary logarithms, ordering, coefficient sums and exponents. For variables at least one, the sum of nonnegative monomials is bounded above by the sum of their coefficients times a monomial whose exponent in each variable is at least the largest corresponding exponent. The comparison also verifies the size budget and all 22 tower indices. In the height calculation a fixed coefficient less than $2^{100}$ costs at most one additional factor of the largest tower input, which is at least $T_1$.
+
+All three synthetic underestimates and three further invalid inputs were rejected in the [CPython 3.12.14 run](checks/majorants.txt). The mathematical derivation in the sensitivity study is still essential. In particular, the script cannot check that its own formulas correctly translate the paper. It uses exact integer and rational arithmetic and evaluates no giant exponential.
+
+## Application crosswalk
+
+```sh
+python3 -B checks/current.py
+python3 -B checks/test_register.py
+```
+
+The [current checker](checks/current.py) verifies the [submitted and retained digests](verification/notes.json) and ensures that every baseline ID has precisely one current review group. It rejects an empty group or duplicate assignment. The navigation test covers both multiword headings used by the proofs and explicit application anchors. These checks do not inspect mathematical meaning. The [current record](verification/APPLICATIONS.md) is derived from [groups.json](verification/groups.json) and the original catalog. To update it after a deliberate evidence change, run `python3 -B checks/current.py --build`. The original catalog and editions data remain the record at intake.

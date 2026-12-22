@@ -1,0 +1,1224 @@
+{
+  "R01": {
+    "code": "P",
+    "ids": [
+      "YC-FIN"
+    ],
+    "title": "Only finitely many levels",
+    "text": "Hubbard’s parameter theorem applies by the contrapositive in R6. The case of a nonrepelling cycle must also be included. A dynamical local connectivity theorem alone would not give this parameter statement.",
+    "evidence": [
+      "e/bounded.md",
+      "e/returns.md",
+      "e/sources.md"
+    ]
+  },
+  "R02": {
+    "code": "P",
+    "ids": [
+      "YC-LOG"
+    ],
+    "title": "A lift of the parent multiplier",
+    "text": "The marked parent and the chosen branch in turns give the disk on which N uses the limb estimate. Separate the root and continue the specified cycle.",
+    "evidence": [
+      "e/sources.md",
+      "g/G3.md"
+    ]
+  },
+  "R03": {
+    "code": "C",
+    "ids": [
+      "YC-OLD",
+      "YC-COMP",
+      "DL-HIST",
+      "DL-JUL"
+    ],
+    "title": "Scope of earlier results",
+    "text": "Earlier limb shrinking, historical parameter assertions and the dynamical assertion for bounded type are comparisons. The proof of the parameter assertion uses a separate theorem.",
+    "evidence": [
+      "e/sources.md",
+      "e/bounded.md"
+    ]
+  },
+  "R04": {
+    "code": "P",
+    "ids": [
+      "DL-TYPE",
+      "DL-BEAU",
+      "DL-MLC",
+      "DL-NEST"
+    ],
+    "title": "Eventually satellite with bounded relative periods",
+    "text": "Apply the printed Dudko–Lyubich theorems at the original polynomial, including the finite prefix in the bound. See D1–D4 for the depth issue and B1–B3 for where repulsion and all-level control enter.",
+    "evidence": [
+      "e/bounded.md",
+      "e/dl.md",
+      "e/sources.md",
+      "d/cross.md"
+    ]
+  },
+  "R05": {
+    "code": "D",
+    "ids": [
+      "DL-COPY"
+    ],
+    "title": "A return at the specified period",
+    "text": "C1–C5 supply the direction from the central return to a marked classical copy. For the certificates one needs only the simpler open-and-closed argument on the punctured copy.",
+    "evidence": [
+      "e/copies.md",
+      "e/returns.md",
+      "c/cross.md",
+      "i/certificates.md"
+    ]
+  },
+  "R06": {
+    "code": "P",
+    "ids": [
+      "KL-ROUTES",
+      "KL-GAL",
+      "KL-PREFIX",
+      "KL-RECT",
+      "KL-NEST"
+    ],
+    "title": "What is actually lifted",
+    "text": "Use the published quasi-additivity paper for the specified marked surface and the regularizing cover. Restrict to the component traversed by the paths before estimating its sheet number.",
+    "evidence": [
+      "h/h-sources.md",
+      "f/width.md"
+    ]
+  },
+  "R07": {
+    "code": "D",
+    "ids": [
+      "KL-MASS",
+      "KL-OVER"
+    ],
+    "title": "Area at a fixed lifted terminal",
+    "text": "The transverse density is counted on the partially filled surface, including the effect of the regularizing degree. Counting on the total iterate would destroy the bound.",
+    "evidence": [
+      "h/h-sources.md",
+      "f/width.md",
+      "f/constants.md"
+    ]
+  },
+  "R08": {
+    "code": "P",
+    "ids": [
+      "QS-LOCAL",
+      "RAY-REP",
+      "RAY-PAR"
+    ],
+    "title": "Local quasisymmetry and rational rays",
+    "text": "The distortion estimate is relative to a domain. Continue repelling ends before lifting any preperiodic tail. Parameter rays at the escaping critical value carry the value angle.",
+    "evidence": [
+      "h/h-sources.md",
+      "c/applications.md"
+    ]
+  },
+  "R09": {
+    "code": "P",
+    "ids": [
+      "MIL-CHART",
+      "MIL-ATT",
+      "MIL-WAKE",
+      "MIL-OTHER",
+      "MIL-CUT",
+      "MIL-ACCESS",
+      "MIL-STAR",
+      "MIL-SHORT",
+      "MIL-EXT"
+    ],
+    "title": "Portrait, period and access data",
+    "text": "Use the Astérisque text with the specific orbit and wake chosen in each application. Preserve the difference between orbit period and ray period and between an open wake and its root.",
+    "evidence": [
+      "c/applications.md",
+      "c/editions.md",
+      "g/G2.md"
+    ]
+  },
+  "R10": {
+    "code": "D",
+    "ids": [
+      "MIL-CURVE"
+    ],
+    "title": "Closure of the exact-period locus",
+    "text": "Use the removed-root and lower-period exceptions in the curve note and the branch count in G2. The literal assertion at every parabolic point is too broad.",
+    "evidence": [
+      "c/applications.md",
+      "g/G2.md",
+      "h/cross.md"
+    ]
+  },
+  "R11": {
+    "code": "D",
+    "ids": [
+      "MIL-TUNE",
+      "MIL-STRIP"
+    ],
+    "title": "Marked strip and composition",
+    "text": "The homeomorphic tuning has the value-phase return off its root. Move the closed strip there and distinguish the degree-two pullback to the point phase. Use the marked straightening to identify the angle and period of a child.",
+    "evidence": [
+      "c/strip.md",
+      "c/moving.md",
+      "c/applications.md",
+      "e/copies.md",
+      "b/boundary.md",
+      "c/composition.md"
+    ]
+  },
+  "R12": {
+    "code": "P",
+    "ids": [
+      "MOT-EXT",
+      "MOT-K",
+      "MOT-BASIN",
+      "MOT-STAR",
+      "MOT-CARD",
+      "MOT-PATH",
+      "MOT-ITER",
+      "MOT-ESC",
+      "MOT-CRIT",
+      "MOT-PRE"
+    ],
+    "title": "Motion and dilatation",
+    "text": "The published Słodkowski and distortion statements identified in H replace any dependence on comparison of the 1991 printing or of the Jiang preprint. Each motion has a fixed base and distinct marked points on it.",
+    "evidence": [
+      "h/h-sources.md",
+      "h/h-first.md",
+      "i/background.md"
+    ]
+  },
+  "R13": {
+    "code": "C",
+    "ids": [
+      "LEV-COMP"
+    ],
+    "title": "Other direction conventions",
+    "text": "Use only the local coordinate and derivative calculation in G3 for the estimates.",
+    "evidence": [
+      "g/G3.md",
+      "g/G4.md"
+    ]
+  },
+  "R14": {
+    "code": "D",
+    "ids": [
+      "HEM-SHARP",
+      "HEM-LOG",
+      "LEV-DIR",
+      "LEV-TOR"
+    ],
+    "title": "Cusp scale and direction",
+    "text": "H1 gives the twice-punctured-plane estimate. G3 checks the log coordinate, outward derivative and height of the torus actually used, including at punctures.",
+    "evidence": [
+      "../notes/H1.md",
+      "g/G3.md",
+      "h/h-first.md"
+    ]
+  },
+  "R15": {
+    "code": "C",
+    "ids": [
+      "DH-SEQ",
+      "DH-ANN",
+      "BLOT-ROOT"
+    ],
+    "title": "Comparisons at renormalized roots",
+    "text": "The general announcement in DH85 and the obstruction to a uniform fundamental annulus do not replace the marked tuning theorem or the proof for record denominators.",
+    "evidence": [
+      "h/h-sources.md",
+      "c/applications.md"
+    ]
+  },
+  "R16": {
+    "code": "P",
+    "ids": [
+      "DH-HYB",
+      "DH-DEG",
+      "DH-ISOL",
+      "DH-EXT"
+    ],
+    "title": "Quadratic-like restrictions and their exteriors",
+    "text": "Check connectedness and degree before invoking uniqueness. For a change of phase the point and value roles must be transferred along the branched map. The parameter inverse for a disconnected family is not assumed.",
+    "evidence": [
+      "h/h-sources.md",
+      "e/copies.md",
+      "e/charts.md",
+      "i/certificates.md"
+    ]
+  },
+  "R17": {
+    "code": "D",
+    "ids": [
+      "DH-PUSH",
+      "DH-L1"
+    ],
+    "title": "Pushing quadratic differentials",
+    "text": "Keep the strict contraction test separate from a weak integral inequality. Normalize the critical value and the external annulus as in H.",
+    "evidence": [
+      "h/h-sources.md",
+      "g/G1.md"
+    ]
+  },
+  "R18": {
+    "code": "P",
+    "ids": [
+      "ORS-CONN",
+      "ORS-TEXT",
+      "ORS-HG"
+    ],
+    "title": "The connectedness locus and hyperbolic components",
+    "text": "Read the two parts of Orsay with the chapter numbers in A and C. Invoke the global implication only after the proof of local connectivity. Use escape as a hyperbolic basin.",
+    "evidence": [
+      "a/FIB-SOURCES.md",
+      "c/editions.md",
+      "b/cross.md"
+    ]
+  },
+  "R19": {
+    "code": "D",
+    "ids": [
+      "FIB-DEF",
+      "FIB-CON",
+      "FIB-EXC",
+      "FIB-INVIS",
+      "FIB-CUT",
+      "FIB-LC",
+      "FIB-PER",
+      "FIB-GLOB",
+      "FIB-INT",
+      "FIB-CLASS",
+      "FIB-LAND"
+    ],
+    "title": "Quadratic fibers without a missing book chapter",
+    "text": "Use the direct periodic-side argument P1–P2, P4a and P5 with the closed-side and open-cap proofs. The exceptional parameters are treated before the repelling set. The global converse is used only afterwards. Neither Sch04 nor its later summary is imported for these steps.",
+    "evidence": [
+      "a/FIB-SOURCES.md",
+      "a/FIBERS.md",
+      "a/PERIODIC.md",
+      "b/KW-CLOSED.md",
+      "b/cross.md",
+      "b/periodic.md"
+    ]
+  },
+  "R20": {
+    "code": "I",
+    "ids": [
+      "FIB-TUNE"
+    ],
+    "title": "The full fiber equality",
+    "text": "Use the all-repelling and exceptional cases separately. The stronger identity for any simple tuning requires the marked argument in B. A classical-copy inclusion alone would be insufficient.",
+    "evidence": [
+      "a/FIBERS.md",
+      "b/Membership.md",
+      "a/cross.md",
+      "b/boundary.md"
+    ]
+  },
+  "R21": {
+    "code": "D",
+    "ids": [
+      "FIB-BETA"
+    ],
+    "title": "Contact at the beta point",
+    "text": "The satellite intersection is preserved by a homeomorphism at the actual common point. It cannot occur for a disjoint cycle of phases.",
+    "evidence": [
+      "a/FIB-SOURCES.md",
+      "e/copies.md"
+    ]
+  },
+  "R22": {
+    "code": "D",
+    "ids": [
+      "MC-SIMPLE",
+      "MC-TOWER",
+      "MC-ORDER",
+      "MC-PRIME",
+      "MC-PARENT",
+      "MC-SAT",
+      "MC-VALUE",
+      "MC-OVER",
+      "MC-NEST",
+      "MC-CLASS",
+      "MC-GERM",
+      "MC-B14"
+    ],
+    "title": "Recognition and descent",
+    "text": "Use R1–R6 and C1–C5 at the marked return. This gives the ordering and the two uses of period recognition without equating two author files of McMullen or assuming that every possible return is simple.",
+    "evidence": [
+      "e/returns.md",
+      "e/copies.md",
+      "c/cross.md",
+      "e/sources.md"
+    ]
+  },
+  "R23": {
+    "code": "D",
+    "ids": [
+      "MC-CONN",
+      "MC-FULL",
+      "MC-KERNEL"
+    ],
+    "title": "Limits of return maps",
+    "text": "Use pointed kernel convergence with a nondegenerate normalization and retain proper degree two by the Blaschke description. Connectedness applies at the limit specified in P.",
+    "evidence": [
+      "e/charts.md",
+      "e/returns.md",
+      "f/recovery.md"
+    ]
+  },
+  "R24": {
+    "code": "D",
+    "ids": [
+      "MC-UNBR",
+      "MC-POST",
+      "MC-TIME"
+    ],
+    "title": "Separated returns and postcritical points",
+    "text": "J1 obtains a uniform collar for each phase, proves shrinkage, identifies the inverse limit and rules out periodic contacts before comparing first landings.",
+    "evidence": [
+      "i/phase-collars.md",
+      "e/returns.md",
+      "f/finite-boundary.md"
+    ]
+  },
+  "R25": {
+    "code": "C",
+    "ids": [
+      "MC-LOOP"
+    ],
+    "title": "Different complements",
+    "text": "The full postcritical length and the local width or T’s infimum have different marked sets. No substitution is used.",
+    "evidence": [
+      "i/dynamics.md",
+      "i/comparisons.md"
+    ]
+  },
+  "R26": {
+    "code": "D",
+    "ids": [
+      "MC-WIDTH",
+      "MC-FATOU",
+      "MC-FATREP",
+      "MC-STAR",
+      "MC-CUT",
+      "MC-SHORT",
+      "MC-LINE",
+      "MC-NULL"
+    ],
+    "title": "Expansion, normality and the marked width",
+    "text": "J2 gives the local dynamical arguments. Only the normality assertion about wandering components invokes Sullivan. The invariant-field conclusion is downstream of parameter hyperbolicity.",
+    "evidence": [
+      "i/dynamics.md",
+      "i/background.md",
+      "i/comparisons.md"
+    ]
+  },
+  "R27": {
+    "code": "C",
+    "ids": [
+      "FAT-HIST"
+    ],
+    "title": "Historical question",
+    "text": "A historical formulation is not an input to the density proof.",
+    "evidence": [
+      "c/applications.md",
+      "i/comparisons.md"
+    ]
+  },
+  "R28": {
+    "code": "D",
+    "ids": [
+      "HA-TUNE",
+      "HA-WAKE",
+      "HA-FAM",
+      "HA-CUT"
+    ],
+    "title": "The four tuning applications",
+    "text": "Use the published orbit-portrait statements at their specified scope together with the strip, parameter tests and continuous-domain construction. No unretrieved chapter is needed for these applications.",
+    "evidence": [
+      "c/applications.md",
+      "c/editions.md",
+      "c/strip.md",
+      "c/moving.md",
+      "b/boundary.md",
+      "c/composition.md",
+      "a/neighborhoods.md"
+    ]
+  },
+  "R29": {
+    "code": "P",
+    "ids": [
+      "TOP-FULL",
+      "TOP-UNION",
+      "TOP-ZERO",
+      "TOP-DELETE"
+    ],
+    "title": "Separation",
+    "text": "The exact sphere and plane versions of the published separation statements apply to the sets in C. Check the intersection and connectedness hypotheses before passing to unions.",
+    "evidence": [
+      "c/applications.md",
+      "c/editions.md",
+      "i/background.md"
+    ]
+  },
+  "R30": {
+    "code": "D",
+    "ids": [
+      "KW-TYPE",
+      "KW-BI"
+    ],
+    "title": "Types and the point at which to compare rays",
+    "text": "Use the specified finite orbit argument, with the critical mark transported by the first map.",
+    "evidence": [
+      "c/applications.md",
+      "b/Applications.md"
+    ]
+  },
+  "R31": {
+    "code": "D",
+    "ids": [
+      "KW-CLOSED"
+    ],
+    "title": "Rational closure",
+    "text": "Finite cuts give the assertion at rational endpoints, without requiring a theorem about every real impression. Use this also in the periodic-side argument.",
+    "evidence": [
+      "b/KW-CLOSED.md",
+      "b/Applications.md",
+      "a/cross.md"
+    ]
+  },
+  "R32": {
+    "code": "C",
+    "ids": [
+      "IK-LOCUS"
+    ],
+    "title": "Comparison of loci",
+    "text": "The description of a general straightening locus is background. Only the proved quadratic directions are used.",
+    "evidence": [
+      "b/Applications.md"
+    ]
+  },
+  "R33": {
+    "code": "P",
+    "ids": [
+      "GM-REG"
+    ],
+    "title": "An initial separating graph",
+    "text": "Read Theorem 3.3 on printed p. 65. Use it for the stated finite choice of stars, then apply the direct refinement argument.",
+    "evidence": [
+      "b/Applications.md",
+      "b/Generator.md"
+    ]
+  },
+  "R34": {
+    "code": "D",
+    "ids": [
+      "IK-CLASS",
+      "IK-DEG",
+      "IK-SUPPORT",
+      "IK-GEN",
+      "IK-CLOSE"
+    ],
+    "title": "Constructing the quadratic generator",
+    "text": "The center is hyperbolic. Identify the critical class and the quotient circles, including auxiliary classes, and prove generation from the required finite graph. This avoids the missing edition and the return-exponent discrepancy.",
+    "evidence": [
+      "b/Applications.md",
+      "b/Generator.md",
+      "b/KW-CLOSED.md",
+      "a/cross.md"
+    ]
+  },
+  "R35": {
+    "code": "D",
+    "ids": [
+      "IK-SECTOR",
+      "IK-RETURN",
+      "IK-EXIST",
+      "IK-MARK",
+      "IK-UNIQ"
+    ],
+    "title": "The actual return, its marking and uniqueness",
+    "text": "The comparison of closed sectors and critical-value itineraries is made at the all-repelling parameters in P. Track the beta access and the distinguished univalent steps. No claim of global injectivity in other families is needed.",
+    "evidence": [
+      "b/Applications.md",
+      "b/Membership.md",
+      "a/cross.md",
+      "b/boundary.md"
+    ]
+  },
+  "R36": {
+    "code": "D",
+    "ids": [
+      "LY-WORD",
+      "LY-LAST",
+      "LY-RETURN",
+      "LY-PREFIX",
+      "LY-PRIM",
+      "LY-GERM"
+    ],
+    "title": "Composing, uncomposing and recognizing copies",
+    "text": "Use C1–C5 with the fixed-period return and its conjugate restriction. A last satellite letter retains its type after the prefix. Separate the root before any restriction that excludes it.",
+    "evidence": [
+      "e/copies.md",
+      "e/returns.md",
+      "c/applications.md",
+      "c/composition.md"
+    ]
+  },
+  "R37": {
+    "code": "C",
+    "ids": [
+      "LY-HAIR"
+    ],
+    "title": "Comparison with stationary behavior",
+    "text": "No stationary limit theorem is applied to an arbitrary sequence.",
+    "evidence": [
+      "e/bounded.md",
+      "e/sources.md"
+    ]
+  },
+  "R38": {
+    "code": "P",
+    "ids": [
+      "LY-EXT",
+      "LY-CUSP"
+    ],
+    "title": "The local extension near connected input",
+    "text": "Use the extension on disks within the indicated domain, away from the missing root in the satellite case. A fixed-prefix distortion constant may depend on that prefix.",
+    "evidence": [
+      "e/bounded.md",
+      "d/d-area.md",
+      "h/h-first.md",
+      "e/sources.md"
+    ]
+  },
+  "R39": {
+    "code": "P",
+    "ids": [
+      "LY-PROD",
+      "LY-OPEN",
+      "LY-ANALYTIC",
+      "LY-LEAF",
+      "LY-GRAPH",
+      "LY-TRANS"
+    ],
+    "title": "Analytic product and tangent directions",
+    "text": "Use the published Lyubich charts on a common representative when comparing maps. Check transversality in the one-dimensional vertical direction and keep the inverse-holonomy problem separate.",
+    "evidence": [
+      "e/charts.md",
+      "e/bounded.md",
+      "d/cross.md",
+      "e/sources.md"
+    ]
+  },
+  "R40": {
+    "code": "D",
+    "ids": [
+      "LY-BEL",
+      "LY-GLUE",
+      "LY-NORMAL"
+    ],
+    "title": "Changing complex structure and normalizing",
+    "text": "Use the a.e. coefficient with its complex phase and the bounded-support form of DH85 on each parameter polydisk. Check gluing and compactness in representative charts.",
+    "evidence": [
+      "../notes/H2.md",
+      "e/charts.md",
+      "i/background.md",
+      "f/recovery.md"
+    ]
+  },
+  "R41": {
+    "code": "I",
+    "ids": [
+      "LY-RADII"
+    ],
+    "title": "Every sufficiently small radius",
+    "text": "Use the first scale crossing and an upper bound for the ratio of consecutive sizes, not a monotonicity assumption. The constant is common for a combinatorial bound, with a parameter-dependent starting radius.",
+    "evidence": [
+      "e/bounded.md",
+      "d/cross.md"
+    ]
+  },
+  "R42": {
+    "code": "D",
+    "ids": [
+      "LY-HOL",
+      "LY-K",
+      "LY-SEQ"
+    ],
+    "title": "Inverse holonomy on connected germs",
+    "text": "Verify that the selected attracting targets have connected preimages on the unstable disk. One route uses plaques and the common scalar return in X2–X4. Only after this step can one transfer the holes.",
+    "evidence": [
+      "e/bounded.md",
+      "d/cross.md",
+      "e/charts.md"
+    ]
+  },
+  "R43": {
+    "code": "P",
+    "ids": [
+      "LY-REALIZE",
+      "LY-SHIFT",
+      "LY-SPLIT",
+      "LY-DISK"
+    ],
+    "title": "Uniform bounded combinatorics",
+    "text": "Use the Lyubich dynamics for the specified compact family of words after obtaining the requisite bounds on all deep levels. The finite alphabet alone does not give the analytic estimate.",
+    "evidence": [
+      "e/bounded.md",
+      "e/sources.md",
+      "d/cross.md"
+    ]
+  },
+  "R44": {
+    "code": "C",
+    "ids": [
+      "KA-TYPE",
+      "KA-THRESH",
+      "KA-ANN"
+    ],
+    "title": "Scope of the earlier approach",
+    "text": "The statements credited to Kahn for comparison do not supply the primitive constant or the disjointness needed here.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/sources.md"
+    ]
+  },
+  "R45": {
+    "code": "D",
+    "ids": [
+      "KA-PAIR",
+      "KA-GERM",
+      "KA-ITER",
+      "KA-LOC",
+      "KA-COMP",
+      "KA-ARC",
+      "KA-RECT",
+      "KA-PATH",
+      "KA-COVER",
+      "KA-MONO",
+      "KA-ERR"
+    ],
+    "title": "Canonical arcs and surfaces",
+    "text": "Use the direct constructions on the marked surfaces and their covers. In particular the local width and the total output width have separate meanings.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/width.md",
+      "f/recovery.md",
+      "../notes/H3.md"
+    ]
+  },
+  "R46": {
+    "code": "D",
+    "ids": [
+      "KA-MODEL",
+      "KA-MARK",
+      "KA-ITIN",
+      "KA-TREE",
+      "KA-FLAG",
+      "KA-CONTRACT",
+      "KA-ACCESS",
+      "KA-ALIGN",
+      "KA-DIST",
+      "KA-TIMES",
+      "KA-ENTROPY",
+      "KK-CUT",
+      "KK-LIFT",
+      "KK-WANDER"
+    ],
+    "title": "Tree, flags and alignment",
+    "text": "Transport the endpoint flags, bound the valence of the lifted walk on the indicated component, and apply the local degree estimate before accumulating the losses.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/width.md",
+      "f/constants.md",
+      "h/h-sources.md"
+    ]
+  },
+  "R47": {
+    "code": "D",
+    "ids": [
+      "PB-PRIME"
+    ],
+    "title": "Ancestry",
+    "text": "Separate primitivity of the last letter from maximality of a copy. No bound restricted to maximal copies is used to obtain the arbitrary-ancestry estimate.",
+    "evidence": [
+      "f/dispositions.md",
+      "e/copies.md"
+    ]
+  },
+  "R48": {
+    "code": "C",
+    "ids": [
+      "DEC-HIST",
+      "DEC-GAIN",
+      "MOL-HIST",
+      "MOL-GAIN",
+      "ELE-HIST",
+      "ELE-GAIN",
+      "PB-HIST",
+      "PB-GAIN"
+    ],
+    "title": "Comparisons of earlier estimates",
+    "text": "Requiring bounded combinatorics, a fixed wake or a prime copy would change the quantifiers. These comparisons are method and scope notes only.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/sources.md"
+    ]
+  },
+  "R49": {
+    "code": "D",
+    "ids": [
+      "M90-ARC",
+      "M90-BACK",
+      "M90-COORD",
+      "M90-CENTER",
+      "M90-BASIN",
+      "M90-SIDE",
+      "M90-PCF",
+      "M90-LAND",
+      "M90-STAB",
+      "M90-SNAIL",
+      "M90-BETA",
+      "M90-PAIR",
+      "M90-ROOT",
+      "M90-STEP",
+      "M90-DIR",
+      "M90-ITER"
+    ],
+    "title": "External coordinates and periodic points",
+    "text": "Use the direct reductions, the cited Orsay constructions, and published landing and stability statements documented by C. No equation of the 1991 notes with a later book edition is required.",
+    "evidence": [
+      "c/applications.md",
+      "c/editions.md",
+      "../notes/H4.md",
+      "i/dynamics.md"
+    ]
+  },
+  "R50": {
+    "code": "C",
+    "ids": [
+      "LB-ZERO",
+      "LY97-HIST",
+      "LY97-REAL"
+    ],
+    "title": "Proposed bounds and other families",
+    "text": "These are comparisons of scope. The positive conclusions are checked separately for the specified returns.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/sources.md"
+    ]
+  },
+  "R51": {
+    "code": "D",
+    "ids": [
+      "LB-SHRINK",
+      "LB-QUOT",
+      "LB-NULL",
+      "LB-PER",
+      "LB-EXAMPLE",
+      "LB-REALM",
+      "LB-JULIA",
+      "JJ-BOUNDS",
+      "LY97-COPY"
+    ],
+    "title": "The actual Julia argument",
+    "text": "The finite-boundary construction and phase control are given for P’s cofinal primitive levels. They avoid a stronger theorem about real maps or a draft theorem with different quantifiers. The finite landing partition uses connectedness of the classical copy.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/finite-boundary.md",
+      "f/recovery.md",
+      "i/phase-collars.md",
+      "../notes/H5.md",
+      "a/neighborhoods.md"
+    ]
+  },
+  "R52": {
+    "code": "P",
+    "ids": [
+      "LB-MODEL"
+    ],
+    "title": "The pair and the normalized exterior",
+    "text": "Apply Douady after global MLC, including the closure of the rational identifications. This uses the published model theorem and not a draft quotation.",
+    "evidence": [
+      "d/d-model.md",
+      "d/d-sources.md"
+    ]
+  },
+  "R53": {
+    "code": "D",
+    "ids": [
+      "LB-MINOR"
+    ],
+    "title": "Identifying the prescribed disk model",
+    "text": "Verify the agreement of the rational parameter classes, including the polygon case, and take the prescribed closure. Use the published appendix and Douady with the same exterior marking.",
+    "evidence": [
+      "d/d-model.md",
+      "d/d-sources.md"
+    ]
+  },
+  "R54": {
+    "code": "C",
+    "ids": [
+      "SHI-QUESTION"
+    ],
+    "title": "The old measure question",
+    "text": "This is a question in the proceedings and has no role as a premise.",
+    "evidence": [
+      "d/d-area.md",
+      "d/d-sources.md"
+    ]
+  },
+  "R55": {
+    "code": "D",
+    "ids": [
+      "SHI-BOUND",
+      "AM-NULL",
+      "AM-TRANSFER"
+    ],
+    "title": "Nullity of the finite-level exception",
+    "text": "Apply the published Avila–Lyubich–Shen theorem at degree two and the specified Lyubich bridge, then transfer off one possible missing point by countably many local charts. This route avoids using the in-preparation proof or the uncollated AM05 text.",
+    "evidence": [
+      "d/d-area.md",
+      "d/d-sources.md",
+      "e/returns.md",
+      "e/copies.md",
+      "f/finite-area.md"
+    ]
+  },
+  "R56": {
+    "code": "D",
+    "ids": [
+      "DOU-CODE",
+      "DOU-WORD",
+      "DOU-INTERNAL",
+      "DEC-STRONG"
+    ],
+    "title": "Tuning angles and decorations",
+    "text": "Track the side of the access and distinguish a forward exception from an inverse assertion. The argument for every copy is given separately.",
+    "evidence": [
+      "d/d-model.md",
+      "d/d-consequences.md",
+      "../notes/H6.md"
+    ]
+  },
+  "R57": {
+    "code": "D",
+    "ids": [
+      "HER-SIGNED",
+      "HER-BSS",
+      "BRA-PIXEL"
+    ],
+    "title": "What is computable",
+    "text": "Separate signed tests, approximate pixels and the real-machine decision problem. The two semidecisions use the conclusions already established for the quadratic family.",
+    "evidence": [
+      "d/d-consequences.md",
+      "../notes/H7.md"
+    ]
+  },
+  "R58": {
+    "code": "P",
+    "ids": [
+      "SHI-DIM"
+    ],
+    "title": "Dimension comparison",
+    "text": "Use the published local dimension theorem at an open set meeting the boundary. It is not an inference from planar measure.",
+    "evidence": [
+      "d/d-consequences.md",
+      "d/d-sources.md"
+    ]
+  },
+  "R59": {
+    "code": "C",
+    "ids": [
+      "DY-QUESTION",
+      "DUD-GEOM",
+      "DUD-MOL"
+    ],
+    "title": "Open problems and historical observations",
+    "text": "No assumption of uniform porosity at every parameter or solution of a different degree problem enters the proof.",
+    "evidence": [
+      "d/d-consequences.md",
+      "d/d-sources.md"
+    ]
+  },
+  "R60": {
+    "code": "C",
+    "ids": [
+      "MULT-FSI",
+      "BG-DATA"
+    ],
+    "title": "Earlier multiplier counts",
+    "text": "The count and the branch normalization used below are checked separately.",
+    "evidence": [
+      "g/G1.md",
+      "g/G4.md"
+    ]
+  },
+  "R61": {
+    "code": "D",
+    "ids": [
+      "MULT-D",
+      "MULT-RANK",
+      "MULT-Q",
+      "MULT-MASS",
+      "MULT-FIX",
+      "BG-GAP"
+    ],
+    "title": "Multiplier degree, transversality and mass",
+    "text": "Use the one-free-critical-point argument in G1 and the finite-orbit and quotient checks in G2. A preliminary rank assertion is not used as a theorem.",
+    "evidence": [
+      "g/G1.md",
+      "g/G2.md",
+      "g/G4.md",
+      "../notes/H8.md"
+    ]
+  },
+  "R62": {
+    "code": "D",
+    "ids": [
+      "LEV-CONTAIN",
+      "LEV-SMALL",
+      "LEV-DER"
+    ],
+    "title": "Which limb and derivative",
+    "text": "Use the exact parent period, the stated branch and the corrected quantifier. The algebraic and continuation checks in G replace assertions beyond the printed scope.",
+    "evidence": [
+      "g/G3.md",
+      "g/G4.md",
+      "g/G1.md"
+    ]
+  },
+  "R63": {
+    "code": "C",
+    "ids": [
+      "LEV-MARG",
+      "LEV-CHART",
+      "LEV-ONE",
+      "LEV-LIMB",
+      "LEV-SAT",
+      "LEV-GROW",
+      "LEV-ROOT",
+      "LEV-Y",
+      "LEV-ADD"
+    ],
+    "title": "Earlier quantitative results",
+    "text": "The comparison with Levin and the addendum retains its original hypotheses. The new uniform chart assertion comes from N.",
+    "evidence": [
+      "g/G3.md",
+      "g/G4.md"
+    ]
+  },
+  "R64": {
+    "code": "D",
+    "ids": [
+      "CS-LC"
+    ],
+    "title": "Restricted local connectivity",
+    "text": "The direct shrinking and ambient argument suffices at the stated quadratic inputs.",
+    "evidence": [
+      "g/G3.md",
+      "g/G4.md",
+      "c/strip.md"
+    ]
+  },
+  "R65": {
+    "code": "C",
+    "ids": [
+      "DLP-SOME",
+      "CS-GROW",
+      "RED-GROW",
+      "RED-FIN",
+      "KAP-LIMB",
+      "KAP-ARC",
+      "MIL-FAST",
+      "FG-EQUI",
+      "FG-ACC",
+      "MULTI-COMP",
+      "MULTI-WIDTH"
+    ],
+    "title": "Other regimes",
+    "text": "Other growth hypotheses or degrees and methodological credits do not enter the two record alternatives.",
+    "evidence": [
+      "g/G4.md",
+      "h/h-chain.md"
+    ]
+  },
+  "R66": {
+    "code": "P",
+    "ids": [
+      "RL-DENS",
+      "BC-AREA",
+      "HGG-WINDOW"
+    ],
+    "title": "Three comparison statements",
+    "text": "Check the type of area in each statement and the factor two in the real parameter scale. No complex estimate with uniform distortion is imported from the window calculation.",
+    "evidence": [
+      "i/comparisons.md",
+      "i/certificates.md"
+    ]
+  },
+  "R67": {
+    "code": "D",
+    "ids": [
+      "SMA-POLY",
+      "DR-QUESTION"
+    ],
+    "title": "Answers to two earlier questions",
+    "text": "Use affine normalization in degree exactly two and the cofinal subsequence of primitive letters, respectively.",
+    "evidence": [
+      "i/comparisons.md",
+      "e/copies.md"
+    ]
+  },
+  "R68": {
+    "code": "C",
+    "ids": [
+      "L00-BOUND",
+      "L00-FINE",
+      "L00-QUOTE",
+      "L00-DIM",
+      "LIM-BOUND",
+      "LIM-CORE",
+      "JIA-DENSE",
+      "REAL-DENS",
+      "REAL-MOD",
+      "REAL-JLC",
+      "AL-JULIA",
+      "AL-PARAM",
+      "IMPL-HIST",
+      "IS-METHOD"
+    ],
+    "title": "Historical and open-question material",
+    "text": "The remaining comparisons in this topic supply neither a bound for arbitrary ancestry nor a premise of the area proof.",
+    "evidence": [
+      "i/comparisons.md"
+    ]
+  },
+  "R69": {
+    "code": "I",
+    "ids": [
+      "P-TYPE",
+      "P-NO-ROOT",
+      "P-REPEL",
+      "P-FIBER",
+      "P-LC"
+    ],
+    "title": "Passing from levels to the parameter plane",
+    "text": "Use the repulsion and deletion arguments before shrinking. The closed-strip test and open-cap argument are distinct routes to ambient local connectivity, with the latter proving the additional full fiber identity.",
+    "evidence": [
+      "e/returns.md",
+      "e/copies.md",
+      "a/FIBERS.md",
+      "b/Membership.md",
+      "c/strip.md",
+      "a/neighborhoods.md"
+    ]
+  },
+  "R70": {
+    "code": "I",
+    "ids": [
+      "P-WIDTH",
+      "P-LOCAL",
+      "P-DISK",
+      "P-JLC"
+    ],
+    "title": "Primitive outputs",
+    "text": "The local sheet bound gives amplification. The normalized return argument gives size at every primitive level. The parameter and dynamical local connectivity proofs use different inputs.",
+    "evidence": [
+      "f/dispositions.md",
+      "f/width.md",
+      "f/recovery.md",
+      "f/finite-boundary.md",
+      "f/constants.md"
+    ]
+  },
+  "R71": {
+    "code": "I",
+    "ids": [
+      "T-TAIL",
+      "T-LENGTH",
+      "T-POWER",
+      "T-RECORD",
+      "T-SHRINK",
+      "T-DISK"
+    ],
+    "title": "Record outputs",
+    "text": "The near-chart argument is promoted to the entire copy before taking the strict-record subsequence. A continuous prefix suffices for shrinking. Disk transfer uses the extra distortion bound.",
+    "evidence": [
+      "h/h-first.md",
+      "h/h-passage.md",
+      "h/h-root.md",
+      "h/h-chain.md",
+      "e/bounded.md",
+      "g/cross.md"
+    ]
+  },
+  "R72": {
+    "code": "I",
+    "ids": [
+      "T-NEAR1",
+      "T-SAT1"
+    ],
+    "title": "Closing the chart at one",
+    "text": "Use the radial separation for a punctured exclusion and the satellite sheet argument at the marked value. Do not assert inversion across the main cusp.",
+    "evidence": [
+      "g/G2.md",
+      "h/h-first.md",
+      "h/cross.md",
+      "g/cross.md"
+    ]
+  },
+  "R73": {
+    "code": "I",
+    "ids": [
+      "F-REPORT",
+      "F-AREA",
+      "F-SYMBOL"
+    ],
+    "title": "Order of implication and parameter normalization",
+    "text": "The derivative scale comes from the component chart. Assemble geometry first and area afterwards. N away from one precedes T Appendix A. Directed references reporting later results supply no premise.",
+    "evidence": [
+      "e/bounded.md",
+      "d/d-area.md",
+      "i/certificates.md",
+      "g/G1.md",
+      "g/G2.md"
+    ]
+  },
+  "R74": {
+    "code": "I",
+    "ids": [
+      "N-CHART",
+      "N-AT-XI",
+      "N-GAP",
+      "N-RADIUS",
+      "N-SLIT",
+      "N-UNITS",
+      "N-INSERT",
+      "N-COST",
+      "N-TRANSPORT",
+      "N-UNSEEN",
+      "N-DICHOTOMY",
+      "N-CONTINUE",
+      "N-FIXED",
+      "N-NODES",
+      "N-LIMIT",
+      "N-LIMIT-FORM",
+      "N-ISOLATED",
+      "N-ALIGN",
+      "N-MULT-PROPER",
+      "N-PARAM-PROPER"
+    ],
+    "title": "Nearly neutral charts in T",
+    "text": "Use the common radius for fixed degree and separation, the normalized slit and transport arguments, and the pointwise properness statements on the exact-period curve. Higher-period comparisons are uniform only in the explicitly fixed parameters.",
+    "evidence": [
+      "g/G1.md",
+      "g/G2.md",
+      "g/G3.md",
+      "g/G4.md",
+      "h/cross.md",
+      "g/cross.md"
+    ]
+  }
+}

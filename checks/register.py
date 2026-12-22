@@ -154,15 +154,16 @@ def render(d,ed,files,occ):
         return html.escape(s,quote=False).replace('|','&#124;')
     totals=collections.Counter(x['verdict'] for x in a.values())
     r=['# Theorem and convention register','',
-       f"**{d['date']} · working snapshot**  ",
+       f"**{d['date']} · intake snapshot**",
        '[Audit](../audit/jaswal-audit.md) · [Conventions](../CONVENTIONS.md) · [Findings](../FINDINGS.md) · [Source checks](OPEN.md) · [Research notes](../RESEARCH.md)','',
+       '**[Current decisions and linked proofs](../verification/APPLICATIONS.md)** · The original statuses below belong to [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248). The updates are separate, so that an earlier source warning is never mistaken for a review of a later proof.','',
        'Start with a [citation](SITES.md), a [work](SOURCES.md), or an [application ID](APPLICATIONS.md). The same shorthand can point to different papers. In particular, Jas26a in P means F, while Jas26a in F means P. Resolve it within its own paper before comparing claims.','',
        'The 699 bracketed citations expand to 722 references to 92 works. Seven additional sources support the audit. A single citation can support multiple steps. A single step can use multiple citations. The counts below refer to applications.','',
        '| Status | Count | Interpretation |','| --- | ---: | --- |']
     for k in short:
         r.append(f'| {k} · {short[k]} | {totals[k]} | {guide[k]} |')
     r+=['','Status describes the particular inference. It never certifies an entire paper. The [edition notes](SOURCES.md) flag additional comparisons, including when a substitute theorem or a direct argument suffices. A file hash establishes identity only. The figures do not count all uncited facts.','',
-        '## Read by topic','','| Topic | Records | Open source checks marked W |','| --- | ---: | ---: |']
+        '## Read by topic','','| Topic | Records | W at intake |','| --- | ---: | ---: |']
     for topic in topics:
         keys=[k for k,v in a.items() if v['bundle']==topic]
         r.append(f'| [{topic}]({fname(topic)}) | {len(keys)} | {sum(a[k]["verdict"]=="W" for k in keys)} |')
@@ -170,7 +171,8 @@ def render(d,ed,files,occ):
         for k in keys:
             x=a[k]
             z=[f"[{i}](../SITES.md#{i.lower()}) · {occ[i]['f']} p. {occ[i]['p']}" for i in x['refs']]+x['manual']
-            t+=['## '+k,'','**'+x['title']+'**  ',
+            t+=['## '+k,'',f'[Current decision and proof](../../verification/APPLICATIONS.md#{k.lower()}) · Earlier record','',
+                '**'+x['title']+'**  ',
                 x['verdict']+' · '+short[x['verdict']]+(' · '+x['role'] if x['role'] not in ('context','internal') else '')+' · '+', '.join(source(m,'../') for m in x['sources']),'',
                 '**Used at**  ',' · '.join(z),'',
                 '**Available**  ',reftext(x['given']),'',
@@ -183,20 +185,20 @@ def render(d,ed,files,occ):
         '[PDF fingerprints](FILES.md) · [Occurrences TSV](occurrences.tsv) · [Register JSON](catalog.json) · [Edition metadata](editions.json) · [Checker and renderer](../checks/register.py)','',
         'The PDF viewer page counts from 1. A printed page number in a source statement need not equal its PDF page. Section references with no manuscript letter usually refer to the [audit](../audit/jaswal-audit.md). The linked pages of the preprints use the version-specific Zenodo file URLs.']
     emit('register/README.md',r)
-    ti=['# Applications by ID','','[Register](README.md) · [Source inventory](SOURCES.md) · [Citation order](SITES.md)','',
+    ti=['# Applications by ID at intake','', '[Current decisions and proofs](../verification/APPLICATIONS.md)','','[Register](README.md) · [Source inventory](SOURCES.md) · [Citation order](SITES.md)','',
         '| ID | Status | Use | Works |','| --- | --- | --- | --- |']
-    op=['# Working statements requiring source checks','','[Register](README.md) · [Edition notes](SOURCES.md) · [Findings](../FINDINGS.md)','',
-        'These entries are marked W. This list isolates working-text dependencies and open comparisons. Other edition notes identify historical sources, alternate arguments and checks on author copies. An open comparison alone does not show that the quoted theorem is false.','',
-        '| Application | Work | What must be matched |','| --- | --- | --- |']
+    op=['# Source qualifications at intake','','[Register](README.md) · [Edition notes](SOURCES.md) · [Findings](../FINDINGS.md)','',
+        'These entries were marked W at [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248). The [current record](../verification/APPLICATIONS.md) gives the subsequent disposition of each use. An alternate proof does not establish that two printings agree.','',
+        '| Application | Work | Earlier obligation | Update |','| --- | --- | --- | --- |']
     for k in sorted(a):
         x=a[k]
         keys=', '.join(map(source,x['sources']))
         ti.append('| '+app(k)+' | '+x['verdict']+' | '+clean(x['title'])+' | '+keys+' |')
         if x['verdict']=='W':
-            op.append('| '+app(k)+' | '+keys+' | '+clean(x['need'])+' |')
+            op.append('| '+app(k)+' | '+keys+' | '+clean(x['need'])+f' | [Evidence](../verification/APPLICATIONS.md#{k.lower()}) |')
     emit('register/APPLICATIONS.md',ti)
     emit('register/OPEN.md',op)
-    src=['# Source inventory','','[Register](README.md) · [File hashes](FILES.md) · [Citations](SITES.md) · [Open checks](OPEN.md)','',
+    src=['# Source inventory at intake','', '[Later application checks](../verification/APPLICATIONS.md) · [New sources and mathematical notes](../verification/README.md) · The text below preserves the earlier comparison, including access limitations.','','[Register](README.md) · [File hashes](FILES.md) · [Citations](SITES.md) · [Earlier qualifications](OPEN.md)','',
          'A bibliography entry identifies the cited work. The next paragraph identifies the text consulted or the limit of the comparison. Proof locations, conventions and the exact scope of each inference appear under the linked applications. File codes link to hashes and retrieval URLs. A source with no manuscript label was added during this audit.','']
     for k in sorted(s,key=str.casefold):
         x=s[k]

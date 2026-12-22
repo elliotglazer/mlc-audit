@@ -47,14 +47,17 @@ class RegisterTests(unittest.TestCase):
             primitive['certificate'](*row)
 
     def test_navigation(self):
-        # Local Markdown links in this snapshot use simple heading IDs
-        # or explicit name anchors. The check makes no network requests.
+        # Audit links use plain headings or explicit name anchors.
+        # Apply the GitHub convention to the plain headings used as
+        # targets, including section numbers followed by punctuation.
+        # This check makes no network requests.
         files={p.relative_to(BASE).as_posix() for p in BASE.rglob('*')
                if p.is_file() and '.git' not in p.relative_to(BASE).parts}
         md={k:(BASE/k).read_text('utf-8') for k in files if k.endswith('.md')}
         anchors={}
         for k,t in md.items():
-            headings={s.lower() for s in re.findall(r'(?m)^#+\s+([A-Za-z0-9-]+)\s*$',t)}
+            headings={re.sub(r'[^\w -]', '', s.lower().strip()).replace(' ', '-')
+                      for s in re.findall(r'(?m)^#{1,6}[ \t]+([^\n]+)$',t)}
             named=set(re.findall(r'<a name="([^"]+)">',t))
             anchors[k]=headings|named
         total=0

@@ -1,0 +1,8 @@
+Base and 21 product comparisons verified. Last index 32
+Rejected coefficient 1/nu
+Rejected exponents Z
+Rejected domain Theta2
+Rejected logs Z
+Rejected exponents R*
+Rejected coefficient 1/t*
+This verifies the encoded dominations, not the translation from S.
