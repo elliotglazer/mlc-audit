@@ -1,0 +1,10 @@
+Verified 48 historical evidence files
+coverage.txt e7c217073a9e25571c9006432b7a74683f1e0a5bbc23ccc530b719fbb235b42e
+arithmetic.txt 3817cbf7eafb2d3563d17bdadaa3b854cc71838396d46344cd1a322f9021ac9d
+Rejected altered primary PDF
+Rejected lower-period witness
+Rejected false tip coordinate
+Rejected parameter disk omitting the tip
+Rejected off-grid decimal
+primitive.txt 05f5bfbd1c9d1a69c9921cbf1493e98679da421a1ec424c887ddc73471bb6f48
+Matched all three saved outputs byte for byte.

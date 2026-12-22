@@ -1,0 +1,530 @@
+[
+  {
+    "path": "astra/copy-saturation.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/copy-saturation.md",
+    "lines": [
+      1,
+      33
+    ],
+    "kind": "original",
+    "sha256": "7d016d0fe8fd199db359b074e288fc9fba26a13bbe556106c1eefe012da36abb",
+    "original_sha256": "7d016d0fe8fd199db359b074e288fc9fba26a13bbe556106c1eefe012da36abb"
+  },
+  {
+    "path": "astra/investigations/M01/jaswal-chain-audit.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M01/jaswal-chain-audit.md",
+    "lines": [
+      1,
+      76
+    ],
+    "kind": "original",
+    "sha256": "7f7ec4919d4edd23b14e1aa4f66deb1f95076dee3bfd7928e62f8d79f7d58079",
+    "original_sha256": "7f7ec4919d4edd23b14e1aa4f66deb1f95076dee3bfd7928e62f8d79f7d58079"
+  },
+  {
+    "path": "astra/investigations/M03/jaswal-audit.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M03/jaswal-audit.md",
+    "lines": [
+      1,
+      34
+    ],
+    "kind": "extract",
+    "sha256": "79e94f8517b7b044a5e766ab1435379eb8ef72edcebfd7b528e28a7419d04a4d",
+    "original_sha256": "796ecc57b125e1a809c907e43925e275c27fc893ed0bb5bc521e687216acbfaa"
+  },
+  {
+    "path": "astra/investigations/M04/jaswal-2-4.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M04/jaswal-2-4.md",
+    "lines": [
+      1,
+      49
+    ],
+    "kind": "original",
+    "sha256": "28c6b626f4bb4d2239bd0cd25c56b0bb0bd3cdade62a13434cd07152ef6230ff",
+    "original_sha256": "28c6b626f4bb4d2239bd0cd25c56b0bb0bd3cdade62a13434cd07152ef6230ff"
+  },
+  {
+    "path": "astra/investigations/M05/jaswal-14-16.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M05/jaswal-14-16.md",
+    "lines": [
+      1,
+      80
+    ],
+    "kind": "original",
+    "sha256": "ccafb39251c82984121f441e3e7c5417bd7d15577ce2a9655b155485971015fd",
+    "original_sha256": "ccafb39251c82984121f441e3e7c5417bd7d15577ce2a9655b155485971015fd"
+  },
+  {
+    "path": "astra/investigations/M05/jaswal-check.py",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M05/jaswal-check.py",
+    "lines": [
+      1,
+      80
+    ],
+    "kind": "original",
+    "sha256": "974f77f6649352e6632f56cb1518b46fbd69a4e3d8267ec93233ab54938f0fb8",
+    "original_sha256": "974f77f6649352e6632f56cb1518b46fbd69a4e3d8267ec93233ab54938f0fb8"
+  },
+  {
+    "path": "astra/investigations/M05/jaswal-check.txt",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M05/jaswal-check.txt",
+    "lines": [
+      1,
+      14
+    ],
+    "kind": "original",
+    "sha256": "5ff80f8e454343aa3e729690911d4124db8ddd323ce1f427f9d81e1967517bde",
+    "original_sha256": "5ff80f8e454343aa3e729690911d4124db8ddd323ce1f427f9d81e1967517bde"
+  },
+  {
+    "path": "astra/investigations/M06/audit-jaswal.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M06/audit-jaswal.md",
+    "lines": [
+      1,
+      53
+    ],
+    "kind": "original",
+    "sha256": "004b198b8d10d2ed201099a29c0350cc0b4fcae6de6ba08a9da4781bcee9b44e",
+    "original_sha256": "004b198b8d10d2ed201099a29c0350cc0b4fcae6de6ba08a9da4781bcee9b44e"
+  },
+  {
+    "path": "astra/investigations/M07/jaswal-sections-5-7.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M07/jaswal-sections-5-7.md",
+    "lines": [
+      1,
+      117
+    ],
+    "kind": "extract",
+    "sha256": "279339725fce2f9bbe53ed9d6d1f677ef0b12b6c0c55c13c7f72cf950af5828f",
+    "original_sha256": "0ef250b8fe4378629271ef8946042d7259feece6873a4c4929b86563969f2615"
+  },
+  {
+    "path": "astra/investigations/M08/check_jaswal_19_20.py",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M08/check_jaswal_19_20.py",
+    "lines": [
+      1,
+      42
+    ],
+    "kind": "original",
+    "sha256": "7b84cdf55226e65688d323d130ba1ec07faf3cc67278f49dfd903be8094d670d",
+    "original_sha256": "7b84cdf55226e65688d323d130ba1ec07faf3cc67278f49dfd903be8094d670d"
+  },
+  {
+    "path": "astra/investigations/M08/check_jaswal_19_20.txt",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M08/check_jaswal_19_20.txt",
+    "lines": [
+      1,
+      1
+    ],
+    "kind": "original",
+    "sha256": "eb5048279f1d368bf47667669bce3e9ccf22ff32d96ab35febec2a28498d5b96",
+    "original_sha256": "eb5048279f1d368bf47667669bce3e9ccf22ff32d96ab35febec2a28498d5b96"
+  },
+  {
+    "path": "astra/investigations/M08/jaswal-19-20.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M08/jaswal-19-20.md",
+    "lines": [
+      1,
+      80
+    ],
+    "kind": "original",
+    "sha256": "73baf399c15eac8ed2bfbd283290b1e36712ce1d8a44327534f363b5398eed0d",
+    "original_sha256": "73baf399c15eac8ed2bfbd283290b1e36712ce1d8a44327534f363b5398eed0d"
+  },
+  {
+    "path": "astra/investigations/M09/jaswal-alignment.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M09/jaswal-alignment.md",
+    "lines": [
+      1,
+      39
+    ],
+    "kind": "original",
+    "sha256": "8d0d027a00bc0a245452578234ea5749cb5516aa9aa04806a93b8c28836e1009",
+    "original_sha256": "8d0d027a00bc0a245452578234ea5749cb5516aa9aa04806a93b8c28836e1009"
+  },
+  {
+    "path": "astra/investigations/M10/jaswal-continuity.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M10/jaswal-continuity.md",
+    "lines": [
+      1,
+      56
+    ],
+    "kind": "original",
+    "sha256": "0f6c40ec1308d732aa0ee13630c1bb552221794298445e1d021795a9192f902c",
+    "original_sha256": "0f6c40ec1308d732aa0ee13630c1bb552221794298445e1d021795a9192f902c"
+  },
+  {
+    "path": "astra/investigations/M11/jaswal-referee.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M11/jaswal-referee.md",
+    "lines": [
+      1,
+      17
+    ],
+    "kind": "original",
+    "sha256": "b8f3cc4b76e04eeaa06756ed677db25062d7eb4f14899a291fe8b44c5cc807e9",
+    "original_sha256": "b8f3cc4b76e04eeaa06756ed677db25062d7eb4f14899a291fe8b44c5cc807e9"
+  },
+  {
+    "path": "astra/investigations/M19/audit-jaswal-B.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M19/audit-jaswal-B.md",
+    "lines": [
+      1,
+      116
+    ],
+    "kind": "link edits",
+    "sha256": "7c28dfa9c104fcd1792da88e720a816b2b2b513b8a754cd311b88448497815e4",
+    "original_sha256": "ec28c7e7513cb6ca94ef8d322c231d6d9175445f96915a47d9113f99cb15ed03"
+  },
+  {
+    "path": "astra/investigations/M19/check-jaswal-B.py",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M19/check-jaswal-B.py",
+    "lines": [
+      1,
+      75
+    ],
+    "kind": "original",
+    "sha256": "8ee401f1907f7af5f1919571425eb590d3c8672db9c3c22f5c59b9865875ffd8",
+    "original_sha256": "8ee401f1907f7af5f1919571425eb590d3c8672db9c3c22f5c59b9865875ffd8"
+  },
+  {
+    "path": "astra/investigations/M19/check-jaswal-B.txt",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M19/check-jaswal-B.txt",
+    "lines": [
+      1,
+      2
+    ],
+    "kind": "original",
+    "sha256": "6afefba0331a06ff33476c11a069f3031998343eb8b618b8e1d872495a338c75",
+    "original_sha256": "6afefba0331a06ff33476c11a069f3031998343eb8b618b8e1d872495a338c75"
+  },
+  {
+    "path": "astra/investigations/M19/referee-jaswal-near.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M19/referee-jaswal-near.md",
+    "lines": [
+      1,
+      44
+    ],
+    "kind": "original",
+    "sha256": "323e51f5b789b2b45aa972017ede718de02f1d78b8df4838c0316ce723c8780e",
+    "original_sha256": "323e51f5b789b2b45aa972017ede718de02f1d78b8df4838c0316ce723c8780e"
+  },
+  {
+    "path": "astra/investigations/M22/jaswal-primitive-audit.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-primitive-audit.md",
+    "lines": [
+      1,
+      78
+    ],
+    "kind": "original",
+    "sha256": "9906b0349252d7cfd2a969487e3e97705943d2ffd77572198d1eb61901018955",
+    "original_sha256": "9906b0349252d7cfd2a969487e3e97705943d2ffd77572198d1eb61901018955"
+  },
+  {
+    "path": "astra/investigations/M22/jaswal-sources.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md",
+    "lines": [
+      1,
+      34
+    ],
+    "kind": "original",
+    "sha256": "f8082043b101ec542af91ef4fe34daa047570e0dc45a7ac58502c970d2901c54",
+    "original_sha256": "f8082043b101ec542af91ef4fe34daa047570e0dc45a7ac58502c970d2901c54"
+  },
+  {
+    "path": "astra/investigations/M23/jaswal-islands.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M23/jaswal-islands.md",
+    "lines": [
+      1,
+      77
+    ],
+    "kind": "original",
+    "sha256": "c5ec3636b6ad1d34ab091a8e3c5f4760681f5b3bc98d6b354d4ae447d325ef03",
+    "original_sha256": "c5ec3636b6ad1d34ab091a8e3c5f4760681f5b3bc98d6b354d4ae447d325ef03"
+  },
+  {
+    "path": "astra/investigations/M23/jaswal-marking.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M23/jaswal-marking.md",
+    "lines": [
+      1,
+      66
+    ],
+    "kind": "original",
+    "sha256": "ec4850f3e8ec0840e8779f9e0c9ba18292b578e6bdb02528c7a0902508592a21",
+    "original_sha256": "ec4850f3e8ec0840e8779f9e0c9ba18292b578e6bdb02528c7a0902508592a21"
+  },
+  {
+    "path": "astra/investigations/M23/jaswal-satellite-integration.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M23/jaswal-satellite-integration.md",
+    "lines": [
+      1,
+      102
+    ],
+    "kind": "original",
+    "sha256": "ed735917f9c3febf403ab53dd8b952d7ec21d973a43e2d4cc279d1502eacd48f",
+    "original_sha256": "ed735917f9c3febf403ab53dd8b952d7ec21d973a43e2d4cc279d1502eacd48f"
+  },
+  {
+    "path": "astra/investigations/M24/jaswal-crossing.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M24/jaswal-crossing.md",
+    "lines": [
+      1,
+      94
+    ],
+    "kind": "link edits",
+    "sha256": "d880df72fc181cf16bfa766224e170e282a533da2676a6c5b8edadaf38cd78f5",
+    "original_sha256": "a40d8457ba46936abc4434be1204059e3a5c8dcfeba31aea377da8f02065b090"
+  },
+  {
+    "path": "astra/investigations/M24/jaswal-inverse.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M24/jaswal-inverse.md",
+    "lines": [
+      1,
+      51
+    ],
+    "kind": "original",
+    "sha256": "4f26738b7cffedd15836bbe1b1b8eb971d9121aa84a01968ea3775a191bc5838",
+    "original_sha256": "4f26738b7cffedd15836bbe1b1b8eb971d9121aa84a01968ea3775a191bc5838"
+  },
+  {
+    "path": "astra/investigations/M25/jaswal-78.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M25/jaswal-78.md",
+    "lines": [
+      1,
+      18
+    ],
+    "kind": "extract",
+    "sha256": "1d80690642ad36df3235c7664c279203ae5e230fe243ac55624382a4b63e9d67",
+    "original_sha256": "1d19a952c78fedfb5323f3fc93cbe44521787ae0800724d61a946c24eeb36f37"
+  },
+  {
+    "path": "astra/investigations/M25/jaswal-9-10.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M25/jaswal-9-10.md",
+    "lines": [
+      1,
+      62
+    ],
+    "kind": "original",
+    "sha256": "ac79de3c2e46037f22e6227b0f746558610ba5d9acee6ee01440f7dc55838459",
+    "original_sha256": "ac79de3c2e46037f22e6227b0f746558610ba5d9acee6ee01440f7dc55838459"
+  },
+  {
+    "path": "astra/investigations/M26/jaswal-quotients-audit.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M26/jaswal-quotients-audit.md",
+    "lines": [
+      1,
+      264
+    ],
+    "kind": "link edits",
+    "sha256": "29d969889c94e29ffc5d48604aab3f051ed214cb06c059dc8b9a50161d598528",
+    "original_sha256": "47b12ef9e7d0b37d25644f6b6901146318b76f25431de137e2c1bedcfeb75aca"
+  },
+  {
+    "path": "astra/investigations/M27/jaswal-loop-audit.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M27/jaswal-loop-audit.md",
+    "lines": [
+      1,
+      76
+    ],
+    "kind": "original",
+    "sha256": "6b339ff70999828d13901c2d33003ed79c67aa08dc5dd301b6e02069468d60c0",
+    "original_sha256": "6b339ff70999828d13901c2d33003ed79c67aa08dc5dd301b6e02069468d60c0"
+  },
+  {
+    "path": "astra/investigations/M28/jaswal-closing.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M28/jaswal-closing.md",
+    "lines": [
+      1,
+      53
+    ],
+    "kind": "extract",
+    "sha256": "7f06e1315b1dc3e7046e81bbe95ee579d0e03d38c5a3473f507a3eb31a505dd4",
+    "original_sha256": "884d293fdcacb87a873b6c450a1a8b1dd36edd0375c1f9f71a71fe9cfa08d8c0"
+  },
+  {
+    "path": "astra/investigations/M28/jaswal-full-area.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M28/jaswal-full-area.md",
+    "lines": [
+      1,
+      54
+    ],
+    "kind": "original",
+    "sha256": "e96643e22f67201b884299a1a5a6666509b89826498cd5f4a83da818abcbc76c",
+    "original_sha256": "e96643e22f67201b884299a1a5a6666509b89826498cd5f4a83da818abcbc76c"
+  },
+  {
+    "path": "astra/investigations/M29/jaswal-14-20.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M29/jaswal-14-20.md",
+    "lines": [
+      1,
+      42
+    ],
+    "kind": "original",
+    "sha256": "4bd8f44b1cf504aeeacd320abebeeb8e18620e7fb15f68265b0a1f52d298a377",
+    "original_sha256": "4bd8f44b1cf504aeeacd320abebeeb8e18620e7fb15f68265b0a1f52d298a377"
+  },
+  {
+    "path": "astra/investigations/M30/jaswal-ancillary.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M30/jaswal-ancillary.md",
+    "lines": [
+      1,
+      44
+    ],
+    "kind": "extract",
+    "sha256": "8e7b4bd6c041f51b56e041f5a047dff56e164efddd8ebb29990edd6d7b33187d",
+    "original_sha256": "76c3c8129103d278f4d33d26689a727860c69288e5cc1ad04a45e7912571f0ed"
+  },
+  {
+    "path": "astra/investigations/M30/jaswal-multiplier.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M30/jaswal-multiplier.md",
+    "lines": [
+      1,
+      89
+    ],
+    "kind": "original",
+    "sha256": "a9985fbf9daedce20be74a662dba0d5b4aa16ebc63f350aa087749dd7b05b929",
+    "original_sha256": "a9985fbf9daedce20be74a662dba0d5b4aa16ebc63f350aa087749dd7b05b929"
+  },
+  {
+    "path": "astra/investigations/Root/area.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/Root/area.md",
+    "lines": [
+      1,
+      55
+    ],
+    "kind": "link edits",
+    "sha256": "254cea4c10d92e65626a70a13590ceeb050a23fd033d720687f2d0ef8ef27678",
+    "original_sha256": "bcce1b1d95509c1cb9290b4c8f3c949beb931bf8ee8654c85aa6cfeace93a808"
+  },
+  {
+    "path": "astra/investigations/Root/unstable-disks.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/Root/unstable-disks.md",
+    "lines": [
+      1,
+      38
+    ],
+    "kind": "link edits",
+    "sha256": "cd604ca144d3d7f744a8ce54df1eba21de2c5976ee68e96af52b76e74ecfbdcd",
+    "original_sha256": "0fad25534b909612ce22f0bc4fce3db1aa484d159c53986d3bd07666c1fc228e"
+  },
+  {
+    "path": "opus/reports/jaswal-F-assembly.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-F-assembly.md",
+    "lines": [
+      1,
+      134
+    ],
+    "kind": "original",
+    "sha256": "ffa834130a4f90e5b471018a065eb78bf78fef7e4749a09e2a44e29fa8175004",
+    "original_sha256": "ffa834130a4f90e5b471018a065eb78bf78fef7e4749a09e2a44e29fa8175004"
+  },
+  {
+    "path": "opus/reports/jaswal-N-multiplier.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-N-multiplier.md",
+    "lines": [
+      1,
+      106
+    ],
+    "kind": "extract",
+    "sha256": "cb9ad68f2c08878304732982b18ddd5bd64edacb528586cc124c4634ccf51911",
+    "original_sha256": "aafc3b1fccf0079c85c024fda6e53972fa2d8fc103d4da5bac340823cbb6a9cd"
+  },
+  {
+    "path": "opus/reports/jaswal-P-amplification.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-P-amplification.md",
+    "lines": [
+      1,
+      121
+    ],
+    "kind": "original",
+    "sha256": "bd63d7477e17eb2c4845b685c0dac40f04471c43e3cc3d4f6e6d589d70e65ae0",
+    "original_sha256": "bd63d7477e17eb2c4845b685c0dac40f04471c43e3cc3d4f6e6d589d70e65ae0"
+  },
+  {
+    "path": "opus/reports/jaswal-P-counting-second.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-P-counting-second.md",
+    "lines": [
+      1,
+      193
+    ],
+    "kind": "original",
+    "sha256": "f9f924e28eb5cbade6abf547198b1c6c2ff0a36cbba97bd78cc45d0b2a63dd24",
+    "original_sha256": "f9f924e28eb5cbade6abf547198b1c6c2ff0a36cbba97bd78cc45d0b2a63dd24"
+  },
+  {
+    "path": "opus/reports/jaswal-P-size.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-P-size.md",
+    "lines": [
+      1,
+      135
+    ],
+    "kind": "original",
+    "sha256": "26455040569245c57b73722e15077784c5c38106fa1685e7c1947769605427f5",
+    "original_sha256": "26455040569245c57b73722e15077784c5c38106fa1685e7c1947769605427f5"
+  },
+  {
+    "path": "opus/reports/jaswal-S-loops-second.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-S-loops-second.md",
+    "lines": [
+      1,
+      119
+    ],
+    "kind": "original",
+    "sha256": "389a8eecc8452c201947ec06d42898b262c4da9eefb239247cdaee028e0c70a9",
+    "original_sha256": "389a8eecc8452c201947ec06d42898b262c4da9eefb239247cdaee028e0c70a9"
+  },
+  {
+    "path": "opus/reports/jaswal-S-loops.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-S-loops.md",
+    "lines": [
+      1,
+      113
+    ],
+    "kind": "original",
+    "sha256": "0f774f83ec5998b437923931a86dee1c922ce113577e205a09baca6dcdf36cc0",
+    "original_sha256": "0f774f83ec5998b437923931a86dee1c922ce113577e205a09baca6dcdf36cc0"
+  },
+  {
+    "path": "opus/reports/jaswal-S-pinning-second.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-S-pinning-second.md",
+    "lines": [
+      1,
+      140
+    ],
+    "kind": "original",
+    "sha256": "571b383888314a865e28799acd39d8f51fed4305209c3a60a4dc6380c14d3a99",
+    "original_sha256": "571b383888314a865e28799acd39d8f51fed4305209c3a60a4dc6380c14d3a99"
+  },
+  {
+    "path": "opus/reports/jaswal-S-pinning.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports/jaswal-S-pinning.md",
+    "lines": [
+      1,
+      179
+    ],
+    "kind": "original",
+    "sha256": "f48b47a46c1327f9a7c696b007d4e08eb3ce717e5badfe86140eb32a2cf88710",
+    "original_sha256": "f48b47a46c1327f9a7c696b007d4e08eb3ce717e5badfe86140eb32a2cf88710"
+  },
+  {
+    "path": "opus/reports/jaswal-interfaces.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/opus/reports/jaswal-interfaces.md",
+    "lines": [
+      1,
+      242
+    ],
+    "kind": "original",
+    "sha256": "b531e067d5a382806c07d8944468091f0c811efd709863b8f63f77472501deb2",
+    "original_sha256": "b531e067d5a382806c07d8944468091f0c811efd709863b8f63f77472501deb2"
+  },
+  {
+    "path": "opus/reports/jaswal-overlap.md",
+    "source": "https://github.com/elliotglazer/personal-research/blob/7aab6a1cf3f937dfbfbdf654564e92a5fc10af3a/projects/mandelbrot/opus/reports/jaswal-overlap.md",
+    "lines": [
+      101,
+      175
+    ],
+    "kind": "extract",
+    "sha256": "389b96d20818431ebff521d23cb93f1b63d769017f8980c528a695dbecbd78d4",
+    "original_sha256": "1dc4f72b882ec0a3db086cc2f346f4590b5a7f8b4905237f747777073228e727"
+  }
+]

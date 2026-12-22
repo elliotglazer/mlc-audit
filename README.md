@@ -1,7 +1,7 @@
 # Audit of Jaswal’s Mandelbrot papers
 
 **Working record · 22 December 2026**  
-[Read the audit](audit/jaswal-audit.md) · [Download the PDF](audit/jaswal-audit.pdf) · [Source versions and hashes](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md)
+[Current rechecks](verification/README.md) · [Read the original audit](audit/jaswal-audit.md) · [Download the PDF](audit/jaswal-audit.pdf) · [Source versions and hashes](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md)
 
 This repository records a mathematical audit of the four preprints by Manvir Jaswal dated 21 December 2026, including the constants supplement. The review covers the proposed proof of local connectivity of the Mandelbrot set, the boundary area claim, and the quantitative statements that feed them.
 
@@ -11,7 +11,7 @@ The written audit found no unresolved error that breaks the main argument **assu
 
 [Browse by topic](register/README.md) · [Sources and editions](register/SOURCES.md) · [Citations in paper order](register/SITES.md) · [Conventions](CONVENTIONS.md) · [Findings](FINDINGS.md)
 
-The [working register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. [28 applications](register/OPEN.md) retain an open source qualification. Other entries use a narrower replacement argument or record historical comparisons.
+The [intake register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. [28 applications](register/OPEN.md) had an open source qualification at intake. Other entries use a narrower replacement argument or record historical comparisons.
 
 Read [scope and dependencies](PROJECT.md) for the order of proof and [the research guide](RESEARCH.md) for the eight supplementary arguments, pinned earlier notes and remaining work. The [original audit snapshot](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) is unchanged.
 
@@ -24,7 +24,7 @@ Read [scope and dependencies](PROJECT.md) for the order of proof and [the resear
 | [N](https://doi.org/10.5281/zenodo.25506946) | v2 | 5 | Why is the multiplier chart uniform in the period? |
 | [T](https://doi.org/10.5281/zenodo.25506943) | v2 | 6–11 | Which estimates force an unbounded satellite nest to shrink? |
 
-Section 14 reviews sources. Section 15 gives independent certificates for two primitive copies, implying that the constant in P Theorem 1.1 exceeds $4.41361689757910$. Links to earlier research notes require access to the private `personal-research` repository. The five original PDFs remain on Zenodo.
+Section 14 reviews sources. Section 15 gives independent certificates for two primitive copies, implying that the constant in P Theorem 1.1 exceeds $4.41361689757910$. The [earlier research notes](research/earlier/README.md) can now be read here. The provenance links still point to the original private repository. The five original PDFs remain on Zenodo.
 
 ## Reproduce the finite checks
 

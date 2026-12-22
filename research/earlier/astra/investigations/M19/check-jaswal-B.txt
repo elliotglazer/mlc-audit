@@ -1,0 +1,2 @@
+Chebyshev parity checks 2214, distinct lifted lines counted by case 41902
+Satellite angular classes and strip lift checks 355

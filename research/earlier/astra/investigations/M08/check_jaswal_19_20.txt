@@ -1,0 +1,1 @@
+1204 binary arithmetic inputs and 10234 angle/depth steps passed.

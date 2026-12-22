@@ -8,7 +8,7 @@ The [first commit](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304
 
 The original input was [the version record in M22](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md). The [initial interface review](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/opus/reports/jaswal-interfaces.md) raised five issues. The opening of the [audit](audit/jaswal-audit.md) answers them. The first thirteen sections point to the underlying notes at revision b5736945. Section 14 reviews the [later reports](https://github.com/elliotglazer/personal-research/tree/5afd3dbaa5273eba100a90c98eaa218a3d373ed0/projects/mandelbrot/opus/reports) as of 5afd3dba. Section 15 records the lead from the [numerical study](https://github.com/elliotglazer/personal-research/blob/7aab6a1cf3f937dfbfbdf654564e92a5fc10af3a/projects/mandelbrot/opus/reports/jaswal-overlap.md) and gives an independently checkable certificate.
 
-The earlier notes remain in the private source repository at those revisions. Their links require access to it. This repository contains the written audit, the substantive supplementary arguments below and the relevant bibliographic and computational evidence. It does not copy personal correspondence, unrelated project files, attached research libraries or third-party paper PDFs. No complete release history of the original research project is claimed.
+The [local collection of 48 records](research/earlier/README.md) preserves the available mathematical notes from those links with provenance, plus three pairs of historical programs and outputs and an additional satellite reading. The [manifest](research/earlier/sources.json) distinguishes originals, edits to links and excerpts. Read the local copies without access to the other private repository. Links there retain the earlier revision for comparison. See the [new review](verification/README.md) for the arguments now being checked and the [fresh computation log](checks/replay.txt) for reproduction against all five source PDFs. It does not copy personal correspondence, unrelated project files, attached research libraries or third-party paper PDFs. No complete release history of the original research project is claimed.
 
 ## How the review changed the argument
 
@@ -33,7 +33,7 @@ These eight notes are original working arguments written for this audit. Their a
 | [H7](notes/H7.md) | The effective consequences in F §6 | [HER-SIGNED](register/topics/20.md#her-signed), [BRA-PIXEL](register/topics/20.md#bra-pixel) |
 | [H8](notes/H8.md) | The degree of the unicritical multiplier and the target curve | [MULT-D](register/topics/21.md#mult-d), [BG-GAP](register/topics/21.md#bg-gap) |
 
-## Continuing the audit
+## Work identified at intake
 
 Start with the [open application list](register/OPEN.md). Compare the 2004 Schleicher volume, the 2000 Haïssinsky chapter, the 2012 Inou–Kiwi text, the modified Kiwi work and the 2005 Avila–Moreira printing. Read [the edition note for each work](register/SOURCES.md) before treating an accessible revision as interchangeable with the cited source. For Sch04 avoid substituting Sch00, which gives a different theorem. For IK12 the 2007 single-author draft is insufficient. The application record takes priority over coincidences of title or theorem number.
 
