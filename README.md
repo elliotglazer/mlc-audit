@@ -7,6 +7,14 @@ This repository records a mathematical audit of the four preprints by Manvir Jas
 
 The written audit found no unresolved error that breaks the main argument **assuming the external results it invokes**. Checking the exact statements and conventions of those inputs is a separate part of this project. This is an AI-assisted working audit. No formal verification, independent endorsement or [Protocol A](https://github.com/elliotglazer/protocols/blob/ed51f74964c5fcddeb6ce0c517c1c1c4937b332a/Protocol_A.md) completion is claimed.
 
+## Theorem and convention register
+
+[Browse by topic](register/README.md) · [Sources and editions](register/SOURCES.md) · [Citations in paper order](register/SITES.md) · [Conventions](CONVENTIONS.md) · [Findings](FINDINGS.md)
+
+The [working register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. [28 applications](register/OPEN.md) retain an open source qualification. Other entries use a narrower replacement argument or record historical comparisons.
+
+Read [scope and dependencies](PROJECT.md) for the order of proof and [the research guide](RESEARCH.md) for the eight supplementary arguments, pinned earlier notes and remaining work. The [original audit snapshot](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) is unchanged.
+
 ## Where to start
 
 | File | Version | Audit sections | Question |
@@ -29,4 +37,4 @@ python audit/check_primitive.py
 
 Pass the directory containing the five original PDFs as the sole argument to `check_jaswal.py` to check their hashes as well. [Arithmetic and file identity](checks/arithmetic.txt) and [primitive certificates](checks/primitive.txt) were reproduced with CPython 3.12.14. The proofs explaining the scope of each finite test are in the audit. A successful run does not prove the analytic estimates.
 
-[SHA-256 of the original audit files](checks/audit.sha256)
+[Reproduction and negative tests](COMPUTATIONS.md) · [SHA-256 of the original audit files](checks/audit.sha256) · [Citation comparison](checks/coverage.txt)

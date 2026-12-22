@@ -1,0 +1,9 @@
+323 applications, 99 works, 699 brackets, 722 references
+41 derived files matched
+Original audit files matched
+F  SHA-256 matched, 192 page/label pairs in order
+P  SHA-256 matched, 274 page/label pairs in order
+S  SHA-256 matched, 5 page/label pairs in order
+N  SHA-256 matched, 78 page/label pairs in order
+T  SHA-256 matched, 173 page/label pairs in order
+These are file, index and consistency checks only.

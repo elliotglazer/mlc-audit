@@ -1,0 +1,665 @@
+{
+  "AL22": {
+    "files": [
+      "AL"
+    ],
+    "note": "Preprint v2 for the theorem. The Annals record and abstract identify the publication. Full final comparison open.",
+    "url": "https://annals.math.princeton.edu/2022/195-1/p01"
+  },
+  "AM05": {
+    "files": [
+      "AM",
+      "AMau"
+    ],
+    "note": "Theorem F and Appendix B read in v1. The author copy is a comparison file. The AMS proceedings text remains to be collated. See E09.",
+    "url": ""
+  },
+  "BC12": {
+    "files": [
+      "BCp",
+      "BC"
+    ],
+    "note": "Annals text, Theorems 1–3 on p. 674. The preprint is secondary.",
+    "url": ""
+  },
+  "BLOT25": {
+    "files": [
+      "BLOT"
+    ],
+    "note": "Springer text of the main theorem compared with v4. Keep the fundamental-annulus condition in the published formulation.",
+    "url": "https://link.springer.com/article/10.1007/s00220-025-05303-8"
+  },
+  "Bra05": {
+    "files": [
+      "Br"
+    ],
+    "note": "CCA 2004 preliminary version. For the longer argument see BraM04. The 2005 typesetting remains open. See H7.",
+    "url": ""
+  },
+  "CS15": {
+    "files": [
+      "CS"
+    ],
+    "note": "Preprint v1. See E12 for the nearest-integer notation. Used for comparison.",
+    "url": ""
+  },
+  "DH84": {
+    "files": [
+      "Or84",
+      "Or85",
+      "Orsay"
+    ],
+    "note": "Original Orsay parts I and II with the later French compilation for comparison. Match chapter and section before page number. The 1985 second part belongs here.",
+    "url": ""
+  },
+  "DH85": {
+    "files": [
+      "DHpoly"
+    ],
+    "note": "Journal pages 287–343, author-hosted scan. Chapter V distinguishes an announcement from a proof of the full tuning theorem.",
+    "url": ""
+  },
+  "DL23": {
+    "files": [
+      "DL23"
+    ],
+    "note": "Preprint v4. Limited earlier result used for comparison. Final GAFA collation open.",
+    "url": ""
+  },
+  "DL26": {
+    "files": [
+      "DL"
+    ],
+    "note": "Published IHÉS text, especially pp. 99–100 and 105–107. Type is defined using successive DH periods.",
+    "url": ""
+  },
+  "Dud12": {
+    "files": [
+      "Dud"
+    ],
+    "note": "Jacobs University dissertation. H6 addresses the extra quantifier on decorations.",
+    "url": ""
+  },
+  "Dud26": {
+    "files": [
+      "Dud26"
+    ],
+    "note": "Preprint v1 of the invited account. No proof import from the proceedings text.",
+    "url": ""
+  },
+  "DY18": {
+    "files": [
+      "DY18"
+    ],
+    "note": "Preprint v2 for the question and context. Full journal comparison open.",
+    "url": ""
+  },
+  "Fat20": {
+    "files": [],
+    "note": "Published French text, p. 73 for the historical attribution.",
+    "url": "https://www.numdam.org/article/BSMF_1920__48__33_0.pdf"
+  },
+  "GS97": {
+    "files": [],
+    "note": "Annals bibliographic record. Historical comparison only. No reliance on a reconstructed proof.",
+    "url": "https://annals.math.princeton.edu/articles/12963"
+  },
+  "Hai98": {
+    "files": [
+      "Ha"
+    ],
+    "note": "1998 thesis, printed pp. 115, 122–127, 132–134. The labels on the moving domains differ. See E02.",
+    "url": ""
+  },
+  "Hai00": {
+    "files": [],
+    "note": "Cambridge chapter record. The final text remains to be collated. The thesis and published tuning statements are identified separately.",
+    "url": "https://www.cambridge.org/core/books/abs/mandelbrot-set-theme-and-variations/modulation-dans-lensemble-de-mandelbrot/9F9988506CEDDCF757F4407BCC2F75C7"
+  },
+  "Her05": {
+    "files": [
+      "Her"
+    ],
+    "note": "Hagen report 298, March 2003. Comparison with the 2005 journal printing is open. H7 treats the computational convention explicitly.",
+    "url": ""
+  },
+  "Hub93": {
+    "files": [
+      "Hub93"
+    ],
+    "note": "Author-hosted printed chapter. Distinguish Theorem I.B, dynamical Theorem II and parameter Theorem III. Also see §14.",
+    "url": ""
+  },
+  "JP": {
+    "files": [
+      "P",
+      "S"
+    ],
+    "note": "Version 3 of the primitive paper and its constants supplement, distinct files from one version record.",
+    "url": ""
+  },
+  "JT": {
+    "files": [
+      "U"
+    ],
+    "note": "Version 2 of the satellite paper. Its file identifier here is U and its audit letter is T.",
+    "url": ""
+  },
+  "JM": {
+    "files": [
+      "JMB"
+    ],
+    "note": "The bibliography uses the concept identifier. File retrieved as Zenodo record 25428419. This is the separate Multibrot paper. The confirmed file MD5 is 961eb7d7db92e0bd8414e552df1750f0.",
+    "url": ""
+  },
+  "JN": {
+    "files": [
+      "N"
+    ],
+    "note": "Version 2 of the nearly neutral paper.",
+    "url": ""
+  },
+  "Jia95": {
+    "files": [
+      "Jia95"
+    ],
+    "note": "MSRI preprint, arXiv v1. Historical scope.",
+    "url": ""
+  },
+  "Kah06": {
+    "files": [
+      "Ka",
+      "KaAu"
+    ],
+    "note": "Preprint v3 for numbering. Compare the Brown working draft with care. H3 and E06–E08 cover the imported constructions and corrections.",
+    "url": ""
+  },
+  "KKL26": {
+    "files": [
+      "KKL"
+    ],
+    "note": "Preprint v1. The auxiliary and background uses are distinguished below.",
+    "url": ""
+  },
+  "KL08": {
+    "files": [
+      "KLIIv"
+    ],
+    "note": "Published journal, pp. 58 and 79, with v2 as comparison text.",
+    "url": "https://www.numdam.org/item/10.24033/asens.2063.pdf#page=3"
+  },
+  "KL09a": {
+    "files": [
+      "KLIII"
+    ],
+    "note": "Molecules, preprint v1. Book chapter comparison open.",
+    "url": ""
+  },
+  "KL26": {
+    "files": [
+      "KLe"
+    ],
+    "note": "Elephant eyes, preprint v1.",
+    "url": ""
+  },
+  "Lev91": {
+    "files": [
+      "Lev91"
+    ],
+    "note": "Journal pages via an accessible PDF with unreliable formula extraction. Use the explicit directional calculation in the register.",
+    "url": ""
+  },
+  "Lev11b": {
+    "files": [
+      "Lev11"
+    ],
+    "note": "Preprint v4 with addendum appended. The CMP paper is volume 304. Keep the addendum in view. Final comparison open.",
+    "url": ""
+  },
+  "Lev14": {
+    "files": [
+      "Lev11"
+    ],
+    "note": "Appended addendum in v4, beginning on PDF p. 42. E10 records the volume mismatch. Journal comparison open.",
+    "url": ""
+  },
+  "Lim26a": {
+    "files": [
+      "Lim26"
+    ],
+    "note": "Preprint v1, postcritical sets of neutral quadratics.",
+    "url": ""
+  },
+  "LvS98": {
+    "files": [
+      "Lvs"
+    ],
+    "note": "Preprint v1 for the real-polynomial comparison. Final comparison open.",
+    "url": ""
+  },
+  "Lyu": {
+    "files": [
+      "Lbook"
+    ],
+    "note": "Book draft dated 14 September 2023, 702 PDF pages. Assertions cited from the draft are distinguished from published substitutes and direct arguments.",
+    "url": ""
+  },
+  "Lyu97": {
+    "files": [
+      "Lyu97"
+    ],
+    "note": "Acta Mathematica, parts I–II, printed pp. 185–297. The secondary-limbs condition matters for Theorem VI.",
+    "url": ""
+  },
+  "Lyu98": {
+    "files": [],
+    "note": "Historical attribution checked indirectly via Lyu00, pp. 199–200. No verification of the 1998 text claimed.",
+    "url": ""
+  },
+  "Lyu99": {
+    "files": [
+      "Ly"
+    ],
+    "note": "Annals printing, pp. 319–420. See §§3–5 and §10. E05 records a coefficient error in the displayed theorem.",
+    "url": ""
+  },
+  "Lyu00": {
+    "files": [
+      "Ly3"
+    ],
+    "note": "Astérisque printed text. The extra retrieval labelled Lyu00smf is byte-identical.",
+    "url": ""
+  },
+  "McM94": {
+    "files": [
+      "Mc",
+      "McEd"
+    ],
+    "note": "The 219-page author file book.pdf has the relevant chapter starts of the published book. The 213-page real.pdf has different pagination. Match numbered statements. Publisher page-image comparison remains open.",
+    "url": "https://legacy-www.math.harvard.edu/~ctm/papers/pup.html"
+  },
+  "Mil90": {
+    "files": [
+      "M90"
+    ],
+    "note": "Lectures marked partially revised 9-5-91, arXiv v1. H4 and the Orsay references give separate arguments. No identification with later book numbering.",
+    "url": ""
+  },
+  "Mil00b": {
+    "files": [
+      "Milpub",
+      "Mi"
+    ],
+    "note": "Astérisque pp. 277–333 and preprint v1. Check E01 for the mark in §8. Theorem 8.2 is stated there without its proof.",
+    "url": ""
+  },
+  "Pet93": {
+    "files": [],
+    "note": "Attribution of the inequality. Hub93 I.B is the theorem used in the estimates. No comparison of Petersen’s final text claimed.",
+    "url": ""
+  },
+  "Pom86": {
+    "files": [],
+    "note": "Attribution. For the applied normalization see Hub93 I.B. No verification of the 1986 printing claimed.",
+    "url": ""
+  },
+  "Red26b": {
+    "files": [
+      "RedB"
+    ],
+    "note": "Version-specific Zenodo PDF on denominators tending to infinity with numerators ±1.",
+    "url": ""
+  },
+  "RL01": {
+    "files": [
+      "RL01"
+    ],
+    "note": "Published Fundamenta Mathematicae text. Distinguish a density assertion from a quantitative estimate.",
+    "url": ""
+  },
+  "Sch04": {
+    "files": [
+      "Sch"
+    ],
+    "note": "Preprint v1 for numbering and proofs. The final AMS printing, pp. 477–517, remains a source check. SchF below belongs to Sch00.",
+    "url": ""
+  },
+  "Shi95": {
+    "files": [],
+    "note": "Published ICM volume II, Theorem 4 p. 889. The bibliography on p. 895 points to an in-preparation proof. See E09.",
+    "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1994.2/ICM1994.2.ocr.pdf#page=185"
+  },
+  "Shi98": {
+    "files": [
+      "ShiB"
+    ],
+    "note": "Journal scan, Theorem A on p. 225. This concerns Hausdorff dimension.",
+    "url": ""
+  },
+  "Sma98": {
+    "files": [
+      "Sma"
+    ],
+    "note": "Second version dated 7 August 1998. Historical problem statement.",
+    "url": ""
+  },
+  "Thu09": {
+    "files": [],
+    "note": "Identification of the minor model via Dou93, DS20 and the Lyubich draft. The chapter is not treated as having been collated.",
+    "url": ""
+  },
+  "Vai90": {
+    "files": [
+      "Vai90"
+    ],
+    "note": "Published journal text, pp. 355–379. The application uses a relative local form.",
+    "url": ""
+  },
+  "Bor32": {
+    "files": [
+      "BOvol"
+    ],
+    "note": "Digitized volume 106. Satz 10 on printed p. 245, PDF p. 250. Read the sphere convention in §1.",
+    "url": ""
+  },
+  "DH93": {
+    "files": [
+      "DHact"
+    ],
+    "note": "Published Acta Mathematica text hosted by Hubbard. See the register for the restricted use.",
+    "url": ""
+  },
+  "DR14": {
+    "files": [
+      "DR"
+    ],
+    "note": "Preprint v1 for the question. Final chapter comparison open.",
+    "url": ""
+  },
+  "GM93": {
+    "files": [],
+    "note": "Published ENS text, Theorem 3.3 p. 66.",
+    "url": "https://www.numdam.org/article/ASENS_1993_4_26_1_51_0.pdf"
+  },
+  "HGG99": {
+    "files": [
+      "HG2"
+    ],
+    "note": "Published Physica D text, pp. 35–56. Check the real parameter normalization.",
+    "url": ""
+  },
+  "IK12": {
+    "files": [
+      "IK"
+    ],
+    "note": "Coauthored v2. The 2007 sole-author draft is a different text. The final journal printing remains open. See E03 and E04.",
+    "url": ""
+  },
+  "Jan13": {
+    "files": [
+      "Jan13"
+    ],
+    "note": "Original Polish printing, Twierdzenie B on p. 55, PDF p. 45.",
+    "url": ""
+  },
+  "JF": {
+    "files": [
+      "M"
+    ],
+    "note": "Version 3 of the assembly paper. Its file identifier here is M and its audit letter is F.",
+    "url": ""
+  },
+  "Jia00": {
+    "files": [],
+    "note": "Indexed journal text, pp. 5078 and 5084–5086. Direct retrieval of the mirror was unreliable. See H5 on the choice of return sequence.",
+    "url": ""
+  },
+  "Kap25": {
+    "files": [
+      "AKap"
+    ],
+    "note": "Preprint v4, 13 January 2025. See E12 on signed expansions.",
+    "url": ""
+  },
+  "Kiw97": {
+    "files": [
+      "Kiw97"
+    ],
+    "note": "Preprint v1. The 2001 chapter Rational laminations of complex polynomials is a modified work. Comparison with its final printing is open.",
+    "url": "https://www.math.stonybrook.edu/preprints/backcover.pdf#page=6"
+  },
+  "KL09b": {
+    "files": [
+      "KLfin",
+      "KL"
+    ],
+    "note": "Published Annals article and preprint v2. This is the quasi-additivity paper.",
+    "url": ""
+  },
+  "Lim26b": {
+    "files": [
+      "LimB"
+    ],
+    "note": "Preprint v2, wandering continua. Distinct from Lim26a.",
+    "url": ""
+  },
+  "LY97": {
+    "files": [
+      "LYreal"
+    ],
+    "note": "Published Annales de l’Institut Fourier article on real complex bounds.",
+    "url": ""
+  },
+  "McM00": {
+    "files": [],
+    "note": "Historical or comparative attribution. No collation of the Cambridge chapter claimed.",
+    "url": ""
+  },
+  "Mil00a": {
+    "files": [
+      "MilJul"
+    ],
+    "note": "Preprint v1 with errata on pp. 40–42. See E11. Chapter comparison open.",
+    "url": ""
+  },
+  "Sch99": {
+    "files": [
+      "Sch2"
+    ],
+    "note": "Preprint v1, §3. The separation statement there has no proof in that passage. P Appendix B addresses the needed inclusion.",
+    "url": ""
+  },
+  "Sch00": {
+    "files": [
+      "SchF",
+      "Sch00"
+    ],
+    "note": "Astérisque pp. 405–443 and preprint v2. The journal copy supplies the rational landing statements.",
+    "url": ""
+  },
+  "SW21": {
+    "files": [
+      "SW21"
+    ],
+    "note": "Preprint v1. The final journal comparison is open. See the direct argument for the cited special case.",
+    "url": ""
+  },
+  "BG22": {
+    "files": [
+      "BG22"
+    ],
+    "note": "Preprint v1 for comparison and numerics. No journal collation claimed.",
+    "url": ""
+  },
+  "EMS16": {
+    "files": [
+      "EMS16"
+    ],
+    "note": "Preprint v2. The proceedings text remains a comparison item. See H8 for the multiplier calculation.",
+    "url": ""
+  },
+  "Eps": {
+    "files": [],
+    "note": "Preliminary manuscript unavailable. Eps99 is a distinct work. N supplies its own argument for the needed rank statement.",
+    "url": ""
+  },
+  "Eps99": {
+    "files": [
+      "Eps99"
+    ],
+    "note": "Preprint v1 on infinitesimal rigidity.",
+    "url": ""
+  },
+  "FG21": {
+    "files": [
+      "FG1"
+    ],
+    "note": "Preprint v2 on equidistribution. Final journal comparison open.",
+    "url": ""
+  },
+  "FG23": {
+    "files": [
+      "FG2"
+    ],
+    "note": "Preprint v3 on the accumulation set. Final journal comparison open.",
+    "url": ""
+  },
+  "Hem79": {
+    "files": [],
+    "note": "Original journal comparison open. The sharp lower bound is derived in H1.",
+    "url": ""
+  },
+  "KRS11": {
+    "files": [
+      "KRS"
+    ],
+    "note": "Preprint v1 for the metric convention. Final comparison open. See H1.",
+    "url": ""
+  },
+  "Lev03": {
+    "files": [],
+    "note": "Historical relation of the two planes. No reliance on a separately verified 2003 theorem.",
+    "url": ""
+  },
+  "Lev09": {
+    "files": [
+      "Lev09"
+    ],
+    "note": "Preprint v1 for estimates and notation. See E10. Final comparison open.",
+    "url": ""
+  },
+  "Lev11a": {
+    "files": [
+      "LevR"
+    ],
+    "note": "Preprint v3 on multiplier derivatives in rational-map spaces. Final comparison open.",
+    "url": ""
+  },
+  "Shi87": {
+    "files": [],
+    "note": "Published ENS text, Corollary 2 p. 5 for the degree bound.",
+    "url": "https://www.numdam.org/item/10.24033/asens.1522.pdf#page=6"
+  },
+  "BR86": {
+    "files": [
+      "BRts"
+    ],
+    "note": "Published Acta Mathematica text. Separate extension from the distortion estimate of the motion.",
+    "url": ""
+  },
+  "Dou86": {
+    "files": [
+      "Dou86"
+    ],
+    "note": "Scanned chapter, §7. See Dou93 and the angle argument for the precise domain of digit substitution.",
+    "url": ""
+  },
+  "Dou94": {
+    "files": [],
+    "note": "Background on discontinuity phenomena. Chapter comparison open.",
+    "url": ""
+  },
+  "IS06": {
+    "files": [
+      "IS06",
+      "ISnew"
+    ],
+    "note": "5 May 2006 text, Main Theorem 3 p. 13. Compare the revised 12 December 2008 text p. 14. Historical method.",
+    "url": ""
+  },
+  "Lav89": {
+    "files": [],
+    "note": "Thesis attribution. No direct verification claimed. No implosion theorem imported.",
+    "url": ""
+  },
+  "Lev20": {
+    "files": [
+      "Lev20",
+      "Lev200"
+    ],
+    "note": "Published Bulletin text and preprint v2, with theorem numbering checked for the use below.",
+    "url": ""
+  },
+  "Red26a": {
+    "files": [
+      "RedA"
+    ],
+    "note": "Version-specific Zenodo PDF of the finite criterion.",
+    "url": ""
+  },
+  "Shi00": {
+    "files": [],
+    "note": "Historical attribution. The application credits a method only.",
+    "url": ""
+  },
+  "Slo91": {
+    "files": [],
+    "note": "Original AMS printing comparison open. Slo95 gives another published proof and explicitly identifies the earlier result on p. 210.",
+    "url": ""
+  },
+  "BJMS12": {
+    "files": [
+      "Beck"
+    ],
+    "note": "Published paper, p. 53, statement of the extension theorem.",
+    "url": ""
+  },
+  "Jiang09": {
+    "files": [
+      "SloJ"
+    ],
+    "note": "Comparison text v4, Theorem 2 pp. 5–6. Slo95 supplies a published statement.",
+    "url": ""
+  },
+  "AB60": {
+    "files": [],
+    "note": "Published text via scanned copy, §5.7 Theorem 11 p. 403. See H2 for compact support and analytic normalization.",
+    "url": "https://www.cimat.mx/~mmoreno/teaching/fall10/AhlforsBers.pdf#page=20"
+  },
+  "Dou93": {
+    "files": [
+      "Dou93"
+    ],
+    "note": "Printed Warwick-hosted chapter, pp. 431–433, 451 and 456–460. Binary substitution and the pinched disk have different hypotheses.",
+    "url": ""
+  },
+  "DS20": {
+    "files": [
+      "DS20"
+    ],
+    "note": "Published Arnold Mathematical Journal text, especially p. 338 for the quotient.",
+    "url": ""
+  },
+  "BraM04": {
+    "files": [
+      "Bram"
+    ],
+    "note": "Toronto MSc thesis, Theorem 4.6.1 printed p. 78, PDF p. 84.",
+    "url": ""
+  },
+  "Slo95": {
+    "files": [],
+    "note": "Published Pisa text, Theorem 1 p. 186 and §§1–2. This provides the disk extension used in T.",
+    "url": "https://www.numdam.org/item/ASNSP_1995_4_22_2_185_0.pdf"
+  }
+}
