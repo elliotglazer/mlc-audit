@@ -1,0 +1,29 @@
+# Uniform decoration bound after global local connectivity
+
+**Scope.** F v3 pp. 20–21, F151, at c7e484c. I checked [H6](../../notes/H6.md), [DEC-STRONG](../d/d-consequences.md#dec-strong), [the angle conventions](../d/d-model.md) and the local copies of Douady 1993 pp. 451, 456 and Dudko §5.7 pp. 49–50 identified in [the edition record](../d/d-sources.md). For each $\epsilon>0$ the claim is finiteness of pairs $(N,D)$ with $\operatorname{diam}D\ge\epsilon$ over all proper copies, omitting the main-cardioid component and every component attached at $\tau(-2)$. Here $D$ is a component of $M\setminus N$ and $N=\tau(M)$. Use F 1.1 first, with continuous onto landing map $\gamma:\mathbb T\to\partial M$ and singleton fibers.
+
+## Gap and access checks
+
+For the ordered root angles $a=A/(X-1)<b=B/(X-1)$ with $X=2^n$, put $\ell=b-a$. The two inward ends are
+$$
+ (A+b)/X=a+\ell/X,\qquad (B+a)/X=b-\ell/X.
+$$
+Thus the two expansions $w0\overline1,w1\overline0$ give the left and right ends in this order, with gap length $\ell(1-2/X)X^{-|w|}$. The formulas retain leading zeros. Douady p. 451 explicitly gives both dyadic substitutions. His Theorem 3(b) and its consequence on p. 456 give the full rational classes under MLC. Single access is required at the **source** dyadic and the cusp. At a tuned landing all accesses to it must be removed before claiming the remaining interval images avoid the copy. Thus the split in H6 is valid. The empty word gives $1/2$, hence the tuned tip, and lacks the factor $X^{-1}$ needed to bound $n$.
+
+## A second proof using just the two cuts
+
+Here is a check independent of the substitution and the complete-class theorem for this consequence.
+
+**Exterior.** The root $r$ cuts off the open wake $(a,b)$. The part of $M$ on its open exterior is connected for a satellite by [the parent-disk argument §5.2](../a/FIBERS.md). At a primitive root suppose a third ray lands at $r$ in the exterior interval. Choose a nonzero dyadic in the resulting exterior subinterval missing angle zero and another in $(a,b)$. Their landings and the open zero ray are in three different sectors of the star at $r$. Use the three rational arms of [Orsay XXII pp. 174–176, as checked in §6](../a/FIBERS.md), separating exactly these three objects. If the arms miss $r$, their connected union misses the star and lies in one sector. The other two sectors connect through $r$ off the arms, impossible. If they meet $r$, three rational rays cannot all land there. Their internal radii must then be in the unique incident disk of the primitive component. All arms stay in its closed wake, leaving the exterior dyadic and zero ray together, again impossible. Thus the open exterior boundary portion is the continuous image under $\gamma$ of the open exterior interval. Each component of $\operatorname{int}M$ on this side joins it by a boundary point other than $r$. The exterior therefore gives one component of $M\setminus N$, containing the main cardioid.
+
+**Inner cut.** At $u=\tau(-2)$ the marked value-phase return straightens to $z^2-2$. Its critical value $u$ maps to the marked fixed vertex, since $-2\mapsto2=\beta$. The two return preimages of that vertex are the vertex itself and the inner vertex by [strip §§2–5](../c/strip.md). As $u$ is not fixed, it is the inner vertex. Schleicher 2000 Theorem 1.1 therefore gives the parameter pair at the two inward angles above. The punctured copy $N\setminus\{u\}$ is connected by [the source deletion §4](../a/FIBERS.md). It contains $r$ on the opposite side, so the inner open sector misses $N$. Every component of $M\setminus N$ is relatively open by local connectivity, relatively closed off $N$, and has closure meeting $N$ by connectedness of $M$. In the inner sector this meeting can occur only at $u$. This excludes every such component regardless of the number of accesses there.
+
+**Uniform bound.** For any remaining $D$, all of $\overline D\cap\partial M$ is in
+$$
+ E=\gamma([a,a+\ell/X])\ \cup\ \gamma([b-\ell/X,b]).
+$$
+Indeed the two excluded open sectors are disjoint from $D$, and their only possible boundary contacts in $M$ are $r,u$, both in $E$. All interior components are now hyperbolic. Since [attraction is preserved in both directions and whole components correspond](../c/composition.md), any such component meeting $N$ lies in $N$. Hence an interior component meeting $D$ lies wholly in $D$. Its boundary lies in $E$, so it lies in the convex hull of $E$. The two images share both endpoints. Hence $\operatorname{diam}D\le 2\omega_\gamma(2^{-n})$ for the uniform modulus of the original loop. This bounds $n$, leaving finitely many centers and copies.
+
+**Fixed-copy check.** If infinitely many distinct components at one copy had diameter at least $\epsilon$, take two points at distance $>\epsilon/2$ in each and pass to limits $x\ne y$. Both limits belong to $N$, since the components are relatively open. There is a separating line for $x,y$ meeting $M$ only in $N$. Indeed if their model preimages share a closed hyperbolic disk, use a separating multiplier chord with rational endpoints in its tuned disk and complete it with rays. Otherwise a periodic pair separates the preimages by [§§1–3](../a/FIBERS.md), [P2 and P5](../a/PERIODIC.md) and singleton fibers. Replace it by a satellite pair by §5.1. The two punctured sides are connected and contain the parent and child centers respectively. Their tuned images avoid the tuned attachment and lie on opposite sides of its root pair, since tuning preserves the satellite attachment and its two incident components. This proves the separation. Each sufficiently late component would meet both open sides while missing the line, impossible.
+
+This gives the simultaneous cutoff without a uniform modulus for tunings. It supplies no bound for forward decorations and uses no assertion about the converse in Dudko’s theorem.

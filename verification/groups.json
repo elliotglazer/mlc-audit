@@ -51,13 +51,14 @@
       "DL-NEST"
     ],
     "title": "Eventually satellite with bounded relative periods",
-    "text": "Apply the printed Dudko–Lyubich theorems at the original polynomial, including the finite prefix in the bound. See D1–D4 for the depth issue and B1–B3 for where repulsion and all-level control enter.",
+    "text": "Apply the printed Dudko–Lyubich theorems at the original polynomial, including the finite prefix in the bound. See D1–D4 for the depth issue and B1–B3 for where repulsion and all-level control enter. The final comparison explains why the connecting-curve estimate at (7.2) is sufficient here for the cyclic-cover step.",
     "evidence": [
       "e/bounded.md",
       "e/dl.md",
       "e/sources.md",
       "d/cross.md",
-      "e/cross.md"
+      "e/cross.md",
+      "final/h.md"
     ]
   },
   "R05": {
@@ -175,7 +176,8 @@
       "c/composition.md",
       "g/tuning.md",
       "h/words.md",
-      "e/cross.md"
+      "e/cross.md",
+      "final/c.md"
     ]
   },
   "R12": {
@@ -313,7 +315,8 @@
       "b/cross.md",
       "b/periodic.md",
       "a/neighborhoods.md",
-      "e/cross.md"
+      "e/cross.md",
+      "final/d.md"
     ]
   },
   "R20": {
@@ -920,7 +923,8 @@
       "e/copies.md",
       "f/finite-area.md",
       "c/composition.md",
-      "c/cross.md"
+      "c/cross.md",
+      "final/b.md"
     ]
   },
   "R56": {
@@ -937,7 +941,8 @@
       "d/d-model.md",
       "d/d-consequences.md",
       "../notes/H6.md",
-      "h/h-passage.md"
+      "h/h-passage.md",
+      "final/a.md"
     ]
   },
   "R57": {
@@ -1179,7 +1184,8 @@
       "d/primitive.md",
       "i/phase-collars.md",
       "e/charts.md",
-      "a/neighborhoods.md"
+      "a/neighborhoods.md",
+      "final/g.md"
     ]
   },
   "R71": {
@@ -1202,7 +1208,8 @@
       "e/bounded.md",
       "g/cross.md",
       "h/words.md",
-      "d/d-model.md"
+      "d/d-model.md",
+      "final/e.md"
     ]
   },
   "R72": {
@@ -1218,7 +1225,8 @@
       "h/h-first.md",
       "h/cross.md",
       "g/cross.md",
-      "g/tuning.md"
+      "g/tuning.md",
+      "final/f.md"
     ]
   },
   "R73": {
@@ -1330,7 +1338,8 @@
       "f/dispositions.md",
       "a/PERIODIC.md",
       "a/FIBERS.md",
-      "d/d-model.md"
+      "d/d-model.md",
+      "final/d.md"
     ]
   },
   "R79": {

@@ -1,0 +1,36 @@
+# Recovery and the two uses of finite records
+
+Checked 22 December 2026 against c7e484c. [S v3](https://zenodo.org/api/records/25506930/files/jaswal-mandelbrot-primitive-copies-constants.pdf/content), pp. 12–23, and [P v3](https://zenodo.org/api/records/25506930/files/jaswal-mandelbrot-primitive-copies.pdf/content), pp. 41–44, match the [P and S hashes](../f/sources.md). I checked the closure bars in S pp. 18, 22–23 against the printed pages. I take the estimates of S3–6 and the identified simple zero of S7.2 as in [the recovery review](../f/recovery.md) and [the independent proof §§5–6](../d/primitive.md). The checks below concern their use in S7.3–S8.4.
+
+## Which maps have connected filled sets
+
+The recovered restriction $f=R_c:V'\to V$ can have disconnected filled set. In S7.3 the reference compactum $AK_0=\sigma K(G)$ comes from the **modified** return. The unmodified return is required to have the degree, clearance, separation and marking from recovery. Identifying $\sigma K(G)$ with its filled set would be unjustified.
+
+For S5.2(b), the small input restriction over $U_1\Subset V'$ uses both sheets above every point of $U_1$. The remaining annulus thus covers $V\setminus\overline{U_1}$ twice. The exterior identification $\gamma$ is conformal on the source annulus and its image under $f$, so $\gamma f\gamma^{-1}$ extends the corrected map across the seam by (S5.2). The small corrected output has connected full filled set $K$ of class $y$.
+
+Here is a direct check that enlarging this output preserves $K$. Write $H:W'\to W$ for the enlarged map. The inner restriction exhausts both sheets over $K$, hence $H^{-1}(K)=K$ in $W'$. Let $h$ be the annular height on $W\setminus K$, normalized to zero at its inner end and one at its outer end. The limits refer to ends, so require no parametrization of the boundary. On $W'\setminus K$, $h\circ H-h$ is harmonic, tends to zero at $K$, and is bounded below by a positive constant near the outer boundary by properness and $W'\Subset W$. Thus it is strictly positive inside. An orbit retained in $W'$ starting off $K$ has nondecreasing positive height, hence stays in a compact subset of $W'\setminus K$ by compactness of the retained set. There its height gains a fixed positive amount at every step, impossible. Both enlarged outputs therefore have connected filled sets. At common label $y$ their conformal exterior identification $\widetilde\gamma\gamma^{-1}$ and the connected quadratic gluing argument of S5.2 give the same normalized germ. The defect uses only this germ. This never extends a conjugacy through the escaping critical point of the input.
+
+## Recovery before comparison
+
+S7.1 preserves disjointness of the **open** phase images on $\overline{\mathcal O_g}$. Strict separation of the closed test pieces follows later. Indeed S7.3 gives $\widehat K[10/R_*]\subset V'$ with $\widehat K=\sigma K(G)$. Both $K(g)$ and $K(G)$ differ from $\widehat K$ in Hausdorff distance by at most $2Q^{3000}\eta_*$. Thus $V'$ contains both closed $\Lambda^{-10}$ neighborhoods. The displacement bound for $\gamma^{-1}$ leaves $K(G)[1/R_*]$ in $\gamma(V')$, and $\gamma(V)\subset D_{R_*}$. With this enlarged representative of $G$, S4.3 puts **both** $D_g(5t_1)$ and $D_G(5t_1)$ inside the original $V'$. Closed smaller pieces lie strictly inside. Their intermediate images lie in the corresponding disjoint open images of $V'/A$ and miss $V/A$. Paths in a smaller target give the class of the larger target since both endpoints belong to it and the larger disk misses the other marks.
+
+For $d_g(f)\le S^{-1}$ compare $f,G$ on $D_G(3t_1)$. For two returns in one closed test compare them instead on $D_g(3t_1)$, each using its own recovered restriction. In either case the hypothesis on the full weighted coefficient vector gives error $\le2/S$ on $D_{\rho/2}$ by Cauchy–Schwarz. S4.4 leaves a $Q^{-2}$ neighborhood of the closed height-$t_1$ disk with error $\le2Z$. Chaining by S6.1 yields
+$$
+  2Z(SZ)^{-2^{-Q^{30}}}<\eta_*/10
+$$
+since $2^{-Q^{30}}\log S>Z^{99}$. In the first case the new test is strict, and the two small targets lie compactly in the same $V'$. This proves exact equality of defects by the preceding comparison. No grid approximation is used in this step.
+
+## Two selections with different quantifiers
+
+For a fixed primitive copy record the **return** at cell centers, including presence flags for $D_g(t_1)$. Equal records at strong tests imply $D_g(t_1)\subset D_{\tilde g}(2t_1)$ by the $1/Q$ gaps. Each segment to a cell center stays at distance $>1/(2Q)$ from both height-$3t_1$ exteriors. Cauchy and rounding give error at most $(6QZ+2)\Gamma_*^{-3}<1/\Gamma_*$. The second return passes the first test by the triangle inequality and the second recovered restriction, which contains both small targets in its source. At equal labels its two defects agree. At distinct labels, when the first center is its own return, only $d_g(R_{\tilde c})\le Z/\Gamma_*$ is needed, by (S6.3).
+
+First fix **both** the copy and $y$, and normalize $\pi_\Omega(\tau(y))=0$. For values in (S8.4) with defect at most $1/S$, recenter and select one strong test **of this label** per occurring record. Equal records transfer the same value to that selected test. Each $\overline{\mathcal O_g}\cap\Omega$ is compact by the $2\Lambda$ versus $4\Lambda$ gap. The quotient $\pi_\Omega/\Psi_g(R_c)$ extends through any denominator zero by S7.2 and $|\Psi_g|\le2d_g$. Thus finitely many possibly nonuniform bounds suffice to make $\Xi_*$ finite, using $\log S+4\Lambda^2S^3$ for the other values.
+
+If $\Xi_*>S^5$, recenter a point within one of it with error $<\eta_*/10$. For the component through that point cut by $\|j-j_*\|<1/S$ in the new open test in $\Omega$, the closure stays in $\Omega$ and in the closed test. S7.4(b) there gives total norm error $<\eta_*/5$ from the new center. Recovery restores the strict geometric tests. Hence every boundary point has $\|j-j_*\|=1/S$, since otherwise a small open disk would join it to the component. With this one center fixed, use
+$$
+ \log|\pi_\Omega/\Psi_G(R_c)|+
+ S^3(2\Re\langle j,j_*\rangle-\|j_*\|^2).
+$$
+The pairing is holomorphic in $c$ since the first slot is linear, $A\ne0$ and this period is fixed. The log modulus is subharmonic after removal, with value $-\infty$ allowed at an unmatched numerator zero. At the chosen point the lower bound is $\Xi_*-1-\log2$. On the boundary $d_G\le Z^{10}|\Psi_G|$ gives upper bound $\Xi_*+10\log Z-S$, since the tangent loses exactly $S^3\|j-j_*\|^2$. At a common boundary zero take the interior limit retaining this varying loss. The strict contradiction proves the uniform bound independently of both preliminary choices.
+
+Only now select one **label** per record among actual tuned returns. The distinct-label bound gives $|\pi_\Omega|\le e^{S^5}Z/\Gamma_*<\tanh(1/2)$. At most $\Gamma_*^8$ cells with $\Gamma_*^{10}$ choices each give at most $k$ balls of radius one. These balls give a relatively open cover of the connected tuned image of $Y$, even if record fibers are disconnected. Their intersection graph yields diameter $\le2k$. Filling the omitted disk by Jordan separation in a closed hyperbolic ball, first from centers in that image and then from all centers in the copy, retains $2k$. I found no additional loss or missing uniformity in these steps.

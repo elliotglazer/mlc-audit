@@ -42,9 +42,22 @@ def verify_notes(notes):
     paths = [item['path'] for item in notes]
     require(paths == sorted(p.relative_to(V).as_posix()
                             for p in V.glob('?/*.md')), 'missing or repeated note')
+    # Invert the small, explicitly recorded amendments before testing the
+    # historical hashes. Those hashes still refer to the first retained text.
+    changes = load(V / 'corrections.json')
+    require(set(changes) <= set(paths), 'unrecognized amendment')
+    report = (V / 'ASSEMBLY.md').read_text(encoding='utf-8')
     for item in notes:
         p = V / item['path']
         data = p.read_bytes()
+        if item['path'] in changes:
+            delta = changes[item['path']]
+            require(sha256(data).hexdigest() == delta['sha256'], 'amendment hash ' + p.name)
+            require('## ' + delta['finding'] + '\n' in report, 'missing disposition')
+            before = delta['before'].encode()
+            after = delta['after'].encode()
+            require(data.count(after) == 1 and before != after, 'ambiguous amendment')
+            data = data.replace(after, before)
         require(sha256(data).hexdigest() == item['sha256'], 'note hash ' + p.name)
         lines = data.decode('utf-8').splitlines()
         blanks = item['trailing_blanks']
@@ -132,6 +145,7 @@ def render(apps, groups):
 def main(build):
     notes = load(V / 'notes.json')
     verify_notes(notes)
+    print('Verified revisions against', len(load(V / 'corrections.json')), 'earlier digests.')
     print('Verified', len(notes), 'submitted and retained note hashes.')
     catalog = load(ROOT / 'register' / 'catalog.json')
     groups = load(V / 'groups.json')

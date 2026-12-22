@@ -1,0 +1,20 @@
+{
+  "g/cross.md": {
+    "finding": "RI29",
+    "before": "Here the large power estimate is used with $\\delta=1/k$, so its denominator costs at most $(2k)^{C_*}\\le 2^{C_*}p^{b/3}$.",
+    "after": "Here the large power estimate is used with $\\delta=1/k$. The cost is $(B+k)^{C_*}\\le(2p^\\theta)^{C_*}=2^{C_*}p^{b/3}$ since $B=\\exp\\sqrt{\\log(10p)}\\le p^\\theta$ eventually. This also holds with $k$ fixed. See [the corrected comparison](../final/e.md).",
+    "sha256": "260a6b3e2ed31429af644df6b251f673d6b5c3b5e9812f5efc40859202c8b3a9"
+  },
+  "g/G2.md": {
+    "finding": "RI30",
+    "before": "Extension of the maps to the hull follows by the maximum principle on outer boundaries. The argument principle applied to these boundaries shows the images stay in the hull.",
+    "after": "Local uniform convergence extends over the filled hull by the maximum principle applied to differences on bounded complementary domains of compact subsets of $\\Omega$. For such a domain $V$ the boundary of $g_a(V)$ is contained in $g_a(\\partial V)$ by openness and compactness. A path from that image to infinity must cross the image of the bounding compact set. Thus the image stays in the hull, without integrating along any irregular boundary. Apply the same argument to the inverse. See [the limit check](../final/f.md).",
+    "sha256": "96c074d828fd6bf489017ba52c5be964d78febf752ac552d78c814c17047fddd"
+  },
+  "e/dl.md": {
+    "finding": "RI31",
+    "before": "Section 3.4.5, Lemma 3.7 and Remark 3.8 give the ordinary return with definite modulus at absolute depth $j+1$.",
+    "after": "An extra comparison is needed before applying Lemma 3.7. Formula (7.2), with the definition in (3.1), controls curves to other boundaries. The cyclic cover can also see separating returns to the marked boundary. [The collar argument](../final/h.md) uses the whole-bush bound as well as (7.2) to obtain a definite annulus around the first filled set excluding the other first bushes. This gives the required cyclic-cover bound in §3.4.5. Lemma 3.7 and Remark 3.8 now give the ordinary return with definite modulus at absolute depth $j+1$.",
+    "sha256": "471b88a74a18cd9bf431ef6e319a3a0b0f813aa89445918d5274db1ea2758f0e"
+  }
+}

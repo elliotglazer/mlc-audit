@@ -2,7 +2,7 @@
 
 [Current application register](APPLICATIONS.md) · [Scope](../PROJECT.md) · [Intake register](../register/README.md) · [Findings](../FINDINGS.md) · [Research guide](../RESEARCH.md) · [Computation replay](../COMPUTATIONS.md)
 
-**Working checkpoint, 22 December 2026.** The eight parallel readings and their cross-checks are now recorded. The assembled assessment remains in preparation. The report at [0ab63ff7](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) and the application register at [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248) are distinct baselines. This set of notes tests the proof beyond those assessments. Source-access warnings for older attributions remain historical facts even when a new argument supplies the needed inference. Use [the file inventory](../register/FILES.md) for the exact manuscript hashes. Page numbers in these notes refer to that set of five files.
+**22 December 2026.** Read the [assessment and proof order](../manuscript/assessment.md) and [the fifteen-section review](../manuscript/reading.md) with the [assembly findings](ASSEMBLY.md). The report at [0ab63ff7](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) and the application register at [d09a04a4](https://github.com/elliotglazer/mlc-audit/tree/d09a04a42482067bd596852522dd6057c765a248) are distinct baselines. This set of notes tests the proof beyond those assessments. Source-access warnings for older attributions remain historical facts even when a new argument supplies the needed inference. Use [the file inventory](../register/FILES.md) for the exact manuscript hashes. Page numbers in these notes refer to that set of five files.
 
 ## Reading order
 
@@ -100,8 +100,21 @@ For the global result begin with the four cases in E. The bounded case also uses
 - [Shared analytic and topological inputs](i/background.md)
 - [Additional objections at the assembled argument](i/findings.md)
 
+## Checks of the assembled argument
+
+[RI15–RI31](ASSEMBLY.md) record the objections to the integrated draft and the supporting proofs. After checking the assembled text in their original areas the eight readers challenged particular arguments across topics.
+
+- A tested the [decoration estimate](final/a.md) by an alternative two-cut argument.
+- B tested [the first copy at the finite-level exception](final/b.md) directly on both branches.
+- C checked [the single-copy proof](final/c.md) including the degree on overlapping charts.
+- D challenged [the global converse](final/d.md) including the possibility of a parabolic comparison.
+- E checked [the uniform satellite bound](final/e.md) with arbitrarily small preceding denominators.
+- F checked [the identity limit](final/f.md) and winding at near-neutral multipliers.
+- G checked [the two record selections](final/g.md) for disconnected nearby inputs.
+- H checked [the width comparison](final/h.md) and supplied the missing argument for the last annulus.
+
 ## Provenance
 
 Groups A through H are the eight parallel AI-assisted readings. Group I and the final comparison are the coordinating review. A cross-check is an additional reading of the cited input at the stated time and scope. It gives no independent human endorsement. A hash beside a review identifies what was read then. It does not attest to later edits. The [note inventory](notes.json) binds each file both as submitted in this collection and after removing trailing whitespace for publication. Its line numbers start at 1. To recover a submitted digest, restore the listed trailing blanks to each line and replace the final line ending with the recorded final whitespace. Files with subsequent mathematical revisions are checked again at assembly. Earlier snapshot hashes within the notes are retained as historical evidence.
 
-The [historical research](../research/earlier/README.md) predates these notes. The [computation log](../checks/replay.txt) and [new tower checks](../checks/majorants.txt) concern finite tests. All proofs remain subject to the final assembled reading. This checkpoint is private and untagged.
+The [historical research](../research/earlier/README.md) predates these notes. The [computation log](../checks/replay.txt) and [new tower checks](../checks/majorants.txt) concern finite tests. The sixty-five notes indexed in the original inventory and the eight later checks are all retained here. Three mathematical corrections to earlier notes are [recorded separately](corrections.json). Their original content can be recovered by reversing the indicated substitution exactly once in each file. The checks verify both forms and the submitted whitespace differences.

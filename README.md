@@ -1,17 +1,17 @@
 # Audit of Jaswal’s Mandelbrot papers
 
-**Working record · 22 December 2026**  
-[Current rechecks](verification/README.md) · [Read the original audit](audit/jaswal-audit.md) · [Download the PDF](audit/jaswal-audit.pdf) · [Source versions and hashes](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md)
+**Integrated review · 22 December 2026**
+[Assessment](manuscript/assessment.md) · [Revised reading](manuscript/reading.md) · [Proof notes](verification/README.md) · [Read the original audit](audit/jaswal-audit.md) · [Download the PDF](audit/jaswal-audit.pdf) · [Source versions and hashes](https://github.com/elliotglazer/personal-research/blob/b5736945da9a4663938edeaaa21cb8c55421ecfc/projects/mandelbrot/astra/investigations/M22/jaswal-sources.md)
 
 This repository records a mathematical audit of the four preprints by Manvir Jaswal dated 21 December 2026, including the constants supplement. The review covers the proposed proof of local connectivity of the Mandelbrot set, the boundary area claim, and the quantitative statements that feed them.
 
-The written audit found no unresolved error that breaks the main argument **assuming the external results it invokes**. Checking the exact statements and conventions of those inputs is a separate part of this project. This is an AI-assisted working audit. No formal verification, independent endorsement or [Protocol A](https://github.com/elliotglazer/protocols/blob/ed51f74964c5fcddeb6ce0c517c1c1c4937b332a/Protocol_A.md) completion is claimed.
+The [assembled assessment](manuscript/assessment.md) finds support for the conclusions with additional arguments and corrections. See [the integration checks](verification/ASSEMBLY.md) for the changes to the draft and to three proof notes. This is an AI-assisted working audit. No formal verification, independent endorsement or [Protocol A](https://github.com/elliotglazer/protocols/blob/ed51f74964c5fcddeb6ce0c517c1c1c4937b332a/Protocol_A.md) completion is claimed.
 
 ## Theorem and convention register
 
 [Browse by topic](register/README.md) · [Sources and editions](register/SOURCES.md) · [Citations in paper order](register/SITES.md) · [Conventions](CONVENTIONS.md) · [Findings](FINDINGS.md)
 
-The [current application record](verification/APPLICATIONS.md) links the proof notes for each ID. The second review supplies alternative arguments for all 28 uses that had an open source qualification. These replacements remain under cross-check. The [intake register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. The [earlier warnings](register/OPEN.md) remain available for comparison.
+The [current application record](verification/APPLICATIONS.md) links the proof notes for each ID. The second review supplies alternative arguments for all 28 uses that had an open source qualification. The additional checks are recorded in [the proof guide](verification/README.md). The [intake register](register/README.md) links 722 individual references in 699 brackets to 323 application records. Each record states what the cited source provides, what the argument needs and how the two fit. The [earlier warnings](register/OPEN.md) remain available for comparison.
 
 Read [scope and dependencies](PROJECT.md) for the order of proof and [the research guide](RESEARCH.md) for the eight supplementary arguments, pinned earlier notes and remaining work. The [original audit snapshot](https://github.com/elliotglazer/mlc-audit/tree/0ab63ff7f52304140afa48532ba7ef207bab1b3c) is unchanged.
 

@@ -1,6 +1,6 @@
 # Findings on cited statements and their use
 
-[Subsequent review](#subsequent-review) · [Original audit](audit/jaswal-audit.md) · [Register](register/README.md) · [Conventions](CONVENTIONS.md) · [Edition checks](register/OPEN.md)
+[Assembly findings](verification/ASSEMBLY.md) · [Subsequent review](#subsequent-review) · [Original audit](audit/jaswal-audit.md) · [Register](register/README.md) · [Conventions](CONVENTIONS.md) · [Edition checks](register/OPEN.md)
 
 The entries below record issues identified while checking sources against the 21 December manuscripts. A proposed reading or replacement argument is the auditor’s assessment. It does not imply that a source author has issued a correction or that an independent reader has accepted the argument. The original verdict and its qualifications remain in the audit. Its opening answers address the five cross-paper objections. Section 14 records the later objections and the evidence for their disposition.
 
@@ -90,5 +90,11 @@ The first eight collections contain 203 numbered mathematical or source-review e
 | [RG01–RG15](verification/g/findings.md) | Uniform charts, exceptional periods and limbs |
 | [RH01–RH45](verification/h/findings.md) | Record estimates, sibling access, root coordinates and continuous chains |
 | [RI01–RI14](verification/i/findings.md) | Postcritical claims, finite certificates, scope, normalizations and assembly |
+| [RI15–RI28](verification/ASSEMBLY.md#ri15) | Revisions to the integrated assessment and reading |
+| [RI29–RI31](verification/ASSEMBLY.md#ri29) | A false denominator bound in a cross-check, irregular boundaries and the last covering annulus |
 
 The [submission inventory](verification/notes.json) keeps the submitted and retained digests distinct. A hash recorded by a reviewer refers to that stage only. The historical [source tables](register/OPEN.md) still mark every earlier open comparison. An alternate proof of an application does not certify the source edition or the unrestricted scope of the original attribution. The findings are author assessments using AI-assisted readings, without independent human adjudication.
+
+## Changes after integration
+
+The [integrated draft](https://github.com/elliotglazer/mlc-audit/tree/c7e484ca7252860f497bfd07077c9e7d6363d47c) exposed additional errors in our statements of the hypotheses. The [review of the assembly](verification/ASSEMBLY.md) lists their locations, the corrections and the affected conclusions. In particular, the label required at each point in a proposed tuning, the positive height range in S and the exclusion of multiplier zero for the distinctness assertion in T must all be retained. The [last eight readings](verification/ASSEMBLY.md#further-proof-checks) also found a bad intermediate comparison in the earlier cross-check of T and a missing justification for converting between two widths in the bounded proof. The [exact amendments](verification/corrections.json) preserve the earlier text beside the correction.
