@@ -7,6 +7,7 @@ from contextlib import redirect_stdout
 from hashlib import sha256
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import runpy
 import subprocess
@@ -24,9 +25,11 @@ def require(condition, message):
 def match_bytes(program, args, output):
     run = subprocess.run([sys.executable, '-B', program, *map(str, args)],
                          cwd=ROOT, stdout=subprocess.PIPE, check=True)
-    require(run.stdout == (ROOT / 'checks' / output).read_bytes(),
+    # Python ends printed lines with CRLF on Windows. The saved outputs use LF.
+    transcript = run.stdout.replace(os.linesep.encode(), b'\n')
+    require(transcript == (ROOT / 'checks' / output).read_bytes(),
             'Output mismatch in ' + program)
-    print(output, sha256(run.stdout).hexdigest())
+    print(output, sha256(transcript).hexdigest())
 
 
 def reject(label, expected, operation):
