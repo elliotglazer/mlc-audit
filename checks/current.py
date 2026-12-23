@@ -161,7 +161,7 @@ def main(build):
         raise ValueError('negative inventory control')
     target = V / 'APPLICATIONS.md'
     if build:
-        target.write_text(text, encoding='utf-8')
+        target.write_bytes(text.encode('utf-8'))
     require(target.read_text(encoding='utf-8') == text, 'outdated current ledger')
     print('Empty and duplicated review groups rejected. Derived ledger matched.')
 

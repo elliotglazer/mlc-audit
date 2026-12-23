@@ -10,6 +10,7 @@ from collections import Counter
 from functools import lru_cache
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -35,7 +36,8 @@ def require(ok, message):
 
 
 def run(*cmd):
-    return subprocess.check_output(cmd, cwd=ROOT)
+    # Text output has CRLF line ends on Windows. The saved transcripts use LF.
+    return subprocess.check_output(cmd, cwd=ROOT).replace(os.linesep.encode(), b'\n')
 
 
 def digest(p):

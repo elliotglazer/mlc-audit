@@ -326,7 +326,7 @@ def typeset(book, write):
     result = '\n'.join(line.rstrip() for line in result.split('\n'))
     path = MS/(book+'.tex')
     if write:
-        path.write_text(result, encoding='utf-8')
+        path.write_bytes(result.encode('utf-8'))
     if result.encode() != path.read_bytes():
         raise ValueError('Outdated or different TeX source: '+book)
     print('%s: %d inline, %d display formulas. TeX matched.'%(book,*total))
